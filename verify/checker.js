@@ -141,12 +141,13 @@
       } else if (entry.current===false) {
         const repo=isBrand?'scarlett':'acr-protocol'
         const source='https://github.com/KirtusJ/'+repo+'/blob/'+entry.sourceCommit+'/'+entry.document.slice('/scarlett/'.length)
-        if (entry.treatment!=='Neutral' || typeof entry.sourceCommit!=='string' || !/^[0-9a-f]{40}$/.test(entry.sourceCommit) ||
-            entry.record!=='/scarlett/records/deposit/'+entry.sha256+'/' || entry.pdf!==source+'document.pdf' ||
+        const filenames={'Neutral':'document.pdf','Bas-relief':'bas-relief.pdf',[standard]:isBrand?'colour.pdf':'red-and-white.pdf'}
+        if (!Object.hasOwn(filenames,entry.treatment) || typeof entry.sourceCommit!=='string' || !/^[0-9a-f]{40}$/.test(entry.sourceCommit) ||
+            entry.record!=='/scarlett/records/deposit/'+entry.sha256+'/' || entry.pdf!==source+filenames[entry.treatment] ||
             entry.source!==source+'source.md' || typeof entry.sourceSha256!=='string' || !/^[0-9a-f]{64}$/.test(entry.sourceSha256) ||
-            'aliases' in entry || pinnedFiles.has(entry.pdf)) throw new Error('Invalid neutral deposit')
+            'aliases' in entry || pinnedFiles.has(entry.pdf)) throw new Error('Invalid companion deposit')
         pinnedFiles.add(entry.pdf)
-        archived.add(entry.document)
+        if (entry.treatment==='Neutral') archived.add(entry.document)
       } else throw new Error('Unknown companion status')
       return {name:entry.title,bytes:entry.bytes,sha256:entry.sha256,record:entry.record,notices:entry.notices,
               treatment:entry.treatment,current:entry.current,document:entry.document}
@@ -175,8 +176,8 @@
       if (entry.notices) {
         const prior=entry.current===false
         li.append(element('strong',entry.treatment ? entry.name+' · '+entry.treatment : entry.name),
-          element('p',prior ? 'Archived companion publication · Prior deposited neutral reading copy' : 'Current companion publication'),
-          link(entry.record,prior ? 'Open the permanent record for this neutral PDF' : 'Read this companion'),
+          element('p',prior ? 'Archived companion publication' : 'Current companion publication'),
+          link(entry.record,prior ? 'Open the permanent record for this PDF' : 'Read this companion'),
           document.createTextNode(' · '),link(entry.notices,'Check companion notices'))
       } else li.append(element('strong',entry.name + ' · ' + entry.treatment),
         element('p',entry.current ? 'Current publication' : 'Archived publication'),

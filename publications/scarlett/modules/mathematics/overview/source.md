@@ -8,7 +8,7 @@ Suppose the first catalogue lists the distinct labels P, Q and R. The second lis
 
 The distinction can be stated for any two finite sets of labels. Begin with every label in the first set. The second set contributes one additional label for each of its members absent from the first. Adding the two set sizes therefore counts each shared label twice. Subtracting the number of shared labels once gives the size of the union. Ordinary addition gives the distinct total precisely when the sets have no common member.
 
-## How to read the assumptions
+## Assumptions governing the count
 
 Before applying that result to a real register, establish what counts as the same label. If one catalogue uses an alias for Q, the calculation depends on the rule for resolving aliases. Mathematics supplies the result for the defined sets. A source owner supplies evidence that the labels have been identified correctly. Scarlett Statistics takes over if a writer uses the indexed records to estimate something about a larger population.
 

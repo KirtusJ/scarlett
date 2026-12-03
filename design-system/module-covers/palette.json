@@ -1,0 +1,44 @@
+{
+  "core": {
+    "name": "Midnight navy and teal",
+    "principal": "#10283F",
+    "ink": "#F2F7FC",
+    "accent": "#187C78"
+  },
+  "science": {
+    "name": "Glacial cyan",
+    "principal": "#A5E7F5",
+    "ink": "#103844",
+    "accent": "#006B86"
+  },
+  "mathematics": {
+    "name": "Burgundy",
+    "principal": "#701A32",
+    "ink": "#F2F7FC",
+    "accent": "#7D2945"
+  },
+  "engineering": {
+    "name": "Burnt orange",
+    "principal": "#D05D29",
+    "ink": "#211008",
+    "accent": "#9A3E16"
+  },
+  "cryptography": {
+    "name": "Deep violet",
+    "principal": "#34214F",
+    "ink": "#F2F7FC",
+    "accent": "#68429B"
+  },
+  "statistics": {
+    "name": "White and dark navy",
+    "principal": "#FFFFFF",
+    "ink": "#152137",
+    "accent": "#152137"
+  },
+  "quality-assurance": {
+    "name": "Lime green",
+    "principal": "#B5D94B",
+    "ink": "#152137",
+    "accent": "#4E6B12"
+  }
+}

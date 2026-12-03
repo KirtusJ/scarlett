@@ -14,7 +14,7 @@ This specification governs editorial claims based on a cryptographic comparison.
 
 **CRYP-04 — Editorial disposition.** State which claim the observed outcome supports. A mismatch warrants checking the named file, reference and representation. Its cause remains open until investigated. The responsible editor records the disposition and links the applicable correction notice. [Scarlett Core specification](https://kirtusj.github.io/scarlett/publications/scarlett/modules/core/specification/) · [NIST Secure Hash Standard](https://csrc.nist.gov/pubs/fips/180-4/upd1/final)
 
-## Appendix A. Acceptance checks with an exact byte fixture
+## Appendix A. Verification of a three-byte enclosure
 
 For the positive control, compute SHA-256 over hexadecimal 61 62 63. The expected digest is printed in four successive groups. Join the groups in order for comparison.
 
