@@ -1,0 +1,151 @@
+{
+  "edition": "08",
+  "commission": "Publish the next four overviews and update both catalogues, the library and the shared design system.",
+  "method": "ACR Core 1.0, with a bounded nested review for each cover family.",
+  "release_scope": "Cover renewal with corresponding updates to the interior descriptions, issue identifiers, issue records and publication library.",
+  "references": [
+    "https://www.behance.net/gallery/20305379/Adobe-Photoshop-CC-Splash-Screen-Image",
+    "https://www.michaelrigley.com/work/ae-splash-screen/"
+  ],
+  "web": {
+    "checked_routes": [
+      "/",
+      "design-system/08/",
+      "design-system/08/graphic-review/",
+      "editions/08/"
+    ],
+    "viewport_widths_px": [
+      320,
+      390,
+      1280
+    ],
+    "observed": "All tested pages fit horizontally. All images decoded. Skip to content received first keyboard focus. The library exposed four distinct PDF links."
+  },
+  "limits": [
+    "Production self-check, with no independent external audit or aircraft operational approval.",
+    "Adobe splash artwork provides references for composition. This review does not establish aesthetic equivalence.",
+    "Physical press matching and blind-emboss reproduction were not tested."
+  ],
+  "scarlett": {
+    "files": {
+      "scarlett": {
+        "sha256": "b41a6523bed76ab1af445dc8894e91fde79084ab05238208eca0560a810eb056",
+        "pages": 9,
+        "bookmarks_checked": 25,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "scarlett-splash.png",
+        "native_plate_sha256": "7cab91b33ca13f7da2fff11097b8b9970fc7969a5f0341467debd4f26793b884",
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      },
+      "scarlett-relief": {
+        "sha256": "fcc18baa38be4a5e2d8b12d160ee151d19dbc38af81b6c33cda9933af6ddbceb",
+        "pages": 9,
+        "bookmarks_checked": 25,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "scarlett-cover-relief.png",
+        "native_plate_sha256": "2d2fe35f8ac3e91de23588859449f5b949f1b0ec6cc85269b59426ba51a9060a",
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      }
+    },
+    "nested_review": "https://kirtusj.github.io/scarlett/design-system/08/graphic-review/#scarlett",
+    "reading_case": "Replacement of a corrected working copy. T5 confirms receipt at 10:12 UTC and T6 confirms local replacement at 10:18 UTC."
+  },
+  "acr": {
+    "files": {
+      "acr": {
+        "sha256": "067f14866f9428852ce6a98cb21f482969f29a7872732f0cb7188b79128e8084",
+        "pages": 8,
+        "bookmarks_checked": 25,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "acr-splash.pdf",
+        "native_plate_sha256": "93e5a30228a763c5d6309e610d249d69af70bbe1ea1a966f17ad8a7ead0b857a",
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      },
+      "acr-relief": {
+        "sha256": "407a3d92252ca5c3a13368cd62922ed4e41d2df6e3a41c5ab8c21ff3b448338d",
+        "pages": 8,
+        "bookmarks_checked": 25,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "acr-cover-relief.png",
+        "native_plate_sha256": "72e6075dbfb88b33d5f08d38f449c5bfe9124b71b255c33aa34182e34e3e756b",
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      }
+    },
+    "nested_review": "https://kirtusj.github.io/scarlett/design-system/08/graphic-review/#acr",
+    "reading_case": "A complete, partial and unreadable view of the same frozen register. Only the complete view supports the scoped refutation."
+  },
+  "pdf_sha256": {
+    "scarlett": "b41a6523bed76ab1af445dc8894e91fde79084ab05238208eca0560a810eb056",
+    "scarlett-relief": "fcc18baa38be4a5e2d8b12d160ee151d19dbc38af81b6c33cda9933af6ddbceb",
+    "acr": "067f14866f9428852ce6a98cb21f482969f29a7872732f0cb7188b79128e8084",
+    "acr-relief": "407a3d92252ca5c3a13368cd62922ed4e41d2df6e3a41c5ab8c21ff3b448338d"
+  }
+}
