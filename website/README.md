@@ -1,0 +1,13 @@
+# Scarlett organizational website
+
+The [public website](https://kirtusj.github.io/scarlett/scarlett/) introduces Scarlett’s research, publishing, software, technical modules, organizational identity and use of ACR. The [publication portal](https://kirtusj.github.io/scarlett/publications/) holds the issued guides, source records, verification and notices. ACR maintains its own [protocol repository](https://github.com/KirtusJ/acr-protocol).
+
+## Source and publication
+
+The six HTML pages, shared stylesheet, artwork and licensed font are static files. Serve this directory with any static web server. For a local preview, run `python -m http.server 8000 --directory website` from the repository root and open `http://localhost:8000/`. The publication and source links lead to their canonical public addresses.
+
+The contents of this directory, apart from this documentation, are published under `scarlett/` on the repository’s `gh-pages` branch. The organizational site and publication library can therefore keep their existing addresses. Changes to site navigation should be checked at narrow and wide widths, with the keyboard and with JavaScript disabled.
+
+## Artwork and typography
+
+The illustrations are approved Scarlett and ACR assets from the [artwork library](https://kirtusj.github.io/scarlett/design-system/identity/). The joint portrait uses its approved full-size and reduced rasters for responsive display. The typeface and its license are in `media/`. The [design system](https://kirtusj.github.io/scarlett/design-system/) documents use across both identities.

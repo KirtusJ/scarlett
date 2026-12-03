@@ -2,13 +2,17 @@
 
 [![Scarlett in profile, with a blue cheek and layered green mantle feathers](branding/library/scarlett-page-colour/high.png)](https://kirtusj.github.io/scarlett/scarlett/)
 
-Scarlett is a research, development and publishing organization. It conducts its own investigations, develops tools and publishes its findings. It also works with external research teams and publicists, and provides a publication platform for individuals and organizations.
+Scarlett undertakes technical research and publishes work by its researchers and outside contributors. This repository holds the methods, worked examples and publication records needed to trace a claim to its source or establish which copy of a report was issued.
+
+[Scarlett website](https://kirtusj.github.io/scarlett/scarlett/) · [Publication library](https://kirtusj.github.io/scarlett/publications/documents/) · [Static website source](website/)
 
 ## Research, publishing and technical products
 
-The Scarlett brand encompasses the Core and six specialist modules, the operating-system work known as Scarlett OS / ACR OS, and publications issued under the Scarlett name. Core sets out the shared review method. The six specialist modules define what evidence a reviewer needs for a particular discipline. The operating system lets a reviewer inspect task and participant status in a review register and verify a saved snapshot. A Scarlett paper or report identifies its authors, evidence and release record.
+Scarlett OS / ACR OS supports inspection of a review register. Core and the six specialist modules supply the written methods. An editor assessing a reported measurement can consult Science for the observation conditions and Statistics for the population and denominator behind a reported rate.
 
-Scarlett uses Adversarial Claim Review (ACR) to examine claims in its research, development and publications. ACR can also be used independently. Within Scarlett, a review can draw on a specialist module when its commission calls for that discipline. [Organization and catalogue](https://kirtusj.github.io/scarlett/scarlett/) · [ACR protocol](https://github.com/KirtusJ/acr-protocol)
+Adversarial Claim Review governs the examination of claims in Scarlett. A review records what the evidence supports and leaves the release decision with its designated owner. Other organizations can apply ACR independently. [Software and module catalogue](https://kirtusj.github.io/scarlett/scarlett/technology/) · [ACR protocol](https://github.com/KirtusJ/acr-protocol)
+
+Use the [saved PDF checker](https://kirtusj.github.io/scarlett/verify/) to identify a file and the notices indexed for it. Each notice names the affected document, printed cover or catalogue entry. [Publication notices](https://kirtusj.github.io/scarlett/corrections/)
 
 ## Scarlett Brand and technical publications
 
