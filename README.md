@@ -2,7 +2,7 @@
 
 [![Scarlett in profile, with a blue cheek and layered green mantle feathers](branding/scarlett-colour.png)](https://kirtusj.github.io/scarlett/publications/scarlett/tiers/)
 
-Scarlett provides editorial standards for organizations that publish technical reports, briefs and proceedings. Teams use Core to identify the work, attribute contributions, document release authority and give readers a reliable way to find corrections. Six specialist modules define the evidence required to support claims in their respective disciplines.
+Scarlett provides editorial standards for organizations that publish technical reports, briefs and proceedings. It relies on Adversarial Claim Review (ACR) to test the claims those publications carry. Scarlett Core identifies the work and its contributors, records who can authorize release and gives readers a route to corrections. [ACR protocol and governing references](https://github.com/KirtusJ/acr-protocol)
 
 ## Scarlett Core publications by audience
 
@@ -16,7 +16,7 @@ The Enterprise guides follow a controlled bulletin through release and distribut
 
 ## Specialist publications and their scope
 
-Each discipline provides one overview and one specification for every Scarlett audience. Optional applications may support a particular audience while preserving access to every Core function. The independent ACR protocol applies the same review method across all three tiers.
+Each discipline provides one overview and one specification for every Scarlett audience. Optional applications may support a particular audience while preserving access to every Core function. A reviewer working within Scarlett can use the relevant module’s criteria to assess a claim under ACR.
 
 | Module and subject | Overview | Specification |
 | --- | --- | --- |
