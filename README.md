@@ -42,6 +42,10 @@ The guide follows Scarlett鈥檚 portrait from the cover to the smaller officers鈥
 
 When crediting a quotation, consult the W3C definitions for the passage and its source. Compare its intended use with the catalogue register. The cover examples in the source register describe choices made by their respective publishers. [Publication sources](https://kirtusj.github.io/scarlett/design-system/sources/) 路 [Cited passage](https://kirtusj.github.io/scarlett/design-system/sources/#text-quote-selector) 路 [Related publication deposits](https://kirtusj.github.io/scarlett/archive/#sources-deposits)
 
+## References for requirements and acceptance examples
+
+A printed reference such as ENG-04 opens the paragraph about transferring an engineering result to another configuration. The index also identifies the corresponding PDF page. The citation record keeps the requirement, the actual evidence and the publication decision together. [Engineering requirement](https://kirtusj.github.io/scarlett/publications/scarlett/modules/engineering/specification/#ENG-04) 路 [Printed reference index](https://kirtusj.github.io/scarlett/publications/documents/requirements/) 路 [Download the citation record](design-system/templates/specification-citation.md)
+
 ## Identifying a printed passage or a complete file
 
 A sheet marked SC-05.3 leads to the catalogue quotation and its source. Compare its heading and page number before applying a publication notice. [Find a printed section](https://kirtusj.github.io/scarlett/design-system/section-finder/)
