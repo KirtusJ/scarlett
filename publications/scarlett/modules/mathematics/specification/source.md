@@ -4,6 +4,10 @@ This specification covers a result presented as following from mathematical prem
 
 This specification covers a result presented as following from mathematical premises in a Scarlett publication. It applies to the person writing the derivation and the reviewer checking it. Scarlett Core governs the publication record and its disposition. A formally correct result still requires a justified mapping before it can describe a particular physical or administrative system.
 
+**AI in this publication**
+
+When an AI assistant proposes a counting rule, state the domain and show how it treats a shared label. Test the proposed rule on both disjoint sets and overlapping sets. A passing example supports that instance. A general conclusion needs a proof covering the stated domain.
+
 ## Statement, domain and inference
 
 **MATH-01 — Quantification and definitions.** State the objects, their domain, the intended conclusion and any restrictions. Define equality, units and notation wherever they affect the result. An assertion about all finite sets must be readable as such. A computation on two named lists must identify the lists and the rule for turning them into sets.

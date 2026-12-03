@@ -4,6 +4,10 @@ This specification governs editorial claims based on a cryptographic comparison.
 
 This specification governs editorial claims based on a cryptographic comparison. Its worked case compares a received file with a publisher-controlled reference using SHA-256. The contributor supplies the evidence for the comparison. Scarlett Core governs the publication record, credit and correction route.
 
+**AI in this publication**
+
+When AI proposes an integrity check, specify the exact bytes and identify the source of the expected value. Run the comparison and retain the observed output. For the three-character test file, a trailing newline changes the input and therefore the digest.
+
 ## Identifying the object and the expected value
 
 **CRYP-01 — Object and representation.** Identify the file as received, its byte length, algorithm and the exact representation hashed. Specify any conversion if a claim expressly concerns a converted representation. For the saved-file claim, read the original bytes. Name the reference item separately so the calculation can be repeated on the same objects.

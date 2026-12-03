@@ -2,6 +2,8 @@
 
 The [public website](https://kirtusj.github.io/scarlett/scarlett/) introduces Scarlett’s research, publishing, software, technical modules, organizational identity and use of ACR. The [publication portal](https://kirtusj.github.io/scarlett/publications/) holds the issued guides, source records, verification and notices. ACR maintains its own [protocol repository](https://github.com/KirtusJ/acr-protocol).
 
+The [AI practice guide](https://kirtusj.github.io/scarlett/scarlett/technology/#artificial-intelligence) connects Scarlett’s research, development and publishing work with evidence from a completed delivery check. The [ACR case](https://kirtusj.github.io/scarlett/scarlett/claim-review/#ai-review) shows how an assessor tests a model’s proposed finding against a register.
+
 ## Source and publication
 
 The six HTML pages, shared stylesheet, artwork and licensed font are static files. Serve this directory with any static web server. For a local preview, run `python -m http.server 8000 --directory website` from the repository root and open `http://localhost:8000/`. The publication and source links lead to their canonical public addresses.

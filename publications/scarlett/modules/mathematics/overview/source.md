@@ -4,6 +4,10 @@ Scarlett Mathematics is for publications whose conclusion depends on a definitio
 
 Scarlett Mathematics is for publications whose conclusion depends on a definition, a derivation or a proof. The contributor makes the statement precise enough that a reader can test a boundary case or exhibit a counterexample. The editor can then tell which part of an argument applies to a particular register and which part applies generally.
 
+**AI in this publication**
+
+An AI assistant asked to combine catalogues may add their lengths and count Q twice. Listing the distinct labels P, Q, R and S exposes the overlap. The calculation gives four labels under the stated rule.
+
 ## A counting claim from two catalogues
 
 Suppose the first catalogue lists the distinct labels P, Q and R. The second lists Q and S. An editor preparing a combined index proposes five distinct labels because the lists contain three and two entries. Counting entries this way gives five appearances. The combined index contains four distinct labels because Q occurs in both catalogues.

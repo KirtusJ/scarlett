@@ -2,7 +2,7 @@
 
 [![Scarlett in profile, with a blue cheek and layered green mantle feathers](branding/library/scarlett-page-colour/high.png)](https://kirtusj.github.io/scarlett/scarlett/)
 
-Scarlett undertakes technical research and publishes work by its researchers and outside contributors. This repository holds the methods, worked examples and publication records needed to trace a claim to its source or establish which copy of a report was issued.
+Scarlett uses AI in research, software development and technical publishing. An assistant can compare observations, draft a test or challenge an interpretation. The published guides show how a reviewer checks the result against the original record and identifies who can authorize release. [AI in Scarlett’s work](https://kirtusj.github.io/scarlett/scarlett/technology/#artificial-intelligence)
 
 [Scarlett website](https://kirtusj.github.io/scarlett/scarlett/) · [Publication library](https://kirtusj.github.io/scarlett/publications/documents/) · [Static website source](website/)
 

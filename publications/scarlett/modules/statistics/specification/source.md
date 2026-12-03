@@ -4,6 +4,10 @@ This specification governs statistical statements in Scarlett publications. The 
 
 This specification governs statistical statements in Scarlett publications. The contributor defines the population, observation unit, estimator or descriptive calculation, and the uncertainty the evidence supports. The publication inherits the source, credit and correction requirements in Scarlett Core.
 
+**AI in this publication**
+
+If AI supplies a percentage, reproduce the numerator and denominator from the eligible records. For three corrections among ten observed sheets, report 30% among observed sheets. With two outcomes missing from twelve eligible sheets, the possible proportion across all twelve runs from 25% to about 41.7%.
+
 ## Population, units and admissible records
 
 **STAT-01 — Target quantity.** Identify the population, unit, period and outcome condition before calculating. State whether the quantity describes records held, outcomes among observed units or an inference about a wider population. Define eligibility and repeat handling. Several events for one sheet need an explicit aggregation rule before they can be counted as sheets.

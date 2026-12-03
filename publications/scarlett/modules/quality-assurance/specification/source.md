@@ -4,6 +4,10 @@ This specification defines the editorial evidence required for a Scarlett inspec
 
 This specification defines the editorial evidence required for a Scarlett inspection or exception report. It applies to the author preparing the status account and the reviewer checking its scope. Scarlett Core governs contributor credit, distribution, corrections and the publication decision.
 
+**AI in this publication**
+
+For an AI-assisted inspection, record the requirement, checked object and observed exception. After a correction, inspect the affected proof and retain the recheck result. A model’s statement that it fixed a caption leaves the verification step open until the corrected object has been examined.
+
 ## Inspection basis and exception record
 
 **QA-01 — Inspection scope.** Record the governing acceptance criterion, the item and configuration examined, the extent of inspection and the inspector. State whether the observations cover the complete population or selected items. A finding against one item requires its locator and the observed condition.

@@ -4,6 +4,10 @@ This specification applies when a Scarlett publication reports verification of a
 
 This specification applies when a Scarlett publication reports verification of an engineering requirement. The contributor supplies the requirement, configuration and evidence of the check. Scarlett Core supplies the common rules for attribution, correction and release.
 
+**AI in this publication**
+
+If AI drafts a test report, verify the requirement identifier, configuration and measured result against the run record. Apply the stated acceptance interval to that measurement. Record the authority for any subsequent release separately from the result of the dimensional check.
+
 ## Configuration and the decision rule
 
 **ENG-01 — Requirement and scope.** Identify the requirement, its source and the function, property or interface being examined. Record the units, threshold, interval endpoints and decision rule when relevant. If the applicable requirement is missing, describe the observation and identify the outstanding comparison.

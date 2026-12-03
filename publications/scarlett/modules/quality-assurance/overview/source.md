@@ -4,6 +4,10 @@ Scarlett Quality Assurance is for a publication that reports an inspection again
 
 Scarlett Quality Assurance is for a publication that reports an inspection against an agreed criterion, the treatment of a discrepancy and the evidence for closing it. Readers should be able to identify what was inspected, what failed and which office made each subsequent decision.
 
+**AI in this publication**
+
+An AI assistant can flag a caption missing its source identifier and draft a correction. A fresh inspection of the corrected proof provides evidence of closure. Retain the original failure, the changed caption and the recheck so a reader can follow the disposition.
+
 ## From a failed inspection to a checked correction
 
 A fictional catalogue requires every figure caption to carry its source identifier. Inspector Lee checks four captions in proof K. Figures 1, 2 and 4 carry the required identifier. Figure 3 lacks it. Lee opens exception E7 against Figure 3 and refers the proof to the editor. Three captions satisfy the criterion, but the finding on Figure 3 still applies to proof K.

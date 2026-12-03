@@ -4,6 +4,10 @@ An organizational publication may pass through several offices before it reaches
 
 An organizational publication may pass through several offices before it reaches the people who use it. Each office records the object it examined, its authority and the time its decision took effect. This specification gives the five common Core requirements and the acceptance case for Enterprise.
 
+**AI in this publication**
+
+When AI compares office records, retain the cutoff and identifiers used to match entries. Verify receipt and implementation as separate events. The release record identifies the decision owner and any required approval alongside the observed evidence.
+
 ## Publication identity and ownership
 
 **CORE-01 — Identifying the publication.** Give the work a title, issuing office, publication date, named document type and stable route to its publication record or document page. Identify a specialist contribution by its full Scarlett module name. Carry the title or an unambiguous short form, page number and recovery address onto printed reading pages. A colleague who receives one sheet must be able to locate the corresponding passage and inspect applicable notices.

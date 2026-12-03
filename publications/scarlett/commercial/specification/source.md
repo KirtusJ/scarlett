@@ -4,6 +4,10 @@ A client engagement brings distinct responsibilities for preparation, review, ac
 
 A client engagement brings distinct responsibilities for preparation, review, acceptance and distribution. The handover identifies the deliverable and the terms recorded for its use. This specification gives the five common Core requirements and the acceptance case for Commercial.
 
+**AI in this publication**
+
+When AI assists a delivery review, identify the agreed criterion, the delivered object and the inspection actually performed. Record an unresolved discrepancy in the handover and obtain acceptance from the party designated by the engagement.
+
 ## Publication identity and ownership
 
 **CORE-01 — Identifying the publication.** Give the work a title, issuing office, publication date, named document type and stable route to its publication record or document page. Identify a specialist contribution by its full Scarlett module name. Carry the title or an unambiguous short form, page number and recovery address onto printed reading pages. A colleague who receives one sheet must be able to locate the corresponding passage and inspect applicable notices.

@@ -4,6 +4,10 @@ Use Scarlett Statistics when a publication turns records into a count, rate, est
 
 Use Scarlett Statistics when a publication turns records into a count, rate, estimate or statement of uncertainty. The reader needs to know which units were eligible, which had usable observations and how the calculation handles the rest. A percentage can be arithmetically correct and still answer a different question from the one in the headline.
 
+**AI in this publication**
+
+An AI assistant could report that three of ten inspected sheets needed a correction. The register contains twelve eligible sheets and two missing outcomes. Check the denominator before describing a rate for all twelve. The observed three in ten applies to the sheets with recorded outcomes.
+
 ## Two rates from the same inspection records
 
 A fictional editor receives a register of twelve distinct eligible proof sheets. Inspectors recorded ten outcomes. Three recorded sheets needed a caption correction and seven did not. Two eligible sheets had no recorded inspection outcome. Each sheet contributes at most once.

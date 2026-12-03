@@ -4,6 +4,10 @@ An individual author can keep the source, permission and correction record with 
 
 An individual author can keep the source, permission and correction record with the work itself. A reader who receives the published file still needs a route back to its evidence and notices. This specification gives the five common Core requirements and the acceptance case for Personal.
 
+**AI in this publication**
+
+For a quotation identified by AI, retain the source, location and words actually checked. If the assistant can supply only a proposed citation, keep the attribution open. Record the author’s subsequent decision separately from the proposed match.
+
 ## Publication identity and ownership
 
 **CORE-01 — Identifying the publication.** Give the work a title, issuing office, publication date, named document type and stable route to its publication record or document page. Identify a specialist contribution by its full Scarlett module name. Carry the title or an unambiguous short form, page number and recovery address onto printed reading pages. A colleague who receives one sheet must be able to locate the corresponding passage and inspect applicable notices.
