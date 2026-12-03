@@ -1,0 +1,155 @@
+{
+  "checkedBy": "Codex using Chromium, 3 December 2026",
+  "entryPages": [
+    "/scarlett/",
+    "/scarlett/scarlett/",
+    "/scarlett/acr/",
+    "/scarlett/design-system/",
+    "/scarlett/design-system/04/",
+    "/scarlett/design-system/04/examples/",
+    "/scarlett/design-system/04/roster/",
+    "/scarlett/archive/",
+    "/scarlett/corrections/",
+    "/scarlett/editions/01/",
+    "/scarlett/records/sc-br-01/",
+    "/scarlett/records/acr-ov-01/",
+    "/scarlett/editions/02/",
+    "/scarlett/records/sc-br-02/",
+    "/scarlett/records/acr-ov-02/",
+    "/scarlett/editions/03/",
+    "/scarlett/records/sc-br-03/",
+    "/scarlett/records/acr-ov-03/",
+    "/scarlett/editions/04/",
+    "/scarlett/records/sc-br-04/",
+    "/scarlett/records/acr-ov-04/"
+  ],
+  "viewports": [
+    {
+      "width": 320,
+      "height": 568,
+      "downloadBottoms": [
+        324,
+        324,
+        548,
+        548
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "downloadBottoms": [
+        324,
+        324,
+        504,
+        504
+      ]
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "downloadBottoms": [
+        524,
+        524,
+        524,
+        524
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "downloadBottoms": [
+        598,
+        598,
+        598,
+        598
+      ]
+    }
+  ],
+  "keyboardDownloadsAndResources": [
+    "/scarlett/scarlett/",
+    "/scarlett/editions/04/scarlett.pdf",
+    "/scarlett/editions/04/scarlett-relief.pdf",
+    "/scarlett/acr/",
+    "/scarlett/editions/04/acr.pdf",
+    "/scarlett/editions/04/acr-relief.pdf",
+    "/scarlett/design-system/",
+    "/scarlett/corrections/",
+    "/scarlett/archive/"
+  ],
+  "imagesSuppressed": "Identifiers, edition and subject remained visible.",
+  "contrastSamples": [
+    {
+      "element": "p",
+      "ratio": 21
+    },
+    {
+      "element": ".nav a",
+      "ratio": 15.15
+    },
+    {
+      "element": ".button",
+      "ratio": 13.33
+    },
+    {
+      "element": ".kicker",
+      "ratio": 21
+    }
+  ],
+  "localTargets": 114,
+  "broken": [],
+  "familyRecordsChecked": [
+    "sc-br-01",
+    "sc-br-02",
+    "sc-br-03",
+    "sc-br-04",
+    "acr-ov-01",
+    "acr-ov-02",
+    "acr-ov-03",
+    "acr-ov-04"
+  ],
+  "portraitsChecked": [
+    "kai",
+    "rodrick",
+    "scarlett",
+    "scout",
+    "taylor"
+  ],
+  "printTokenChecks": [
+    {
+      "document": "scarlett",
+      "readingPage": 3,
+      "paper": "#FAF7EF",
+      "ink": "#000000",
+      "heading": "#842D37",
+      "link": "#000000"
+    },
+    {
+      "document": "scarlett-relief",
+      "readingPage": 3,
+      "paper": "#FFFFFF",
+      "ink": "#000000",
+      "heading": "#000000",
+      "link": "#000000"
+    },
+    {
+      "document": "acr",
+      "readingPage": 3,
+      "paper": "#FFFFFF",
+      "ink": "#000000",
+      "heading": "#000000",
+      "link": "#000000"
+    },
+    {
+      "document": "acr-relief",
+      "readingPage": 3,
+      "paper": "#FFFFFF",
+      "ink": "#000000",
+      "heading": "#000000",
+      "link": "#000000"
+    }
+  ],
+  "displayFontCheck": "Loaded Libre Bodoni Regular 400 for the roster headings.",
+  "portraitPairReview": "Taylor’s colour and neutral relief carry her ribbed hardhat; each plate retains the eye, bill and raised tail. All five colour and relief pairs were visually reviewed.",
+  "observedAndCorrected": "The predecessor gave a 404 at the parent directory of its saved PDF downloads. Edition directories now resolve, and an earlier correction fragment reaches the verification record for the exact family. The guide also specifies distinct web and PDF colour tokens.",
+  "scope": "Local browser and route checks. Public download integrity is verified separately. Independent reader testing and physical press proofing remain open."
+}
