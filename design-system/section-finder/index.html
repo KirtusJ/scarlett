@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find a printed section · Scarlett and ACR</title>
+<meta name="description" content="Match the section code on a loose Scarlett or ACR page to the current reader, printed page and publication notices.">
+<style>:root{color:#1b1b1e;background:#fff;font:100%/1.55 Arial,Helvetica,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0}
+header,main,.skip{width:min(100% - 2rem,57rem);margin-inline:auto}
+.skip{display:block;font-size:.9rem;padding:.4rem 0}
+header{border-bottom:1px solid #acaeb1;padding:.8rem 0}
+header span{padding-inline:.4em}
+main{padding:clamp(2rem,5vw,4rem) 0 2rem}
+a{color:#222834;text-decoration:underline;text-underline-offset:.17em;text-decoration-thickness:.08em;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:.15em}
+:focus-visible{outline:3px solid #57469d;outline-offset:3px}
+h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.035em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(2.7rem,6.5vw,5.4rem);margin:0 0 .8rem}
+h2{font-size:clamp(1.7rem,3.6vw,2.8rem);margin:0 0 .55rem}
+p{max-width:74ch;margin:.55rem 0}
+.lead{font-size:clamp(1.1rem,1.6vw,1.3rem);max-width:60ch}
+#lookup{max-width:43rem;margin:1.55rem 0}
+label{display:block;font-weight:bold}
+.hint,.cover-note,.family-note{font-size:.96rem}
+.hint{color:#46474a;margin:.15rem 0 .6rem}
+.controls{display:flex;align-items:stretch;flex-wrap:wrap;gap:.55rem}
+input,button{font:inherit;min-height:2.8rem}
+input{border:1px solid #777b81;padding:.45rem .65rem;border-radius:0;width:min(100%,21rem);min-width:0}
+button{background:#202329;color:white;border:1px solid #202329;padding:.45rem 1rem;cursor:pointer;font-weight:600}
+button:hover{background:#383b40}
+#result:not(:empty){border-left:3px solid #646b78;padding:.4rem .85rem;margin-top:.8rem;background:#f4f4f5}
+#result p{margin:.28rem 0}
+.contents{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem;border-block:1px solid #999a9d;padding:.7rem 0;margin:1.4rem 0 1.7rem}
+.family,.limits{margin-top:2.35rem}
+.examples h2{font-size:clamp(1.45rem,2.5vw,1.9rem)}
+.family-note{margin-bottom:.9rem}
+.sheet{display:grid;grid-template-columns:4.2rem minmax(0,1fr);column-gap:1rem;border-top:1px solid #b6b6b9;padding:.8rem 0 .9rem}
+.folio{font-variant-numeric:tabular-nums;font-size:.93rem;color:#46474a;margin:.1rem 0}
+h3{font:600 1.08rem/1.35 Arial,Helvetica,sans-serif;margin:0}
+.sheet ul{margin:.35rem 0 0;padding-left:1.25rem}
+.sheet li{margin:.25rem 0}
+footer{border-top:1px solid #a7a9aa;margin-top:1.5rem;padding-top:.8rem}
+.paper{display:none}
+[id]{scroll-margin-top:1rem}
+@media(max-width:32rem){.sheet{grid-template-columns:1fr;gap:.15rem}.controls input{width:100%}}
+@media print{
+ @page{margin:15mm;size:auto}
+ :root{font:11pt/1.3 Arial,sans-serif;color:#000}
+ .skip,header,#lookup,.contents,footer,noscript{display:none}
+ main{width:100%;padding:0}
+ h1{font-size:24pt}h2{font-size:18pt;break-after:avoid}h3{font-size:11pt}
+ p,.lead{max-width:none}
+ .lead{font-size:12pt}
+ .paper{display:block;overflow-wrap:anywhere}
+ .examples,.family,.limits{margin-top:1em}
+ .sheet{grid-template-columns:3.65rem minmax(0,1fr);padding:2mm 0;break-inside:avoid}
+ .family-note{break-after:avoid}
+ .folio,.family-note,.cover-note{font-size:10pt;color:#111}
+ a{color:#000}
+ .sheet ul{margin-top:.15em}
+ .sheet li{margin:.15em 0}
+}
+</style></head>
+<body><a class="skip" href="#main">Skip to section finder</a>
+<header><nav aria-label="Breadcrumb"><a href="/scarlett/">Publication library</a><span aria-hidden="true"> / </span><a href="/scarlett/design-system/">Design system</a></nav></header>
+<main id="main" tabindex="-1"><h1>Find a printed section</h1>
+<p class="lead">Use the section code on a loose Scarlett or ACR page to find its heading in the current guide. Compare the wording on the sheet with the passage you open.</p>
+<div id="lookup" tabindex="-1"><form hidden><label for="code">Section or historical publication code</label>
+<p class="hint" id="format-hint">For example, enter SC-05.3 or AC-04.1. Spaces and lowercase letters work.</p>
+<div class="controls"><input id="code" name="code" type="text" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="format-hint"><button type="submit">Find section</button></div></form>
+<div id="result" role="status" aria-live="polite" aria-atomic="true"></div></div>
+<noscript><p>Browse either list below to match the code on your sheet.</p></noscript>
+<nav class="contents" aria-label="Browse the section finder"><a href="#scarlett">Scarlett sections</a><a href="#acr">ACR sections</a><a href="#limitations">Identifying a loose sheet</a></nav>
+<p class="paper">On paper, open <b>kirtusj.github.io/scarlett/design-system/section-finder/</b> and enter the printed section code.</p>
+<section class="examples" aria-labelledby="examples"><h2 id="examples">Two ways to check the catalogue case</h2>
+<div><p><a href="/scarlett/publications/scarlett/#SC-05.3">SC-05.3 · Scarlett, page 5</a> traces EX-12 to C17. The quoted words match, but C17 identifies a different photograph from the one beside the quotation in proof B.</p>
+<p><a href="/scarlett/publications/acr/#AC-04.1">AC-04.1 · ACR, page 4</a> compares the photograph and its use. C18 records a crop check for an exhibition panel. C19 records a caption check for the catalogue.</p></div></section>
+<section class="family" aria-labelledby="scarlett"><h2 id="scarlett">Scarlett sections</h2><p class="family-note"><a href="/scarlett/records/scarlett/#notices">Scarlett publication record and notices</a> · <a href="/scarlett/publications/scarlett/">Read Scarlett brand overview</a></p><div class="sheet"><p class="folio">Page 1</p><div class="sections"><h3><a href="/scarlett/publications/scarlett/#SC-01" data-code="SC-01" data-page="1" data-name="Scarlett brand overview">Cover · Scarlett brand overview</a></h3><p class="cover-note">The cover shows the publication name and record address. Its web anchor is SC-01.</p></div></div><div class="sheet"><p class="folio">Page 2</p><div class="sections"><h3><a href="/scarlett/publications/scarlett/#SC-02" data-code="SC-02" data-page="2" data-name="Table of contents and section references">SC-02 · Table of contents and section references</a></h3></div></div><div class="sheet"><p class="folio">Page 3</p><div class="sections"><h3><a href="/scarlett/publications/scarlett/#SC-03" data-code="SC-03" data-page="3" data-name="Authorship and attribution in Scarlett publications">SC-03 · Authorship and attribution in Scarlett publications</a></h3><ul><li><a href="/scarlett/publications/scarlett/#SC-03.1" data-code="SC-03.1" data-page="3" data-name="Club appointments and individual contributions">SC-03.1 · Club appointments and individual contributions</a></li><li><a href="/scarlett/publications/scarlett/#SC-03.2" data-code="SC-03.2" data-page="3" data-name="Attribution of quoted words and reviewed evidence">SC-03.2 · Attribution of quoted words and reviewed evidence</a></li><li><a href="/scarlett/publications/scarlett/#SC-03.3" data-code="SC-03.3" data-page="3" data-name="Reporting attendance in the workshop proceedings">SC-03.3 · Reporting attendance in the workshop proceedings</a></li></ul></div></div><div class="sheet"><p class="folio">Page 4</p><div class="sections"><h3><a href="/scarlett/publications/scarlett/#SC-04" data-code="SC-04" data-page="4" data-name="Reproduction of the Scarlett and Rodrick portrait">SC-04 · Reproduction of the Scarlett and Rodrick portrait</a></h3><ul><li><a href="/scarlett/publications/scarlett/#SC-04.1" data-code="SC-04.1" data-page="4" data-name="Feather structure and colour in the joint portrait">SC-04.1 · Feather structure and colour in the joint portrait</a></li><li><a href="/scarlett/publications/scarlett/#SC-04.2" data-code="SC-04.2" data-page="4" data-name="The officers’ comparison of two catalogue proofs">SC-04.2 · The officers’ comparison of two catalogue proofs</a></li></ul></div></div><div class="sheet"><p class="folio">Page 5</p><div class="sections"><h3><a href="/scarlett/publications/scarlett/#SC-05" data-code="SC-05" data-page="5" data-name="Correction of the West Hall catalogue quotation">SC-05 · Correction of the West Hall catalogue quotation</a></h3><ul><li><a href="/scarlett/publications/scarlett/#SC-05.1" data-code="SC-05.1" data-page="5" data-name="The photograph and intended use covered by the crop check">SC-05.1 · The photograph and intended use covered by the crop check</a></li><li><a href="/scarlett/publications/scarlett/#SC-05.2" data-code="SC-05.2" data-page="5" data-name="The change authorised by notice CN-14">SC-05.2 · The change authorised by notice CN-14</a></li><li><a href="/scarlett/publications/scarlett/#SC-05.3" data-code="SC-05.3" data-page="5" data-name="Source and placement of extract EX-12">SC-05.3 · Source and placement of extract EX-12</a></li></ul></div></div><div class="sheet"><p class="folio">Page 6</p><div class="sections"><h3><a href="/scarlett/publications/scarlett/#SC-06" data-code="SC-06" data-page="6" data-name="Distribution and receipt of correction notice CN-14">SC-06 · Distribution and receipt of correction notice CN-14</a></h3><ul><li><a href="/scarlett/publications/scarlett/#SC-06.1" data-code="SC-06.1" data-page="6" data-name="Acknowledgements received by the 10:05 UTC cutoff">SC-06.1 · Acknowledgements received by the 10:05 UTC cutoff</a></li><li><a href="/scarlett/publications/scarlett/#SC-06.2" data-code="SC-06.2" data-page="6" data-name="Evidence required from the Print desk">SC-06.2 · Evidence required from the Print desk</a></li></ul></div></div><div class="sheet"><p class="folio">Page 7</p><div class="sections"><h3><a href="/scarlett/publications/scarlett/#SC-07" data-code="SC-07" data-page="7" data-name="Officers and members of Scarlett’s Debate Club">SC-07 · Officers and members of Scarlett’s Debate Club</a></h3><ul><li><a href="/scarlett/publications/scarlett/#SC-07.1" data-code="SC-07.1" data-page="7" data-name="Scarlett and Rodrick in the catalogue meeting">SC-07.1 · Scarlett and Rodrick in the catalogue meeting</a></li><li><a href="/scarlett/publications/scarlett/#SC-07.2" data-code="SC-07.2" data-page="7" data-name="Kai, Scout and Taylor in Scarlett OS">SC-07.2 · Kai, Scout and Taylor in Scarlett OS</a></li></ul></div></div><div class="sheet"><p class="folio">Page 8</p><div class="sections"><h3><a href="/scarlett/publications/scarlett/#SC-08" data-code="SC-08" data-page="8" data-name="Appendix A. Publication identity and source records">SC-08 · Appendix A. Publication identity and source records</a></h3><ul><li><a href="/scarlett/publications/scarlett/#SC-08.1" data-code="SC-08.1" data-page="8" data-name="Print reproduction of the officers’ identifying features">SC-08.1 · Print reproduction of the officers’ identifying features</a></li><li><a href="/scarlett/publications/scarlett/#SC-08.2" data-code="SC-08.2" data-page="8" data-name="Source references for quotations and publication updates">SC-08.2 · Source references for quotations and publication updates</a></li><li><a href="/scarlett/publications/scarlett/#SC-08.3" data-code="SC-08.3" data-page="8" data-name="Identifying a saved PDF or a detached page">SC-08.3 · Identifying a saved PDF or a detached page</a></li></ul></div></div><div class="sheet"><p class="folio">Page 9</p><div class="sections"><h3><a href="/scarlett/publications/scarlett/#SC-09" data-code="SC-09" data-page="9" data-name="Appendix B. Acknowledgement and action at the receiving desks">SC-09 · Appendix B. Acknowledgement and action at the receiving desks</a></h3><ul><li><a href="/scarlett/publications/scarlett/#SC-09.1" data-code="SC-09.1" data-page="9" data-name="The records of delivery and local replacement">SC-09.1 · The records of delivery and local replacement</a></li><li><a href="/scarlett/publications/scarlett/#SC-09.2" data-code="SC-09.2" data-page="9" data-name="The release editor’s follow-up with Layout">SC-09.2 · The release editor’s follow-up with Layout</a></li></ul></div></div><div class="sheet"><p class="folio">Page 10</p><div class="sections"><h3><a href="/scarlett/publications/scarlett/#SC-10" data-code="SC-10" data-page="10" data-name="Appendix C. Evidence from the print-room handover">SC-10 · Appendix C. Evidence from the print-room handover</a></h3></div></div><div class="sheet"><p class="folio">Page 11</p><div class="sections"><h3><a href="/scarlett/publications/scarlett/#SC-11" data-code="SC-11" data-page="11" data-name="Appendix D. Editorial scope of the seven Scarlett modules">SC-11 · Appendix D. Editorial scope of the seven Scarlett modules</a></h3></div></div></section><section class="family" aria-labelledby="acr"><h2 id="acr">ACR sections</h2><p class="family-note"><a href="/scarlett/records/acr/#notices">ACR publication record and notices</a> · <a href="/scarlett/publications/acr/">Read Adversarial Claim Review</a></p><div class="sheet"><p class="folio">Page 1</p><div class="sections"><h3><a href="/scarlett/publications/acr/#AC-01" data-code="AC-01" data-page="1" data-name="Adversarial Claim Review">Cover · Adversarial Claim Review</a></h3><p class="cover-note">The cover shows the publication name and record address. Its web anchor is AC-01.</p></div></div><div class="sheet"><p class="folio">Page 2</p><div class="sections"><h3><a href="/scarlett/publications/acr/#AC-02" data-code="AC-02" data-page="2" data-name="Table of contents and section references">AC-02 · Table of contents and section references</a></h3></div></div><div class="sheet"><p class="folio">Page 3</p><div class="sections"><h3><a href="/scarlett/publications/acr/#AC-03" data-code="AC-03" data-page="3" data-name="Authority and scope of the Figure 6 commission">AC-03 · Authority and scope of the Figure 6 commission</a></h3><ul><li><a href="/scarlett/publications/acr/#AC-03.1" data-code="AC-03.1" data-page="3" data-name="The claim and the evidence required to test it">AC-03.1 · The claim and the evidence required to test it</a></li><li><a href="/scarlett/publications/acr/#AC-03.2" data-code="AC-03.2" data-page="3" data-name="Review procedure and available evidence">AC-03.2 · Review procedure and available evidence</a></li><li><a href="/scarlett/publications/acr/#AC-03.3" data-code="AC-03.3" data-page="3" data-name="Responsibility for assessment and release">AC-03.3 · Responsibility for assessment and release</a></li><li><a href="/scarlett/publications/acr/#AC-03.4" data-code="AC-03.4" data-page="3" data-name="Provenance of the disputed quotation">AC-03.4 · Provenance of the disputed quotation</a></li></ul></div></div><div class="sheet"><p class="folio">Page 4</p><div class="sections"><h3><a href="/scarlett/publications/acr/#AC-04" data-code="AC-04" data-page="4" data-name="Placement and check registers for the catalogue">AC-04 · Placement and check registers for the catalogue</a></h3><ul><li><a href="/scarlett/publications/acr/#AC-04.1" data-code="AC-04.1" data-page="4" data-name="Matching the photograph and its intended use">AC-04.1 · Matching the photograph and its intended use</a></li><li><a href="/scarlett/publications/acr/#AC-04.2" data-code="AC-04.2" data-page="4" data-name="Citations for the two recorded crop checks">AC-04.2 · Citations for the two recorded crop checks</a></li></ul></div></div><div class="sheet"><p class="folio">Page 5</p><div class="sections"><h3><a href="/scarlett/publications/acr/#AC-05" data-code="AC-05" data-page="5" data-name="Assessment of the submitted register claim">AC-05 · Assessment of the submitted register claim</a></h3><ul><li><a href="/scarlett/publications/acr/#AC-05.1" data-code="AC-05.1" data-page="5" data-name="The register finding for Figure 6 in proof B">AC-05.1 · The register finding for Figure 6 in proof B</a></li><li><a href="/scarlett/publications/acr/#AC-05.2" data-code="AC-05.2" data-page="5" data-name="The separate claim about Figure 9 in proof B">AC-05.2 · The separate claim about Figure 9 in proof B</a></li><li><a href="/scarlett/publications/acr/#AC-05.3" data-code="AC-05.3" data-page="5" data-name="Testing an attendance claim against a workshop export">AC-05.3 · Testing an attendance claim against a workshop export</a></li></ul></div></div><div class="sheet"><p class="folio">Page 6</p><div class="sections"><h3><a href="/scarlett/publications/acr/#AC-06" data-code="AC-06" data-page="6" data-name="Findings and decision authority">AC-06 · Findings and decision authority</a></h3><ul><li><a href="/scarlett/publications/acr/#AC-06.1" data-code="AC-06.1" data-page="6" data-name="Evidence required for each assessment outcome">AC-06.1 · Evidence required for each assessment outcome</a></li><li><a href="/scarlett/publications/acr/#AC-06.2" data-code="AC-06.2" data-page="6" data-name="Limits of the available evidence and agreement">AC-06.2 · Limits of the available evidence and agreement</a></li><li><a href="/scarlett/publications/acr/#AC-06.3" data-code="AC-06.3" data-page="6" data-name="Nested reviews and stopping conditions">AC-06.3 · Nested reviews and stopping conditions</a></li></ul></div></div><div class="sheet"><p class="folio">Page 7</p><div class="sections"><h3><a href="/scarlett/publications/acr/#AC-07" data-code="AC-07" data-page="7" data-name="Appendix A. Method authority and source references">AC-07 · Appendix A. Method authority and source references</a></h3><ul><li><a href="/scarlett/publications/acr/#AC-07.1" data-code="AC-07.1" data-page="7" data-name="Specification governing the review commission">AC-07.1 · Specification governing the review commission</a></li><li><a href="/scarlett/publications/acr/#AC-07.2" data-code="AC-07.2" data-page="7" data-name="Technical publications cited in the overview">AC-07.2 · Technical publications cited in the overview</a></li><li><a href="/scarlett/publications/acr/#AC-07.3" data-code="AC-07.3" data-page="7" data-name="Identifying a saved copy of the protocol overview">AC-07.3 · Identifying a saved copy of the protocol overview</a></li><li><a href="/scarlett/publications/acr/#AC-07.4" data-code="AC-07.4" data-page="7" data-name="Document identification in a monochrome copy">AC-07.4 · Document identification in a monochrome copy</a></li></ul></div></div><div class="sheet"><p class="folio">Page 8</p><div class="sections"><h3><a href="/scarlett/publications/acr/#AC-08" data-code="AC-08" data-page="8" data-name="Appendix B. Assessment with an incomplete register">AC-08 · Appendix B. Assessment with an incomplete register</a></h3><ul><li><a href="/scarlett/publications/acr/#AC-08.1" data-code="AC-08.1" data-page="8" data-name="How the missing entries affect the finding">AC-08.1 · How the missing entries affect the finding</a></li><li><a href="/scarlett/publications/acr/#AC-08.2" data-code="AC-08.2" data-page="8" data-name="Reassessment and release authority">AC-08.2 · Reassessment and release authority</a></li></ul></div></div><div class="sheet"><p class="folio">Page 9</p><div class="sections"><h3><a href="/scarlett/publications/acr/#AC-09" data-code="AC-09" data-page="9" data-name="Appendix C. Assessment and publication decision">AC-09 · Appendix C. Assessment and publication decision</a></h3></div></div></section>
+<section class="limits" aria-labelledby="limitations"><h2 id="limitations">What a loose sheet can establish</h2>
+<p>A section code and matching heading locate a passage in the current guide. The colour and bas-relief copies share these locators. Older copies can carry the same code. A date, page number or figure caption alone can occur in either guide.</p>
+<p>For wording that differs, record the heading, quoted words and any publication identifier on the sheet. Compare the <a href="/scarlett/archive/">historical publication records</a> and <a href="/scarlett/corrections/">publication notices</a>. An older catalogue identifier leads to its own record. Some early identifiers were assigned by the archive.</p>
+<p>If you have the original PDF file, <a href="/scarlett/verify/">identify the PDF from its bytes</a>. A photograph, scan or transcription of one page cannot establish which file was distributed, who approved it or whether a recipient replaced a working copy.</p>
+<p><a href="/scarlett/publications/scarlett/#sc-detached-sheet">Scarlett’s detached-page example</a> · <a href="/scarlett/publications/acr/#acr-detached-sheet">ACR’s detached-page example</a></p>
+</section><footer><a href="#main">Return to section finder</a></footer></main>
+<script id="archive-data" type="application/json">{"SC-BR-01":"/scarlett/records/sc-br-01/#corrections","SC-BR-02":"/scarlett/records/sc-br-02/#corrections","SC-BR-03":"/scarlett/records/sc-br-03/#corrections","SC-BR-04":"/scarlett/records/sc-br-04/#corrections","SC-BR-05":"/scarlett/records/sc-br-05/#corrections","SC-BR-06":"/scarlett/records/sc-br-06/#corrections","SC-BR-07":"/scarlett/records/sc-br-07/#corrections","SC-BR-08":"/scarlett/records/sc-br-08/#corrections","SC-BR-09":"/scarlett/records/sc-br-09/#corrections","SC-BR-10":"/scarlett/records/sc-br-10/#corrections","SC-BR-11":"/scarlett/records/sc-br-11/#corrections","SC-BR-12":"/scarlett/records/sc-br-12/#corrections","ACR-OV-01":"/scarlett/records/acr-ov-01/#corrections","ACR-OV-02":"/scarlett/records/acr-ov-02/#corrections","ACR-OV-03":"/scarlett/records/acr-ov-03/#corrections","ACR-OV-04":"/scarlett/records/acr-ov-04/#corrections","ACR-OV-05":"/scarlett/records/acr-ov-05/#corrections","ACR-OV-06":"/scarlett/records/acr-ov-06/#corrections","ACR-OV-07":"/scarlett/records/acr-ov-07/#corrections","ACR-OV-08":"/scarlett/records/acr-ov-08/#corrections","ACR-OV-09":"/scarlett/records/acr-ov-09/#corrections","ACR-OV-10":"/scarlett/records/acr-ov-10/#corrections","ACR-OV-11":"/scarlett/records/acr-ov-11/#corrections","ACR-OV-12":"/scarlett/records/acr-ov-12/#corrections"}</script><script>(() => {
+  const form = document.querySelector('#lookup form');
+  const input = document.getElementById('code');
+  const result = document.getElementById('result');
+  const archived = JSON.parse(document.getElementById('archive-data').textContent);
+  const current = new Map(Array.from(document.querySelectorAll('a[data-code]'), a => [a.dataset.code, a]));
+
+  function canonical(value) {
+    let normal = value.normalize('NFKC').trim().toUpperCase()
+      .replace(/[‐‑‒–—−]/g, '-')
+      .replace(/[.,;:]$/, '').trim();
+    if ((normal.startsWith('(') && normal.endsWith(')')) || (normal.startsWith('[') && normal.endsWith(']'))) {
+      normal=normal.slice(1,-1).trim();
+    }
+    const old = /^(SC\s*[._/-]?\s*BR|ACR\s*[._/-]?\s*OV)\s*[._/-]?\s*(\d{1,2})$/.exec(normal);
+    if (old) {
+      const family = old[1].startsWith('SC') ? 'SC-BR' : 'ACR-OV';
+      return {kind:'archived', key:family+'-'+old[2].padStart(2,'0')};
+    }
+    const paper = /^(SC|AC)\s*[._/-]?\s*(\d{1,2})(?:(?:\s*[._/-]\s*|\s+)(\d{1,2}))?$/.exec(normal);
+    if (paper) return {kind:'section', key:paper[1]+'-'+paper[2].padStart(2,'0')+(paper[3] ? '.'+Number(paper[3]) : '')};
+    return {kind:'unidentified'};
+  }
+  function paragraph(...children) {
+    const p = document.createElement('p');
+    p.append(...children);
+    return p;
+  }
+  function anchor(label, href) {
+    const a = document.createElement('a');
+    a.textContent=label;
+    a.href=href;
+    return a;
+  }
+  function familyName(key) { return key.startsWith('SC') ? 'Scarlett' : 'ACR'; }
+  function submit(event) {
+    event.preventDefault();
+    const query=input.value.trim();
+    const found=canonical(query);
+    if (!query) {
+      result.replaceChildren(paragraph('Enter a section code from the sheet, or browse the two guides below.'));
+      return;
+    }
+    const entry=current.get(found.key);
+    if (found.kind==='section' && entry) {
+      const name=familyName(found.key);
+      const family=name.toLowerCase();
+      const cover=entry.dataset.page==='1';
+      result.replaceChildren(
+        paragraph((cover ? 'Cover anchor' : 'Current passage')+' · '+name+' · Printed page '+entry.dataset.page),
+        paragraph(anchor(found.key+' · '+entry.dataset.name,entry.getAttribute('href'))),
+        paragraph(cover ? 'This is a web anchor. The printed cover carries the publication name and record address.' : 'Compare the heading and text with your sheet. This code is shared by the current PDF treatments.'),
+        paragraph(anchor(name+' publication record and notices','/scarlett/records/'+family+'/#notices'))
+      );
+    } else if (found.kind==='archived' && Object.hasOwn(archived,found.key)) {
+      result.replaceChildren(paragraph('Historical publication record · '+familyName(found.key)),
+        paragraph(anchor('Open '+found.key+' record and correction history',archived[found.key])),
+        paragraph('This catalogue identifier points to a publication record. Compare the record with the identifying details on the sheet.'));
+    } else if (found.kind==='section') {
+      const name=familyName(found.key);
+      result.replaceChildren(paragraph('No current section has this complete code.'),paragraph(anchor('Browse '+name+' sections','#'+name.toLowerCase()),' or ',anchor('consult historical publication records','/scarlett/archive/'),'.'));
+    } else if (found.kind==='archived') {
+      result.replaceChildren(paragraph('This catalogue identifier has no match here.'),paragraph(anchor('Browse the historical publication records','/scarlett/archive/'),'.'));
+    } else {
+      result.replaceChildren(paragraph('The entry does not identify a single section. Look for a complete SC or AC section code on the sheet.'),
+        paragraph(anchor('See what a loose sheet can establish','#limitations'),'.'));
+    }
+  }
+  input.addEventListener('input', () => result.replaceChildren());
+  form.addEventListener('submit', submit);
+  form.hidden=false;
+})();
+</script>
+</body></html>
