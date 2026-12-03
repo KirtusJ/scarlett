@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How many workshop accounts checked in? · W-4 revision 2</title>
+  <style>
+    :root { color-scheme: light; font: 100%/1.55 "Segoe UI", system-ui, sans-serif; color: #171717; background: white; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .wrap { width: min(100%, 67rem); margin: auto; padding-inline: clamp(1.05rem, 5vw, 3.5rem); }
+    h1,h2,h3,p,figure,dl,ol { margin: 0; }
+    h1,h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; text-wrap: balance; }
+    h1 { font-size: clamp(2.45rem,6.5vw,4.5rem); line-height: 1.04; letter-spacing: -.037em; max-width: 16ch; margin: .26em 0 .32em; }
+    h2 { font-size: clamp(1.65rem,3.3vw,2.35rem); line-height: 1.15; letter-spacing: -.02em; margin-bottom: .5em; }
+    p { max-width: 67ch; }
+    p+p, li+li { margin-top: .55rem; }
+    a { color: #1d4149; text-decoration: underline; text-underline-offset: .18em; overflow-wrap: anywhere; }
+    a:hover { text-decoration-thickness: .13em; }
+    :focus-visible { outline: 3px solid #245b67; outline-offset: 3px; }
+    :target { scroll-margin-block-start: 1rem; }
+    .utility, .links { display: flex; align-items: baseline; flex-wrap: wrap; gap: .45rem 1.5rem; }
+    .utility { padding-block: .7rem; font-size: .94rem; border-bottom: 1px solid #b5babb; }
+    .utility .skip { margin-right: auto; }
+    header { padding-block: clamp(2rem, 6vw, 4.3rem) 1.6rem; }
+    header p:last-child { max-width: 57ch; font-size: 1.14rem; }
+    .edition { font-size: .94rem; font-weight: 650; color: #3f4546; }
+    .sheet, .exercise { border-top: 2px solid #272b2c; padding-top: 1.35rem; }
+    .sheet { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 2.3rem clamp(2rem, 6vw, 5.5rem); }
+    .source-note { margin-bottom: .75rem; }
+    table { width: 100%; border-collapse: collapse; text-align: left; font-variant-numeric: tabular-nums; }
+    caption { text-align: left; font-weight: 650; padding-bottom: .55rem; }
+    th,td { padding: .54rem .4rem; border-bottom: 1px solid #cacdcd; }
+    th:first-child,td:first-child { padding-left: 0; }
+    thead { border-bottom: 2px solid #35393a; }
+    thead th { font-size: .91rem; }
+    .source-links { margin-block: 1rem .35rem; }
+    .small { font-size: .93rem; }
+    ol { padding-left: 1.5rem; }
+    code, pre { font-family: Consolas, "Liberation Mono", monospace; }
+    p code, li code { font-size: .94em; }
+    details { margin-top: 1rem; border-block: 1px solid #c3c8c8; padding-block: .6rem; }
+    summary { cursor: pointer; font-weight: 650; }
+    details p, details ol { margin-top: .7rem; }
+    pre { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .91rem; line-height: 1.5; padding: .85rem; background: #f3f4f3; }
+    .section { max-width: 48rem; margin-block: clamp(2.5rem,5vw,4rem); }
+    blockquote { padding: .2rem 0 .2rem 1rem; margin: 1rem 0; border-left: 3px solid #242828; font-size: 1.16rem; }
+    .commentary { margin-top: .85rem; }
+    .exercise { margin-block: 2rem; }
+    .exercise p { margin-bottom: .7rem; }
+    .trial { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.2rem 2.5rem; margin-top: 1.1rem; }
+    [hidden] { display: none !important; }
+    fieldset { min-width: 0; margin: 0; padding: .6rem 1rem .75rem; border: 1px solid #aeb6b7; }
+    legend { font-weight: 650; padding-inline: .2rem; }
+    label { display: flex; align-items: baseline; gap: .55rem; padding: .28rem 0; cursor: pointer; }
+    input { accent-color: #234b54; }
+    .result { align-self: start; border-left: 3px solid #455458; padding: .1rem 0 .1rem 1rem; }
+    .result h3 { font-size: 1.05rem; margin-bottom: .3rem; }
+    .result p { margin: .25rem 0; }
+    .outcomes li { margin-block: .6rem; }
+    footer { border-top: 1px solid #b5babb; padding-block: 1.05rem 2rem; }
+    @media (max-width: 43rem) { .sheet,.trial { grid-template-columns: minmax(0,1fr); } }
+    @media print {
+      .utility,.source-links,.trial,footer { display: none; }
+      .wrap { width: auto; padding: 0; }
+      header { padding: 0 0 1rem; }
+      h1 { font-size: 28pt; } h2 { font-size: 18pt; }
+      .sheet { display: block; }
+      .sheet > section+section, .section, .exercise { margin-block: 1.3rem; }
+      table,tr,blockquote { break-inside: avoid; }
+      summary { list-style: none; }
+      h2,h3,caption { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="utility wrap" aria-label="Workshop navigation">
+    <a class="skip" href="#source">Skip to the six source rows</a>
+    <a href="../">Edition 12 design system</a>
+  </nav>
+  <main class="wrap">
+    <header>
+      <p class="edition">Scarlett &amp; ACR · Edition 12 worked example</p>
+      <h1>How many workshop accounts checked in?</h1>
+      <p>A workshop editor sees five check-in entries and wants to publish an attendance figure. The frozen export identifies the account behind each entry, so the editor can check what that figure measures.</p>
+    </header>
+    <div class="sheet">
+      <section aria-labelledby="source">
+        <h2 id="source" tabindex="-1">The six source rows</h2>
+        <p class="source-note">W-4 revision 2 is a fictional workshop export. Its six rows were frozen at <time datetime="2026-12-03T16:00:00Z">16:00 UTC on 3 December 2026</time>.</p>
+        <table id="export">
+          <caption>W-4 revision 2, rows J1–J6</caption>
+          <thead><tr><th scope="col">Row</th><th scope="col">Account</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">J1</th><td>A17</td><td>checked in</td></tr>
+            <tr><th scope="row">J2</th><td>A24</td><td>checked in</td></tr>
+            <tr><th scope="row">J3</th><td>A17</td><td>checked in</td></tr>
+            <tr><th scope="row">J4</th><td>A35</td><td>checked in</td></tr>
+            <tr><th scope="row">J5</th><td>A49</td><td>checked in</td></tr>
+            <tr><th scope="row">J6</th><td>A58</td><td>registered only</td></tr>
+          </tbody>
+        </table>
+        <div class="links source-links">
+          <a href="workshop-W-4-r2.csv" download>Download the six-row CSV</a>
+          <a href="" download="workshop-W-4-r2.html">Save this example as HTML</a>
+        </div>
+        <p class="small">For offline use, save the HTML and CSV in the same folder.</p>
+      </section>
+      <section aria-labelledby="count">
+        <h2 id="count" tabindex="-1">Reproduce the count</h2>
+        <ol>
+          <li>Read all six rows. The export names five accounts in total, including A58, whose only entry is a registration.</li>
+          <li>Keep the rows whose status is exactly <code>checked in</code>. Five rows qualify, J1 through J5.</li>
+          <li>List the account ID from each retained row. J1 and J3 both name A17. Counting each ID once gives <strong>four accounts</strong> — A17, A24, A35 and A49.</li>
+        </ol>
+        <details>
+          <summary>Repeat the check in SQLite</summary>
+          <p>Import the CSV as a table named <code>workshop</code> with the header as its column names. The first query lists the members of the set. The second gives the two counts for the same filter.</p>
+          <pre><code id="query-members">SELECT DISTINCT account_id
+FROM workshop
+WHERE status = 'checked in'
+ORDER BY account_id;</code></pre>
+          <pre><code id="query-totals">SELECT COUNT(*) AS check_in_rows,
+       COUNT(DISTINCT account_id) AS checked_in_accounts
+FROM workshop
+WHERE status = 'checked in';</code></pre>
+          <p class="small">SQLite documents how distinct values are selected before aggregation. Its definition supplies the counting rule. The six W-4 rows supply the evidence for this example. <a href="https://www.sqlite.org/lang_aggfunc.html">SQLite aggregate functions</a></p>
+        </details>
+      </section>
+    </div>
+    <section class="section" aria-labelledby="SC-03.3">
+      <h2 id="SC-03.3" tabindex="-1">Quote the finding in a publication</h2>
+      <blockquote>Four distinct accounts checked in, according to the workshop editor’s export W-4, revision 2, frozen at 16:00 UTC on 3 December 2026 (J1–J5).</blockquote>
+      <p>Keep the account ID as the unit when quoting this figure. A person may use more than one account, and the export has no field for completion or approval. A finding about either outcome would require a record that identifies it.</p>
+      <div class="links commentary">
+        <a href="../../../editions/12/read/scarlett/#SC-03.3">Scarlett guide, section SC-03.3</a>
+        <a href="../../../editions/12/scarlett.pdf#page=3">Scarlett PDF, page 3</a>
+      </div>
+    </section>
+    <section class="exercise" aria-labelledby="AC-05.3">
+      <h2 id="AC-05.3" tabindex="-1">Test what changes the finding</h2>
+      <p>Work from a copy of the export. Predict which account IDs will qualify after each change, then compare your result with the frozen source above.</p>
+      <div class="trial" id="trial" hidden>
+        <fieldset>
+          <legend>Choose a test copy</legend>
+          <label><input type="radio" name="case" value="original" checked> Original six rows</label>
+          <label><input type="radio" name="case" value="reverse"> Reverse the row order</label>
+          <label><input type="radio" name="case" value="repeat"> Add a second copy of J3</label>
+          <label><input type="radio" name="case" value="omit"> Omit J5, the only row for A49</label>
+          <label><input type="radio" name="case" value="mask"> Conceal the account and status in J5</label>
+        </fieldset>
+        <div class="result" role="status" aria-live="polite" aria-atomic="true">
+          <h3 id="scenario-title">Original six rows</h3>
+          <p id="scenario-members"></p>
+          <p id="scenario-totals"></p>
+          <p id="scenario-rows"></p>
+        </div>
+      </div>
+      <details id="outcomes">
+        <summary>Read the expected results for all five copies</summary>
+        <ol class="outcomes">
+          <li><strong>Original six rows.</strong> Five check-in rows give four distinct checked-in accounts, A17, A24, A35 and A49. A58 brings the total number of accounts in the export to five.</li>
+          <li><strong>Reverse the row order.</strong> The first qualifying row is now J5. Reordering preserves the same five check-in entries and all four qualifying account IDs.</li>
+          <li><strong>Add a second copy of J3.</strong> The test copy has seven rows and six check-in entries. Both copies of J3 still name A17. The four qualifying account IDs stay the same.</li>
+          <li><strong>Omit J5.</strong> The five-row copy contains four check-in entries belonging to A17, A24 and A35. It can establish three qualifying accounts in that copy. To reproduce the four-account finding for the frozen export, recover J5 and verify that it names A49.</li>
+          <li><strong>Conceal the account and status in J5.</strong> The source still guarantees six row slots. Three distinct checked-in accounts are visible in J1–J4. If J5 repeats one of them or records a registration, the total stays at three. If J5 records a check-in for another account, the total reaches four. Even without reading J5, these bounds refute the claim that five distinct accounts checked in. The exact total requires its two concealed cells.</li>
+        </ol>
+      </details>
+      <div class="links commentary">
+        <a href="../../../editions/12/read/acr/#AC-05.3">ACR guide, section AC-05.3</a>
+        <a href="../../../editions/12/acr.pdf#page=5">ACR PDF, page 5</a>
+      </div>
+    </section>
+  </main>
+  <footer class="links wrap">
+    <a href="#source">Return to the frozen export</a>
+    <a href="../../../editions/12/">Edition 12 publication record</a>
+  </footer>
+  <script>
+    (() => {
+      const source = Array.from(document.querySelectorAll('#export tbody tr'), row =>
+        Array.from(row.cells, cell => cell.textContent.trim()))
+      const trial = document.getElementById('trial')
+      function update() {
+        const choice = trial.querySelector('input:checked')
+        let rows = [...source]
+        if (choice.value === 'reverse') rows.reverse()
+        if (choice.value === 'repeat') rows.push(source.find(row => row[0] === 'J3'))
+        if (choice.value === 'omit') rows = rows.filter(row => row[0] !== 'J5')
+        if (choice.value === 'mask') rows = rows.map(row => row[0] === 'J5' ? ['J5', null, null] : row)
+        const matches = rows.filter(row => row[2] === 'checked in')
+        const members = [...new Set(matches.map(row => row[1]))].sort()
+        const accounts = new Set(rows.map(row => row[1]).filter(id => id !== null))
+        const hidden = rows.filter(row => row[2] === null).length
+        document.getElementById('scenario-title').textContent = choice.parentElement.textContent.trim()
+        const listedMembers = ' (' + members.join(', ') + ').'
+        document.getElementById('scenario-members').textContent = hidden
+          ? members.length + '–' + (members.length+hidden) + ' possible distinct checked-in accounts. Known accounts' + listedMembers
+          : members.length + ' distinct checked-in accounts' + listedMembers
+        document.getElementById('scenario-totals').textContent = hidden
+          ? matches.length + ' visible check-in rows. One of the six source rows has concealed cells, so five distinct checked-in accounts are impossible.'
+          : matches.length + ' check-in rows. The copy contains ' + accounts.size + ' accounts across ' + rows.length + ' source rows.'
+        document.getElementById('scenario-rows').textContent = (hidden ? 'Visible qualifying rows (' : 'Qualifying rows (') + matches.map(row => row[0]).join(', ') + ').'
+      }
+      trial.addEventListener('change', update)
+      update()
+      trial.hidden = false
+    })()
+  </script>
+</body>
+</html>
