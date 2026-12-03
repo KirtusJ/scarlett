@@ -34,18 +34,42 @@
           typeof file.sha256 !== 'string' || !/^[0-9a-f]{64}$/i.test(file.sha256) ||
           !['Colour','Red and white','Bas-relief','Original'].includes(file.treatment) ||
           typeof file.pdf !== 'string' || !file.pdf.trim()) throw new Error('Invalid register entry')
-      const prefix = file.family === 'Scarlett' ? 'SC-BR-' : 'ACR-OV-'
+      const isBrand = file.family === 'Scarlett'
+      const prefix = isBrand ? 'SC-BR-' : 'ACR-OV-'
       const archivedId = typeof file.issue === 'string' && file.issue.startsWith(prefix) && editionId.test(file.issue.slice(prefix.length))
+      const deposit = !legacy && file.current === false && file.issue === file.family
       if (legacy && (typeof file.edition !== 'string' || !editionId.test(file.edition) ||
           Number(file.edition)>Number(raw.edition) || file.issue!==prefix+file.edition)) throw new Error('Invalid historical key')
       if (!legacy && (typeof file.current !== 'boolean' ||
-          (file.current ? file.issue !== file.family : !archivedId))) throw new Error('Invalid publication key')
+          (file.current ? file.issue !== file.family : !archivedId && !deposit))) throw new Error('Invalid publication key')
       const current = legacy ? file.edition === raw.edition : file.current
-      if (!legacy && current && file.family==='ACR' && file.productVersion!=='v1.0.0') throw new Error('Invalid protocol record')
-      if (file.productVersion !== undefined && !(current && file.family==='ACR' && file.productVersion==='v1.0.0')) throw new Error('Invalid product version')
+      if (!legacy && (current || deposit) && !isBrand && file.productVersion!=='v1.0.0') throw new Error('Invalid protocol record')
+      if (file.productVersion !== undefined && (legacy || (!current && !deposit) || isBrand || file.productVersion!=='v1.0.0')) throw new Error('Invalid protocol identity')
       const familyPath = file.family.toLowerCase()
-      const allowed = current ? ['/scarlett/records/'+familyPath+'/', '/scarlett/'+familyPath+'/'] : []
+      const standard = isBrand ? 'Colour' : 'Red and white'
+      const currentName = file.treatment==='Bas-relief' ? 'bas-relief.pdf' : isBrand ? 'colour.pdf' : 'red-and-white.pdf'
+      const publicPath = 'publications/'+familyPath+'/'+currentName
+      const repo = isBrand ? 'scarlett' : 'acr-protocol'
+      if (file.treatment !== 'Bas-relief' && file.treatment !== standard && !(archivedId && file.issue===prefix+'01' && file.treatment==='Original')) throw new Error('Invalid treatment')
+      if (archivedId) {
+        const serial = file.issue.slice(prefix.length)
+        if (file.edition !== undefined && file.edition !== serial) throw new Error('Conflicting historical keys')
+        if (serial === '01' && file.treatment !== 'Original') throw new Error('Invalid original treatment')
+        const historicName = serial==='01' ? (isBrand ? 'Scarlett-brand-overview.pdf' : 'ACR-protocol-overview.pdf') :
+          familyPath+(file.treatment==='Bas-relief' ? '-relief' : '')+'.pdf'
+        if (serial==='01' || serial==='02') {
+          const pinned = /^https:\/\/github\.com\/KirtusJ\/([^/]+)\/blob\/([0-9a-f]{40})\/(.+)$/.exec(file.pdf)
+          if (!pinned || pinned[1]!==repo || pinned[3]!=='editions/2026-12-03/'+serial+'/'+historicName) throw new Error('Invalid early PDF source')
+        } else if (file.pdf!=='/scarlett/editions/'+serial+'/'+historicName) throw new Error('Invalid historical PDF source')
+      }
+      if (deposit) {
+        if (!/^[0-9a-f]{40}$/.test(file.sourceCommit || '') ||
+            file.pdf !== 'https://github.com/KirtusJ/'+repo+'/blob/'+file.sourceCommit+'/'+publicPath) throw new Error('Invalid archived PDF source')
+      } else if (file.sourceCommit !== undefined) throw new Error('Unexpected archive source')
+      if (!legacy && current && file.pdf !== '/scarlett/'+publicPath) throw new Error('Invalid current PDF source')
+      const allowed = !legacy && current ? ['/scarlett/records/'+familyPath+'/', '/scarlett/'+familyPath+'/'] : []
       if (archivedId) allowed.push('/scarlett/records/'+file.issue.toLowerCase()+'/')
+      if (deposit) allowed.push('/scarlett/records/deposit/'+file.sha256.toLowerCase()+'/')
       const record = allowed.find(url => file.record===url || file.record==='https://kirtusj.github.io'+url)
       if (!record) throw new Error('Invalid publication record')
       const name = file.productVersion ? 'ACR Protocol '+file.productVersion : file.family
