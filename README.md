@@ -16,7 +16,7 @@ Use the [saved PDF checker](https://kirtusj.github.io/scarlett/verify/) to ident
 
 The [Brand guide’s officer and member portraits](https://kirtusj.github.io/scarlett/publications/scarlett/brand/#roster) identify the figures used in Scarlett publications. Review commissions and publication appointments identify the people responsible for findings and release decisions.
 
-To document an AI-assisted review, identify the material supplied, preserve the response and credit the person or system that checked it. The [West Hall exercise](https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/) includes standalone source packets and a worksheet for recording those contributions.
+To document an AI-assisted review, identify the material supplied, preserve the response and credit the person or system that checked it. The [West Hall exercise](https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/) includes standalone source packets and a worksheet for recording those contributions. The [worked assessment](https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/worksheet.html#assessment-example) shows how a reviewer can cite the correct evidence and still assign the decision to the wrong person.
 
 ## Scarlett Brand and technical publications
 
