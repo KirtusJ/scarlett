@@ -1,0 +1,132 @@
+{
+  "edition": "08",
+  "review": "Scarlett artwork child review",
+  "parent_scope": "Scarlett edition 08 publication acceptance",
+  "authority": "Technical and editorial checks only. Final publication and artistic approval belong to the commissioning owner.",
+  "references": [
+    {
+      "url": "https://www.behance.net/gallery/20305379/Adobe-Photoshop-CC-Splash-Screen-Image",
+      "basis": "Borsi identifies her IR\u00c9EL artwork as a Photoshop CC 2014.2 splash."
+    },
+    {
+      "url": "https://www.floraborsi.com/series/animeyed",
+      "basis": "Borsi explains how the shared eye joins two subjects; this edition uses the eye to join two mark-making scales."
+    },
+    {
+      "url": "https://kirtusj.github.io/scarlett/design-system/07/assets/roster/scarlett-colour.png",
+      "basis": "Published Scarlett roster portrait used as anatomical and pigment registration.",
+      "sha256": "540e80ddf54cec17d6b8cc0afc32ba60659b6196fefee5a35c690844360a94d2"
+    }
+  ],
+  "review_scales": "Native page preview at 770 by 1080 and 195-pixel-wide library thumbnail, with larger detail checks at the eye and bill.",
+  "plate_build": "Host-authored editable vector geometry and colour studies. The unmodified PCP Native Studio SVGProof executable parsed, rasterized and exported the final PNGs. The neutral delivery repacks the guest's identical RGB channels to one channel. Full-resolution native pixels are preserved.",
+  "negative_controls": [
+    {
+      "test": "Change one blue-channel hex digit without changing the colour SVG's byte length, then present it to the original guest receipt.",
+      "result": "Verifier rejected the mismatched source.",
+      "control_sha256": "31303577b795a9feb9a421242dc4d514664339ee6fa068537651ba296a31edf0"
+    },
+    {
+      "test": "Tint one pixel of a separate 10\u00d710 relief crop by one RGB code value.",
+      "result": "Neutral-channel equality failed. The complete delivered image passed."
+    }
+  ],
+  "studies": [
+    {
+      "study": 1,
+      "scope": "Sparse initial pigment and flat bill construction."
+    },
+    {
+      "study": 2,
+      "scope": "Denser vane and trim continuation trial; eye, cere and matte seam sent back for revision."
+    },
+    {
+      "study": 3,
+      "scope": "Selected corrected anatomy and independently re-lit neutral relief."
+    }
+  ],
+  "plates": {
+    "colour": {
+      "claim": "The native export retains Scarlett's upright, rightward pose and registered eye at library scale.",
+      "decision": "Supported within the inspected raster, edit source and two viewing scales.",
+      "evidence": {
+        "editable_source": "scarlett-splash.svg",
+        "source_sha256": "48fedfbe70c80fc495568659edf7f79e597c452779d74f9dde74f9eee264dcdc",
+        "delivered_file": "scarlett-splash.png",
+        "delivered_file_sha256": "7cab91b33ca13f7da2fff11097b8b9970fc7969a5f0341467debd4f26793b884",
+        "raw_guest_png_sha256": "7cab91b33ca13f7da2fff11097b8b9970fc7969a5f0341467debd4f26793b884",
+        "native_screen_rgb_match_pixels": 2073600,
+        "native_frame_sha256": "0a30a99ced0b55a764386f27d4c4111b0896c495d754eff592ee8b43b918c406",
+        "kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "guest_tool_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "native_file_and_delivered_pixels_identical": true,
+        "mode": "RGB",
+        "physical_placement_mm": [
+          216,
+          303
+        ],
+        "pixels": [
+          2552,
+          3579
+        ],
+        "effective_ppi": [
+          300.0963,
+          300.0218
+        ],
+        "title_safe_region_normalized_xyxy": [
+          0.07,
+          0.05,
+          0.78,
+          0.17
+        ],
+        "minimum_contrast_of_proposed_title_in_region": 11.07,
+        "proposed_title_ink": "#FFF8E8",
+        "all_pixels_channel_neutral": false
+      },
+      "rejected_study": "The high-contrast, nearly circular orbital rim and detached nostril in the second study made the face read as individual assembled parts.",
+      "corrective_change": "Interrupted the upper and lower eyelid with tapered plumes, softened the beak planes, recoloured the inherited matte fringe and regrouped split-tipped neck feathers.",
+      "residual": "Several broad cheek shapes have a vector-cut character. An artist can reshape them in the XML. Source pixels describe the original roster landmark positions and local hue; the native paths supply the new printable detail."
+    },
+    "relief": {
+      "claim": "The cover is a low-ink, neutral, raised-paper interpretation of the same pose.",
+      "decision": "Supported within the inspected raster, edit source and two viewing scales.",
+      "evidence": {
+        "editable_source": "scarlett-cover-relief.svg",
+        "source_sha256": "cc81d386bce476140a282aa37905f629bdde575d94f1bf4633e5896e6e99fb85",
+        "delivered_file": "scarlett-cover-relief.png",
+        "delivered_file_sha256": "2d2fe35f8ac3e91de23588859449f5b949f1b0ec6cc85269b59426ba51a9060a",
+        "raw_guest_png_sha256": "94da8435fcf5fc4a1d59ef0b1cfb0d6f7fa9b30700b65817bfada04dbfaf5944",
+        "native_screen_rgb_match_pixels": 2073600,
+        "native_frame_sha256": "a632d9d2321d2469f21aa67675ea5fbd41e091d63e32fe92a78a82ee48aa5581",
+        "kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "guest_tool_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "native_file_and_delivered_pixels_identical": true,
+        "mode": "L",
+        "physical_placement_mm": [
+          216,
+          303
+        ],
+        "pixels": [
+          2552,
+          3579
+        ],
+        "effective_ppi": [
+          300.0963,
+          300.0218
+        ],
+        "title_safe_region_normalized_xyxy": [
+          0.07,
+          0.05,
+          0.78,
+          0.17
+        ],
+        "minimum_contrast_of_proposed_title_in_region": 13.97,
+        "proposed_title_ink": "#2C2C2C",
+        "all_pixels_channel_neutral": true
+      },
+      "rejected_study": "The second study mapped the underpainting into grey values. At thumbnail size its feather groups gave little depth information.",
+      "corrective_change": "Offset the silhouette shadow, paired highlights and troughs on the mantle and neck, and preserved the illuminated eye against white stock.",
+      "residual": "The relief is optical. Shape visibility on physical ink and stock needs a printer's proof. The PDF should retain live type for the title."
+    }
+  }
+}

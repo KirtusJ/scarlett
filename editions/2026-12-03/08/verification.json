@@ -1,0 +1,198 @@
+{
+  "document": "SC-BR-08",
+  "issued": "2026-12-03",
+  "status": "Reference edition",
+  "parent_review": "Publication identity, reader access, evidence, disposition, correction history and distribution",
+  "cover_review": "https://kirtusj.github.io/scarlett/design-system/08/graphic-review/#scarlett",
+  "source_and_artwork": "https://github.com/KirtusJ/scarlett/tree/main/editions/2026-12-03/08",
+  "checks": {
+    "files": {
+      "scarlett": {
+        "sha256": "b41a6523bed76ab1af445dc8894e91fde79084ab05238208eca0560a810eb056",
+        "pages": 9,
+        "bookmarks_checked": 25,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "scarlett-splash.png",
+        "native_plate_sha256": "7cab91b33ca13f7da2fff11097b8b9970fc7969a5f0341467debd4f26793b884",
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      },
+      "scarlett-relief": {
+        "sha256": "fcc18baa38be4a5e2d8b12d160ee151d19dbc38af81b6c33cda9933af6ddbceb",
+        "pages": 9,
+        "bookmarks_checked": 25,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "scarlett-cover-relief.png",
+        "native_plate_sha256": "2d2fe35f8ac3e91de23588859449f5b949f1b0ec6cc85269b59426ba51a9060a",
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      }
+    },
+    "nested_review": "https://kirtusj.github.io/scarlett/design-system/08/graphic-review/#scarlett",
+    "reading_case": "Replacement of a corrected working copy. T5 confirms receipt at 10:12 UTC and T6 confirms local replacement at 10:18 UTC."
+  },
+  "files": [
+    {
+      "path": "artwork/officers-bas-relief.png",
+      "bytes": 829198,
+      "sha256": "b6c8e0324c381d3e56dc597be04e05e67c97bda763a9d7aa2339c60e0b443871"
+    },
+    {
+      "path": "artwork/officers-colour.png",
+      "bytes": 2242529,
+      "sha256": "e75d39dd8f8072f7b45e61507d83a3f77608d701668f5ff7c454c4be819c4f04"
+    },
+    {
+      "path": "artwork/roster/kai-colour.png",
+      "bytes": 2601411,
+      "sha256": "79ccdbb04cf86e7e04ec2ac641fdd92bd8edbea9cdca4f14cd4579b50cb1b428"
+    },
+    {
+      "path": "artwork/roster/kai-relief.png",
+      "bytes": 712379,
+      "sha256": "363bd83ff1d3954358d10aadf705ce476bbc901f9ce144c96b61725f50425d40"
+    },
+    {
+      "path": "artwork/roster/rodrick-colour.png",
+      "bytes": 2237371,
+      "sha256": "80984184370603a1438edf809aea7a8b1983feb73d58523a14336242a57761e9"
+    },
+    {
+      "path": "artwork/roster/rodrick-relief.png",
+      "bytes": 677636,
+      "sha256": "897c09a91d3e31f6fe28b247893702afba94296d0aba2bd7f55cba3ef7a3752e"
+    },
+    {
+      "path": "artwork/roster/scarlett-colour.png",
+      "bytes": 1716938,
+      "sha256": "540e80ddf54cec17d6b8cc0afc32ba60659b6196fefee5a35c690844360a94d2"
+    },
+    {
+      "path": "artwork/roster/scarlett-relief.png",
+      "bytes": 588738,
+      "sha256": "f8941ccfe908f9f08299b6e84103398e4ef2173e1437e35b9be12c52d975cc00"
+    },
+    {
+      "path": "artwork/roster/scout-colour.png",
+      "bytes": 1604723,
+      "sha256": "821b6ee9a9a701b5f75b85a6d5a69144a2125ee32fb3803722d3d494eb3fa60e"
+    },
+    {
+      "path": "artwork/roster/scout-relief.png",
+      "bytes": 593163,
+      "sha256": "3f74a0f488331e8b59015fd90a3fa2c7be6d1096193c5a1c8a2239ef031848b2"
+    },
+    {
+      "path": "artwork/roster/taylor-colour.png",
+      "bytes": 1710953,
+      "sha256": "5950b03b6e4a622969d0dec74589e876efcfad24627ee80b58dd270ff7300d65"
+    },
+    {
+      "path": "artwork/roster/taylor-relief.png",
+      "bytes": 501608,
+      "sha256": "a89e29bd078a98d9a9d2cd150d7ce0ab02f3d1c82466767fd1f0267cbd1afe96"
+    },
+    {
+      "path": "artwork/scarlett-art-review.json",
+      "bytes": 6690,
+      "sha256": "3e39bf6ab73d46c52cf14a614602c37608277d0265009c6ce33f9f988729c17b"
+    },
+    {
+      "path": "artwork/scarlett-art-review.md",
+      "bytes": 3176,
+      "sha256": "74f963aea2c1cd4d82ee6442f525a20a3e42c1648ef19842885baaf0d5ebdbf9"
+    },
+    {
+      "path": "artwork/scarlett-cover-relief.png",
+      "bytes": 366061,
+      "sha256": "2d2fe35f8ac3e91de23588859449f5b949f1b0ec6cc85269b59426ba51a9060a"
+    },
+    {
+      "path": "artwork/scarlett-cover-relief.svg",
+      "bytes": 114699,
+      "sha256": "cc81d386bce476140a282aa37905f629bdde575d94f1bf4633e5896e6e99fb85"
+    },
+    {
+      "path": "artwork/scarlett-native-evidence.zip",
+      "bytes": 3788327,
+      "sha256": "e018a49a0bd5c25ecb681c567ec71b371624230c7db8e7ebd8f603e7b6ba287e"
+    },
+    {
+      "path": "artwork/scarlett-splash.png",
+      "bytes": 1609980,
+      "sha256": "7cab91b33ca13f7da2fff11097b8b9970fc7969a5f0341467debd4f26793b884"
+    },
+    {
+      "path": "artwork/scarlett-splash.svg",
+      "bytes": 130175,
+      "sha256": "48fedfbe70c80fc495568659edf7f79e597c452779d74f9dde74f9eee264dcdc"
+    },
+    {
+      "path": "artwork/scarlett-wordmark.png",
+      "bytes": 12090,
+      "sha256": "1290deb43466c7fef5feab13d96443863aa7b3f2238d1efaf14d1a670b04ab86"
+    },
+    {
+      "path": "scarlett-relief.html",
+      "bytes": 4914596,
+      "sha256": "291f054310b5c3aa5c17328bd94dd2f97da14cc091caa0c30d0cabdd3ac8a866"
+    },
+    {
+      "path": "scarlett-relief.pdf",
+      "bytes": 6038583,
+      "sha256": "fcc18baa38be4a5e2d8b12d160ee151d19dbc38af81b6c33cda9933af6ddbceb"
+    },
+    {
+      "path": "scarlett.html",
+      "bytes": 15807894,
+      "sha256": "342406a2c441fb67ae08584b7dc7061ae9ffe67678fd86cfb2ecf3eccad864fc"
+    },
+    {
+      "path": "scarlett.pdf",
+      "bytes": 11848897,
+      "sha256": "b41a6523bed76ab1af445dc8894e91fde79084ab05238208eca0560a810eb056"
+    },
+    {
+      "path": "typography/LibreBodoni-Regular.ttf",
+      "bytes": 144420,
+      "sha256": "4b38d82140e15d98401f4479d3fb6fc99fc6f44444a57c987f5c8fe2ad6f0b16"
+    },
+    {
+      "path": "typography/OFL.txt",
+      "bytes": 4451,
+      "sha256": "ba0f5eb8f16cbf7096e413341a236c2b1b11dbb7a90898ecff865fe3d25c44ec"
+    }
+  ]
+}
