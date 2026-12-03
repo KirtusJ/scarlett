@@ -1,0 +1,244 @@
+{
+  "edition": "09",
+  "scope": "Scarlett artwork nested review under edition 09 publication acceptance",
+  "authority": "Commissioning owner assesses the final design and publication.",
+  "references": [
+    {
+      "url": "https://www.behance.net/gallery/20305379/Adobe-Photoshop-CC-Splash-Screen-Image",
+      "use": "Fl\u00f3ra Borsi identifies her IR\u00c9EL artwork as the Adobe Photoshop CC 2014.2 splash."
+    },
+    {
+      "url": "https://www.floraborsi.com/series/animeyed",
+      "use": "Borsi describes the shared eye as a connection between two subjects; the Scarlett experiment uses its eye to register two painting scales."
+    },
+    {
+      "url": "https://academy.allaboutbirds.org/feathers-article/",
+      "use": "Cornell Lab describes interlocking and branched structures. Paired brush hairs and overlapping contours take this as a structural reference."
+    },
+    {
+      "url": "https://parrots.org/encyclopedia/scarlet-chested-parrot/",
+      "use": "The species account identifies blue face, green upperparts, red forebreast and dark beak in adult male plumage. The branded character follows the supplied roster colouring."
+    },
+    {
+      "url": "https://kirtusj.github.io/scarlett/design-system/07/assets/roster/scarlett-colour.png",
+      "sha256": "540e80ddf54cec17d6b8cc0afc32ba60659b6196fefee5a35c690844360a94d2",
+      "use": "Registered source for pose and local colour. The existing full-body illustration remains available alongside the new portrait."
+    }
+  ],
+  "native_workflow": "Host-authored layered SVGs. The unchanged PCP Native Studio SVGProof executable parsed and rendered all four assets in their own UEFI boots. The supplementary square portraits use their own viewBox and were exported separately. Relief delivery uses a lossless single-channel repack.",
+  "rejected_native_studies": {
+    "colour": {
+      "source_sha256": "91436d303f159e038c1d6f7b5d6b6e6ed4c5a4948d542ed4a2d7c7712e8c91bc",
+      "png_sha256": "a22bae8747bf2d66fe61e5d736da1c0eca7431d645af1c110149e1b3561bec48",
+      "guest_rgb_sha256": "1ac628ac98e9d58d994495cfc0cc53711c6aaeca64560bd0a4a49d9ca521539a",
+      "image_pixels": [
+        2552,
+        3579
+      ],
+      "preview_pixels": [
+        770,
+        1080
+      ],
+      "png_bytes": 2149279,
+      "pdf_sha256": null,
+      "declared_pixels_per_metre": 11811,
+      "frame_sha256": "50afc9a5faa8e455de7eb379062eb4d0132d761364e9537e4c920908a5cd5cca",
+      "matched_frame_pixels": 2073600
+    },
+    "relief": {
+      "source_sha256": "89fb507ef88f8c9f62c525ed404936e4cb06d8657e3318db54637f50291459aa",
+      "png_sha256": "b39526d59afdbdc6062f07fe04677e9987497886e4bb6520a8aec2cfd3ebd2b6",
+      "guest_rgb_sha256": "d0bdca88af0f53d30ef16c950e8448713d022d76bce9cb88820b5f24a5c81010",
+      "image_pixels": [
+        2552,
+        3579
+      ],
+      "preview_pixels": [
+        770,
+        1080
+      ],
+      "png_bytes": 930797,
+      "pdf_sha256": null,
+      "declared_pixels_per_metre": 11811,
+      "frame_sha256": "ac98200285ff5c0197a7134b1bb8203584cb98531cf2ed8b1882d69032d2635c",
+      "matched_frame_pixels": 2073600
+    }
+  },
+  "reviews": {
+    "colour": {
+      "claim": "Scarlett's face remains readable at 195 px and the finer directional tracts join the eye to the crown, cheek and breast.",
+      "rejected": "The first guest study's long, similar vanes repeated as scales, its round eyelid stayed continuous and the pale-colour fringe entered the beak. The third authoring study had an isolated cyan slash on the right forehead.",
+      "correction": "The fourth study uses a shared silhouette for translucent pigment washes, distinct crown/cheek/mantle/breast directions, paired bristle hairs in selected tracts and an interrupted temporal eyelid. The right-forehead fringe was removed.",
+      "open": "The marks are an acrylic-inspired digital illustration. Their anatomical grouping was visually reviewed. No physical stock or artist-equivalence study was performed."
+    },
+    "relief": {
+      "claim": "The feather tracts and open eye remain legible through directional shadow and raised-paper highlights on a neutral white sheet.",
+      "rejected": "The first guest relief repeated the same long vane shapes and the continuous rounded eye rim. At library size the cheek read as a repeated texture.",
+      "correction": "Broad optically lit planes now carry smaller alternating highlights and troughs, with unmarked areas between clusters and tapered orbital feathers.",
+      "open": "The effect is optical. Actual visibility of the lightest ridges depends on the proofing device and stock."
+    }
+  },
+  "plates": {
+    "colour": {
+      "delivered_file": "scarlett-splash.png",
+      "delivered_file_sha256": "9773a76a842053febcc8ca5634dc6eea58465b6c9b70a859f7fd603bcc5fd577",
+      "raw_guest_png_sha256": "9773a76a842053febcc8ca5634dc6eea58465b6c9b70a859f7fd603bcc5fd577",
+      "source": "scarlett-splash.svg",
+      "source_sha256": "59b700789765eb329338e69eaba59454eaa2971c89657a56196aff31d0c75c0d",
+      "guest_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+      "kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+      "native_frame_sha256": "27ca2e81b053500a6d68ef6f75a7e07750c1cf1cb02aed2d5f8c2c2c1d04f15c",
+      "matched_frame_pixels": 2073600,
+      "pixels": [
+        2552,
+        3579
+      ],
+      "output_mode": "RGB",
+      "all_exported_pixels_match_native_guest": true,
+      "serial_sha256": "333798b6433f23ef170c2bfc63dbccf96193e90c1870d9a164acd6da588e0711",
+      "title_safe_region_normalized_xyxy": [
+        0.07,
+        0.05,
+        0.78,
+        0.17
+      ],
+      "minimum_title_contrast": 11.07,
+      "title_ink": "#FFF8E8",
+      "placed_mm": [
+        216,
+        303
+      ],
+      "effective_ppi": [
+        300.0963,
+        300.0218
+      ],
+      "bottom_identification_strip": {
+        "height_mm": 18,
+        "upper_y_in_master": 3366,
+        "eye_center_y": 1472,
+        "bill_tip_y_approx": 2400,
+        "essential_features_above_strip": true,
+        "thumbnail_with_blank_strip_sha256": "7b5573e1ac7bff7f624b7c58e4abaf3ed56f6f175ab893c88583580fd240246e"
+      },
+      "anatomy": {
+        "colour": "Cobalt and turquoise face, green upperparts, red breast and short dark bill.",
+        "comparison": "Edition 08's broad angular cheek and brow become curved tracts over a continuous wash."
+      }
+    },
+    "relief": {
+      "delivered_file": "scarlett-cover-relief.png",
+      "delivered_file_sha256": "80d61501f3fb82f9af1909ffe2f8cb363663a2ff388e95aa161cc908872eb172",
+      "raw_guest_png_sha256": "751a7c28d8474fdfbedd3a5abf65c189f74d21e8a5d7fe7ca60be5421d46a7a5",
+      "source": "scarlett-cover-relief.svg",
+      "source_sha256": "625928b041ddbe5858f21465524449c4a64337c3be0f629f601ebabd614a25e0",
+      "guest_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+      "kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+      "native_frame_sha256": "0d5457d38da59a3f30030814d1025a6db578fb653ff3fb180aec0d2a399da308",
+      "matched_frame_pixels": 2073600,
+      "pixels": [
+        2552,
+        3579
+      ],
+      "output_mode": "L",
+      "all_exported_pixels_match_native_guest": true,
+      "serial_sha256": "5bf11cdf90014ac59d5432175cb98eb21439ef3d53fa9d37818a26675b7c76c5",
+      "title_safe_region_normalized_xyxy": [
+        0.07,
+        0.05,
+        0.78,
+        0.17
+      ],
+      "minimum_title_contrast": 13.97,
+      "title_ink": "#2C2C2C",
+      "placed_mm": [
+        216,
+        303
+      ],
+      "effective_ppi": [
+        300.0963,
+        300.0218
+      ],
+      "bottom_identification_strip": {
+        "height_mm": 18,
+        "upper_y_in_master": 3366,
+        "eye_center_y": 1472,
+        "bill_tip_y_approx": 2400,
+        "essential_features_above_strip": true,
+        "thumbnail_with_blank_strip_sha256": "556ec89e69f0eb61cee56bede192defad1288421f9f8c969f685a47504f20879"
+      },
+      "anatomy": {
+        "colour": "Cobalt and turquoise face, green upperparts, red breast and short dark bill.",
+        "comparison": "Edition 08's broad angular cheek and brow become curved tracts over a continuous wash."
+      }
+    },
+    "roster-colour": {
+      "delivered_file": "scarlett-roster-colour.png",
+      "delivered_file_sha256": "e16303b427621b38caee47a39d795550a4a5d25061a4fc78792484ce779ac918",
+      "raw_guest_png_sha256": "e16303b427621b38caee47a39d795550a4a5d25061a4fc78792484ce779ac918",
+      "source": "scarlett-roster-colour.svg",
+      "source_sha256": "26951577c0ef11dc8ea171e87d80383adc2d43b021c34ff22a73fadbe4f754f2",
+      "guest_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+      "kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+      "native_frame_sha256": "290b4b1685da1231ac069d2e8b13c3834cc456468430d0abbc835e99a03a6d91",
+      "matched_frame_pixels": 2073600,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "output_mode": "RGB",
+      "all_exported_pixels_match_native_guest": true,
+      "serial_sha256": "23bf0d823bc5b8e1fd0381078873f29f247e1c2c2a82a9574b42d63cc8c215ae",
+      "source_projection": "viewBox 0 149 640 640, preserving the complete bill and the facial registration used on the cover"
+    },
+    "roster-relief": {
+      "delivered_file": "scarlett-roster-relief.png",
+      "delivered_file_sha256": "f23b4d1ccdccb9f06d73d3b2e20490e9dc0c534e1bc600716ea44ae0b791b761",
+      "raw_guest_png_sha256": "90a206b5d0d1d00d12c594b4a3ccd01607f6e06276b38d8685d56766d4fa9422",
+      "source": "scarlett-roster-relief.svg",
+      "source_sha256": "c5c0a2a3a2c3cc2ca5be6deca4f6a0f7043a45e823dd60b233bcb89cbbbe78e1",
+      "guest_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+      "kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+      "native_frame_sha256": "e8b6b01b3d68ec9ec59fde5804b67d04ebacdc66c85081a67a6e9cd36a0b53b9",
+      "matched_frame_pixels": 2073600,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "output_mode": "L",
+      "all_exported_pixels_match_native_guest": true,
+      "serial_sha256": "d77504d2579bc4e5140e874ff16a53300579d407bb61cad7d31e43f342ae80f7",
+      "source_projection": "viewBox 0 149 640 640, preserving the complete bill and the facial registration used on the cover"
+    }
+  },
+  "forehead_correction": {
+    "image_space": [
+      515,
+      722
+    ],
+    "region_xyxy": [
+      450,
+      242,
+      474,
+      261
+    ],
+    "thresholds_rgb_strictly_above": [
+      125,
+      150,
+      160
+    ],
+    "intermediate_pale_pixels": 46,
+    "native_final_pale_pixels": 0,
+    "scope": "Local regression control for the observed paper-coloured sliver."
+  },
+  "negative_controls": [
+    {
+      "case": "Alter one colour code while retaining SVG length.",
+      "outcome": "Original guest receipt rejected the changed source.",
+      "sha256": "c6a385c8c306483af95e1b93c3e42c89d7fcdcbb57b402333e226a2fd2dcea23"
+    },
+    {
+      "case": "Tint a single neutral control pixel by one code level.",
+      "outcome": "Channel check failed."
+    }
+  ]
+}

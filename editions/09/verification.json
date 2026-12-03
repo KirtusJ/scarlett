@@ -1,0 +1,547 @@
+{
+  "edition": "09",
+  "commission": "Publish the next four overviews and update both catalogues, the library and the shared design system.",
+  "method": "ACR Core 1.0, with a bounded nested review for each cover family.",
+  "release_scope": "Recover an issue from a detached cover, locate the source and authority from a paper sheet, restore the officers’ joint print after the roster, and publish reusable LinkedIn Page banners in colour and reduced relief.",
+  "references": [
+    "https://www.behance.net/gallery/20305379/Adobe-Photoshop-CC-Splash-Screen-Image",
+    "https://www.michaelrigley.com/work/ae-splash-screen/"
+  ],
+  "editorial_review": "https://kirtusj.github.io/scarlett/editions/09/editorial-review.json",
+  "banner_review": "https://kirtusj.github.io/scarlett/design-system/09/banners/verification.json",
+  "web": {
+    "checked_routes": [
+      "/",
+      "corrections/",
+      "design-system/09/",
+      "design-system/09/banners/",
+      "design-system/09/graphic-review/",
+      "editions/09/"
+    ],
+    "viewport_widths_px": [
+      320,
+      390,
+      1280
+    ],
+    "observed": "All tested pages fit horizontally. All images decoded. Skip to content received first keyboard focus. The library exposed four distinct PDF links."
+  },
+  "limits": [
+    "Production self-check, with no independent external audit or aircraft operational approval.",
+    "Adobe splash artwork provides references for composition. This review does not establish aesthetic equivalence.",
+    "Physical press matching and blind-emboss reproduction were not tested."
+  ],
+  "scarlett": {
+    "files": {
+      "scarlett": {
+        "sha256": "323d47c17076da113bed28ce461eadda1aca1f19e517d475f46b6ec268e74911",
+        "pages": 10,
+        "bookmarks_checked": 28,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "scarlett-splash.png",
+        "native_plate_sha256": "9773a76a842053febcc8ca5634dc6eea58465b6c9b70a859f7fd603bcc5fd577",
+        "paper_tasks": {
+          "source_sha256": "323d47c17076da113bed28ce461eadda1aca1f19e517d475f46b6ec268e74911",
+          "suppressed_art_invocations": 1,
+          "negative_control_removed_text_operators": 152,
+          "control_has_no_extractable_text": true,
+          "suppressed_type_lines": [
+            {
+              "text": "Brand overview",
+              "peak_grayscale_ink_contrast": 1.0,
+              "visible_text_pixels_ratio_at_3_to_1": 0.0,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.0
+            },
+            {
+              "text": "SCARLETT",
+              "peak_grayscale_ink_contrast": 1.0,
+              "visible_text_pixels_ratio_at_3_to_1": 0.0,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.0
+            },
+            {
+              "text": "Scarlett brand overview / SC-BR-09 · Colour · Reference edition · 3 December 2026",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4603,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.4122
+            },
+            {
+              "text": "Issue and corrections kirtusj.github.io/scarlett/records/sc-br-09/",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4164,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3532
+            }
+          ],
+          "ordinary_grayscale_type_lines": [
+            {
+              "text": "Brand overview",
+              "peak_grayscale_ink_contrast": 15.72,
+              "visible_text_pixels_ratio_at_3_to_1": 0.5054,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.439
+            },
+            {
+              "text": "SCARLETT",
+              "peak_grayscale_ink_contrast": 15.33,
+              "visible_text_pixels_ratio_at_3_to_1": 0.3164,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3089
+            },
+            {
+              "text": "Scarlett brand overview / SC-BR-09 · Colour · Reference edition · 3 December 2026",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4603,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.4122
+            },
+            {
+              "text": "Issue and corrections kirtusj.github.io/scarlett/records/sc-br-09/",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4164,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3532
+            }
+          ],
+          "printer_margin_stress_control": {
+            "margin_mm": 5,
+            "scope": "Actual-size hard clipping at the four trim edges; simulated, no physical printer tested.",
+            "printed_issue_url_lines": [
+              {
+                "text": "Issue and corrections kirtusj.github.io/scarlett/records/sc-br-09/",
+                "glyph_box_clearance_from_bottom_trim_mm": 6.34,
+                "visible_glyph_ink_pixels": 2860,
+                "after_5mm_hard_margin_ink_pixels": 2860,
+                "fraction_of_url_ink_retained": 1.0
+              }
+            ]
+          },
+          "paper_issue_visible": true,
+          "paper_family_title_visible": true,
+          "paper_status_visible": true,
+          "paper_date_visible": true,
+          "paper_variant_visible": true,
+          "paper_typed_record_visible": true,
+          "digital_record_link_present": true,
+          "wrong_edition_record_control": {
+            "replaced_actions": 1,
+            "observed_wrong_action": "https://kirtusj.github.io/scarlett/records/sc-br-08/",
+            "expected_family_action_rejected": true
+          },
+          "expected_family_record": "https://kirtusj.github.io/scarlett/records/sc-br-09/",
+          "body_sample_p2": {
+            "identifier_in_text": true,
+            "full_record_in_text": true
+          },
+          "body_sample_p10": {
+            "identifier_in_text": true,
+            "full_record_in_text": true
+          }
+        },
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      },
+      "scarlett-relief": {
+        "sha256": "43ba7834c878b3017d19f93844d5ea9cf6bec1a0a9036e71b9121a25a3d3d676",
+        "pages": 10,
+        "bookmarks_checked": 28,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "scarlett-cover-relief.png",
+        "native_plate_sha256": "80d61501f3fb82f9af1909ffe2f8cb363663a2ff388e95aa161cc908872eb172",
+        "paper_tasks": {
+          "source_sha256": "43ba7834c878b3017d19f93844d5ea9cf6bec1a0a9036e71b9121a25a3d3d676",
+          "suppressed_art_invocations": 1,
+          "negative_control_removed_text_operators": 156,
+          "control_has_no_extractable_text": true,
+          "suppressed_type_lines": [
+            {
+              "text": "Brand overview",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4374,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3905
+            },
+            {
+              "text": "SCARLETT",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.3088,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3027
+            },
+            {
+              "text": "Scarlett brand overview / SC-BR-09 · Bas-relief · Reference edition · 3 December 2026",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4661,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.4085
+            },
+            {
+              "text": "Issue and corrections kirtusj.github.io/scarlett/records/sc-br-09/",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4164,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3532
+            }
+          ],
+          "ordinary_grayscale_type_lines": [
+            {
+              "text": "Brand overview",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4374,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3905
+            },
+            {
+              "text": "SCARLETT",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.3088,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3027
+            },
+            {
+              "text": "Scarlett brand overview / SC-BR-09 · Bas-relief · Reference edition · 3 December 2026",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4661,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.4085
+            },
+            {
+              "text": "Issue and corrections kirtusj.github.io/scarlett/records/sc-br-09/",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4164,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3532
+            }
+          ],
+          "printer_margin_stress_control": {
+            "margin_mm": 5,
+            "scope": "Actual-size hard clipping at the four trim edges; simulated, no physical printer tested.",
+            "printed_issue_url_lines": [
+              {
+                "text": "Issue and corrections kirtusj.github.io/scarlett/records/sc-br-09/",
+                "glyph_box_clearance_from_bottom_trim_mm": 6.34,
+                "visible_glyph_ink_pixels": 2860,
+                "after_5mm_hard_margin_ink_pixels": 2860,
+                "fraction_of_url_ink_retained": 1.0
+              }
+            ]
+          },
+          "paper_issue_visible": true,
+          "paper_family_title_visible": true,
+          "paper_status_visible": true,
+          "paper_date_visible": true,
+          "paper_variant_visible": true,
+          "paper_typed_record_visible": true,
+          "digital_record_link_present": true,
+          "wrong_edition_record_control": {
+            "replaced_actions": 1,
+            "observed_wrong_action": "https://kirtusj.github.io/scarlett/records/sc-br-08/",
+            "expected_family_action_rejected": true
+          },
+          "expected_family_record": "https://kirtusj.github.io/scarlett/records/sc-br-09/",
+          "body_sample_p2": {
+            "identifier_in_text": true,
+            "full_record_in_text": true
+          },
+          "body_sample_p10": {
+            "identifier_in_text": true,
+            "full_record_in_text": true
+          }
+        },
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      }
+    },
+    "nested_review": "https://kirtusj.github.io/scarlett/design-system/09/graphic-review/#scarlett",
+    "reading_case": "SC-10. T6 accounts for the digital folder. P1 locates one loose revision 1 sheet and P2 accounts for its removal. Other paper copies remain unaccounted for."
+  },
+  "acr": {
+    "files": {
+      "acr": {
+        "sha256": "88daf21fa3c1f783172e6343d20cf146640937d424db7024c91d76dca6052fbd",
+        "pages": 9,
+        "bookmarks_checked": 28,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "acr-splash.pdf",
+        "native_plate_sha256": "242bb5be97cc8a16f137d7fbb3c4492a339a879fc4f6deb2881e18c75e35c501",
+        "paper_tasks": {
+          "source_sha256": "88daf21fa3c1f783172e6343d20cf146640937d424db7024c91d76dca6052fbd",
+          "suppressed_art_invocations": 1,
+          "negative_control_removed_text_operators": 185,
+          "control_has_no_extractable_text": true,
+          "suppressed_type_lines": [
+            {
+              "text": "ACR / Protocol overview",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.3799,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3257
+            },
+            {
+              "text": "Adversarial",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.5796,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.5694
+            },
+            {
+              "text": "Claim Review",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.5948,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.5757
+            },
+            {
+              "text": "Adversarial Claim Review / ACR-OV-09 · Red and white · Reference edition · 3 December 2026",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4211,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3388
+            },
+            {
+              "text": "Issue and corrections kirtusj.github.io/scarlett/records/acr-ov-09/",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.3644,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.296
+            }
+          ],
+          "ordinary_grayscale_type_lines": [
+            {
+              "text": "ACR / Protocol overview",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.3799,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3257
+            },
+            {
+              "text": "Adversarial",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.5796,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.5694
+            },
+            {
+              "text": "Claim Review",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.5948,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.5757
+            },
+            {
+              "text": "Adversarial Claim Review / ACR-OV-09 · Red and white · Reference edition · 3 December 2026",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4211,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3388
+            },
+            {
+              "text": "Issue and corrections kirtusj.github.io/scarlett/records/acr-ov-09/",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.3644,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.296
+            }
+          ],
+          "printer_margin_stress_control": {
+            "margin_mm": 5,
+            "scope": "Actual-size hard clipping at the four trim edges; simulated, no physical printer tested.",
+            "printed_issue_url_lines": [
+              {
+                "text": "Issue and corrections kirtusj.github.io/scarlett/records/acr-ov-09/",
+                "glyph_box_clearance_from_bottom_trim_mm": 6.34,
+                "visible_glyph_ink_pixels": 2775,
+                "after_5mm_hard_margin_ink_pixels": 2775,
+                "fraction_of_url_ink_retained": 1.0
+              }
+            ]
+          },
+          "paper_issue_visible": true,
+          "paper_family_title_visible": true,
+          "paper_status_visible": true,
+          "paper_date_visible": true,
+          "paper_variant_visible": true,
+          "paper_typed_record_visible": true,
+          "digital_record_link_present": true,
+          "wrong_edition_record_control": {
+            "replaced_actions": 1,
+            "observed_wrong_action": "https://kirtusj.github.io/scarlett/records/acr-ov-08/",
+            "expected_family_action_rejected": true
+          },
+          "expected_family_record": "https://kirtusj.github.io/scarlett/records/acr-ov-09/",
+          "body_sample_p2": {
+            "identifier_in_text": true,
+            "full_record_in_text": true
+          },
+          "body_sample_p9": {
+            "identifier_in_text": true,
+            "full_record_in_text": true
+          }
+        },
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      },
+      "acr-relief": {
+        "sha256": "495e525e171d55c238011eddae33d30b507f164302e8e6712edd86f596cff3f0",
+        "pages": 9,
+        "bookmarks_checked": 28,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "acr-cover-relief.png",
+        "native_plate_sha256": "454b488a1981479b764145ebf0288d3309d89186a96d343b3ed2762516507d38",
+        "paper_tasks": {
+          "source_sha256": "495e525e171d55c238011eddae33d30b507f164302e8e6712edd86f596cff3f0",
+          "suppressed_art_invocations": 1,
+          "negative_control_removed_text_operators": 183,
+          "control_has_no_extractable_text": true,
+          "suppressed_type_lines": [
+            {
+              "text": "ACR / Protocol overview",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4065,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3667
+            },
+            {
+              "text": "Adversarial",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.5906,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.5763
+            },
+            {
+              "text": "Claim Review",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.6073,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.59
+            },
+            {
+              "text": "Adversarial Claim Review / ACR-OV-09 · Bas-relief · Reference edition · 3 December 2026",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4698,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.4144
+            },
+            {
+              "text": "Issue and corrections kirtusj.github.io/scarlett/records/acr-ov-09/",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4193,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3578
+            }
+          ],
+          "ordinary_grayscale_type_lines": [
+            {
+              "text": "ACR / Protocol overview",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4065,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3667
+            },
+            {
+              "text": "Adversarial",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.5906,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.5763
+            },
+            {
+              "text": "Claim Review",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.6073,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.59
+            },
+            {
+              "text": "Adversarial Claim Review / ACR-OV-09 · Bas-relief · Reference edition · 3 December 2026",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4698,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.4144
+            },
+            {
+              "text": "Issue and corrections kirtusj.github.io/scarlett/records/acr-ov-09/",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4193,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3578
+            }
+          ],
+          "printer_margin_stress_control": {
+            "margin_mm": 5,
+            "scope": "Actual-size hard clipping at the four trim edges; simulated, no physical printer tested.",
+            "printed_issue_url_lines": [
+              {
+                "text": "Issue and corrections kirtusj.github.io/scarlett/records/acr-ov-09/",
+                "glyph_box_clearance_from_bottom_trim_mm": 6.34,
+                "visible_glyph_ink_pixels": 2898,
+                "after_5mm_hard_margin_ink_pixels": 2898,
+                "fraction_of_url_ink_retained": 1.0
+              }
+            ]
+          },
+          "paper_issue_visible": true,
+          "paper_family_title_visible": true,
+          "paper_status_visible": true,
+          "paper_date_visible": true,
+          "paper_variant_visible": true,
+          "paper_typed_record_visible": true,
+          "digital_record_link_present": true,
+          "wrong_edition_record_control": {
+            "replaced_actions": 1,
+            "observed_wrong_action": "https://kirtusj.github.io/scarlett/records/acr-ov-08/",
+            "expected_family_action_rejected": true
+          },
+          "expected_family_record": "https://kirtusj.github.io/scarlett/records/acr-ov-09/",
+          "body_sample_p2": {
+            "identifier_in_text": true,
+            "full_record_in_text": true
+          },
+          "body_sample_p9": {
+            "identifier_in_text": true,
+            "full_record_in_text": true
+          }
+        },
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      }
+    },
+    "nested_review": "https://kirtusj.github.io/scarlett/design-system/09/graphic-review/#acr",
+    "reading_case": "AC-09. R1 and R2 preserve the bounded assessments. D1 supplies the decision owner’s separate hold. Removing D1 leaves the decision unknown to the reader."
+  },
+  "pdf_sha256": {
+    "scarlett": "323d47c17076da113bed28ce461eadda1aca1f19e517d475f46b6ec268e74911",
+    "scarlett-relief": "43ba7834c878b3017d19f93844d5ea9cf6bec1a0a9036e71b9121a25a3d3d676",
+    "acr": "88daf21fa3c1f783172e6343d20cf146640937d424db7024c91d76dca6052fbd",
+    "acr-relief": "495e525e171d55c238011eddae33d30b507f164302e8e6712edd86f596cff3f0"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "edition": "09",
+  "files": {
+    "scarlett": {
+      "sha256": "323d47c17076da113bed28ce461eadda1aca1f19e517d475f46b6ec268e74911",
+      "pages": 10,
+      "bookmarks_matching_visible_headings": 28,
+      "contents_entries": 9,
+      "appendices": [
+        "Appendix A. Publication controls",
+        "Appendix B. Working copies",
+        "Appendix C. Printed proofs"
+      ]
+    },
+    "scarlett-relief": {
+      "sha256": "43ba7834c878b3017d19f93844d5ea9cf6bec1a0a9036e71b9121a25a3d3d676",
+      "pages": 10,
+      "bookmarks_matching_visible_headings": 28,
+      "contents_entries": 9,
+      "appendices": [
+        "Appendix A. Publication controls",
+        "Appendix B. Working copies",
+        "Appendix C. Printed proofs"
+      ]
+    },
+    "acr": {
+      "sha256": "88daf21fa3c1f783172e6343d20cf146640937d424db7024c91d76dca6052fbd",
+      "pages": 9,
+      "bookmarks_matching_visible_headings": 28,
+      "contents_entries": 8,
+      "appendices": [
+        "Appendix A. Protocol and sources",
+        "Appendix B. Incomplete evidence",
+        "Appendix C. Decision record"
+      ]
+    },
+    "acr-relief": {
+      "sha256": "495e525e171d55c238011eddae33d30b507f164302e8e6712edd86f596cff3f0",
+      "pages": 9,
+      "bookmarks_matching_visible_headings": 28,
+      "contents_entries": 8,
+      "appendices": [
+        "Appendix A. Protocol and sources",
+        "Appendix B. Incomplete evidence",
+        "Appendix C. Decision record"
+      ]
+    }
+  },
+  "relief_readability": {
+    "scarlett-relief-p7": {
+      "image_paint_operations_suppressed": 5,
+      "live_text_confirmed": [
+        "Scarlett",
+        "Rodrick",
+        "Kai",
+        "Scout",
+        "Taylor"
+      ]
+    },
+    "scarlett-relief-p8": {
+      "image_paint_operations_suppressed": 1,
+      "live_text_confirmed": [
+        "Scarlett, the smaller parrot, stands on",
+        "Rodrick’s shoulder"
+      ]
+    },
+    "acr-relief-p4": {
+      "image_paint_operations_suppressed": 0,
+      "live_text_confirmed": [
+        "PH-41",
+        "C19",
+        "Caption checked."
+      ]
+    }
+  },
+  "editorial_review": {
+    "prose": "The first paragraphs of each case identify the source discrepancy or publication decision. The decision owner and evidence cutoffs are explicit.",
+    "structure": "The three appendices are lettered. Section identifiers remain stable. Quotation accuracy, distribution, review mandate and release authority have distinct headings.",
+    "format": "The printed contents, on-page headings and PDF bookmarks were compared below. The officer caption is live type. Both reliefs use the same substantive text as their colour counterparts."
+  },
+  "sources": [
+    "https://www.ibm.com/downloads/documents/us-en/15db52348fc203a4",
+    "https://spectrum.adobe.com/page/typography/",
+    "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html",
+    "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+  ],
+  "limits": [
+    "A software proof can show surviving text when artwork drops out. A physical test on the intended printer and stock is outstanding.",
+    "The review covers the named editorial and digital accessibility checks. Independent precedent verification, assistive-technology testing and full protocol conformity assessment remain open."
+  ]
+}
