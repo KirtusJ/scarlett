@@ -14,6 +14,8 @@ Scarlett uses Adversarial Claim Review (ACR) to examine claims in its research, 
 
 The [Brand overview in colour](publications/scarlett/brand/colour.pdf) and the [bas-relief PDF](publications/scarlett/brand/bas-relief.pdf) contain the approved identity, portraits and reproduction guidance. Scarlett is for actual publication and review work. Its use for roleplaying is prohibited. Core and the six specialist modules contain the technical method and its editorial applications. [Scarlett Brand overview](https://kirtusj.github.io/scarlett/publications/scarlett/brand/) · [Module source correspondence](https://kirtusj.github.io/scarlett/publications/scarlett/method/)
 
+The [method source catalogue](https://kirtusj.github.io/scarlett/publications/scarlett/method/#deposit-inventories) distinguishes the files published here from the historical distribution. Use the [current deposit manifest](publications/scarlett/method/deposit-manifest.json) to verify a checkout.
+
 ## Scarlett Core publications by audience
 
 The Enterprise guides follow a controlled bulletin through release and distribution across two facilities. The Commercial guides examine the scope of a client’s acceptance, and the Personal guides follow an individual author’s evidence and correction record. Each pair applies the complete Core method and the same five editorial acceptance requirements. The tier identifies the working context for its examples and appendix.

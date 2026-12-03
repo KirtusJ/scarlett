@@ -1,0 +1,320 @@
+{
+  "title": "Scarlett method source deposit",
+  "scope": "All files recursively within this directory except deposit-manifest.json itself. Paths are relative to this directory.",
+  "historical_manifest": "MANIFEST.json",
+  "algorithm": "SHA-256",
+  "counts": {
+    "deposit_files": 45,
+    "historical_files": 58,
+    "historical_files_present": 24,
+    "historical_files_outside_deposit": 34
+  },
+  "files": [
+    {
+      "path": "MANIFEST.json",
+      "bytes": 9696,
+      "sha256": "7ff72eed9162e2c11fc62f6681c4afbc29524bfa96b87d45a455423d027d4707",
+      "historical_payload": false
+    },
+    {
+      "path": "MODULES/01_Core/SOURCE/Overview.md",
+      "bytes": 74904,
+      "sha256": "63a1289cd59d582d01de5091dda2f735e37ba78d0d16d25bb2794ef19d68250d",
+      "historical_payload": true
+    },
+    {
+      "path": "MODULES/01_Core/SOURCE/Specification.md",
+      "bytes": 138793,
+      "sha256": "649211ff2d765e06b5d5eb31dc80af6f97aedea242f2dcb5b77b3fa270ef34d6",
+      "historical_payload": true
+    },
+    {
+      "path": "MODULES/02_Mathematics/SOURCE/Overview.md",
+      "bytes": 17263,
+      "sha256": "e0c94755e7fce1bf3735ca94dd567d58b23f3448cfd4c410dab123a095e5e39f",
+      "historical_payload": true
+    },
+    {
+      "path": "MODULES/02_Mathematics/SOURCE/Specification.md",
+      "bytes": 22457,
+      "sha256": "8da02f39bd7f91a6f3768644695e6d51739ac9cd5216f606f32647eac5c03361",
+      "historical_payload": true
+    },
+    {
+      "path": "MODULES/03_Science/SOURCE/Overview.md",
+      "bytes": 18566,
+      "sha256": "8a836958a4b96fe2c55a631c2ad0d750c5eb08611ee57c59b2a529fdbf4c0a23",
+      "historical_payload": true
+    },
+    {
+      "path": "MODULES/03_Science/SOURCE/Specification.md",
+      "bytes": 38205,
+      "sha256": "e1a3466816fb4b57e787ed91e51dd2f1c3a67eca5fb8d033900e31f07c5b417e",
+      "historical_payload": true
+    },
+    {
+      "path": "MODULES/04_Engineering/SOURCE/Overview.md",
+      "bytes": 29123,
+      "sha256": "43c3c8e79fbd7e51d289ce73d467edccdef23bd452e2482331010a3679d67957",
+      "historical_payload": true
+    },
+    {
+      "path": "MODULES/04_Engineering/SOURCE/Specification.md",
+      "bytes": 32192,
+      "sha256": "a7a9b21b2c73753510c9fa854fbd2c96cbec6c7f4ebdd5c69b783c1f5ef3b28e",
+      "historical_payload": true
+    },
+    {
+      "path": "MODULES/05_Cryptography/SOURCE/Overview.md",
+      "bytes": 19795,
+      "sha256": "c8000ba3924c02602cd889eb296c736eda12e92ed1fbb17f34e409660af0b499",
+      "historical_payload": true
+    },
+    {
+      "path": "MODULES/05_Cryptography/SOURCE/Specification.md",
+      "bytes": 29352,
+      "sha256": "601502fa38d246c8c84a64ad5afd410023d3256f38ba56a1c3bc84683691efc7",
+      "historical_payload": true
+    },
+    {
+      "path": "MODULES/06_Statistics/SOURCE/Overview.md",
+      "bytes": 16467,
+      "sha256": "5ea75bb3e860db1e0f9e848ff052f141f8d5cfc744502709d8d6db5f014fd578",
+      "historical_payload": true
+    },
+    {
+      "path": "MODULES/06_Statistics/SOURCE/Specification.md",
+      "bytes": 33697,
+      "sha256": "da11d9702d69c2d168c60ac63801be6c78c208677dc5f153106d83ba04378643",
+      "historical_payload": true
+    },
+    {
+      "path": "MODULES/07_Quality_Assurance/SOURCE/Overview.md",
+      "bytes": 15535,
+      "sha256": "3c4c118677b3820192920ef0779dad1dd0d36e1f26cde5599c17d501ce2afa16",
+      "historical_payload": true
+    },
+    {
+      "path": "MODULES/07_Quality_Assurance/SOURCE/Specification.md",
+      "bytes": 28363,
+      "sha256": "60f22e0318c87b5151f7498010fc9161b488568ac0d42b28050e0188e39c34c2",
+      "historical_payload": true
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 1828,
+      "sha256": "73d24cecddcef3538d0740dc2790b59dfcb282961322fe504254c0a8f78d33cc",
+      "historical_payload": true
+    },
+    {
+      "path": "README.markdown",
+      "bytes": 1344,
+      "sha256": "02c8a85a0064e32da78a59a1cfdeb07ea8b0d19ef5a5e4c666ed922ca6209e4c",
+      "historical_payload": false
+    },
+    {
+      "path": "REFERENCE/Clause_Index.csv",
+      "bytes": 58549,
+      "sha256": "70ca94301ef1441ff8f60ef0cf7e1209b47d8125c07d05296c1f7e7865494962",
+      "historical_payload": true
+    },
+    {
+      "path": "REFERENCE/Defined_Terms.csv",
+      "bytes": 3237,
+      "sha256": "632be8a9e06a97ecb03ccbb9d8a5a3b0a9475b28399f5090877041ab69781df3",
+      "historical_payload": true
+    },
+    {
+      "path": "REFERENCE/Module_Catalog.csv",
+      "bytes": 1694,
+      "sha256": "d258172ae21c23d65af4b0b0b723e37aa875007b1574b43c7a5d974b31f8ed98",
+      "historical_payload": true
+    },
+    {
+      "path": "REFERENCE/Path_Crosswalk.csv",
+      "bytes": 871,
+      "sha256": "6dc32a3ee7f0878ca3b39212cca64386e4ee20801ed6c22d76e2a15388ffb36d",
+      "historical_payload": true
+    },
+    {
+      "path": "RELEASE/Core_Descriptor.json",
+      "bytes": 545,
+      "sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+      "historical_payload": true
+    },
+    {
+      "path": "RELEASE/Known_Limitations.md",
+      "bytes": 8108,
+      "sha256": "6cee76eec34297a375b9c68fcf75c3fb13745d151e04f11d4538034c677974f8",
+      "historical_payload": true
+    },
+    {
+      "path": "SUPPLEMENTS/Core_Conditional/Command_Interface.md",
+      "bytes": 12004,
+      "sha256": "001871e7e3ffae3314b37c54cd4d923a83bf62331947e9731a60de0da2a0c68b",
+      "historical_payload": true
+    },
+    {
+      "path": "SUPPLEMENTS/Core_Conditional/Methods_Catalog.md",
+      "bytes": 13690,
+      "sha256": "b80d9b7ee61afa93d761ae51c8f07f5eddfad599ba787ed3baae2230954bf621",
+      "historical_payload": true
+    },
+    {
+      "path": "SUPPLEMENTS/Core_Conditional/Record_Contracts.md",
+      "bytes": 22759,
+      "sha256": "7f487b1f0f1c94c702a80b08ec32d24adff9771faefea2440fc7baeff35294b9",
+      "historical_payload": true
+    },
+    {
+      "path": "comparison.json",
+      "bytes": 40904,
+      "sha256": "bd3fe86b1cb83dcd17ccb4cd540482f8a80f4f8ec0f60200c8d7bb80b0ba2706",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/NOTICE.md",
+      "bytes": 1828,
+      "sha256": "73d24cecddcef3538d0740dc2790b59dfcb282961322fe504254c0a8f78d33cc",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/core/overview.md",
+      "bytes": 74904,
+      "sha256": "63a1289cd59d582d01de5091dda2f735e37ba78d0d16d25bb2794ef19d68250d",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/core/specification.md",
+      "bytes": 131574,
+      "sha256": "39efd83b4122545455124f20420f212590a06064f391b259e93ea968449e6b7f",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/cryptography/overview.md",
+      "bytes": 19795,
+      "sha256": "978a6a330befc407340b6130c808ed1c90fe9039c9a2623872b91f6fc99b4c2e",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/cryptography/specification.md",
+      "bytes": 28324,
+      "sha256": "e3fa9f15515f19093cb16eeaa254020a05e95b1ee0d3e24657f54180f2d913cc",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/engineering/overview.md",
+      "bytes": 29123,
+      "sha256": "2fb67ca503d9d0f8aeff0573001d4a62f5bb745c97c0d67915d7a2bfed853d0d",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/engineering/specification.md",
+      "bytes": 31136,
+      "sha256": "da418ac28d1632755d91f1f7749c4afc90aaa39f54d33be6c9df84d29ee68e6c",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/mathematics/overview.md",
+      "bytes": 17263,
+      "sha256": "75f492021a2ce716a13fbb341637126514b2624b0a6661227ef25baaccae93b8",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/mathematics/specification.md",
+      "bytes": 21330,
+      "sha256": "8c5009a8b6a610fb03ae4fe1e25d4674e0d256c9593885fb03b8159e580463f1",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/quality-assurance/overview.md",
+      "bytes": 15535,
+      "sha256": "bd5906729d0fc36f8b088e680647cefee79b9edeabd412fcacc1a8276e95a3fb",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/quality-assurance/specification.md",
+      "bytes": 27516,
+      "sha256": "a039818b002cc014dff23e297211692296c7f534f5503f319fdd293af9864f8c",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/science/overview.md",
+      "bytes": 18566,
+      "sha256": "3700bb93bf2b3a572e085229deda136c1299a2325e362650d8a457f25c92cf27",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/science/specification.md",
+      "bytes": 37185,
+      "sha256": "162e664eeedd605250c5edfaa4f1eb1550020b1bd21f5e6ce384a47c1a9783e9",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/statistics/overview.md",
+      "bytes": 16467,
+      "sha256": "7e86c85f547c21b9475c8f857222d35d099d2d2b97aaab98fcbd2c3a15a0e8b2",
+      "historical_payload": false
+    },
+    {
+      "path": "comparison/statistics/specification.md",
+      "bytes": 32565,
+      "sha256": "6769b73c2a26d1f6400caec883925362835668a7d5d997dacfc4f810d51c2b76",
+      "historical_payload": false
+    },
+    {
+      "path": "editorial-correspondence.json",
+      "bytes": 25104,
+      "sha256": "199a56097fc41f80fe3f62e9daec3a0a18be96e4f9de70d45cdb3abc8e0f58e9",
+      "historical_payload": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 17421,
+      "sha256": "269aee39c06374c4d1f5b66301cef2c367f3b722da3a87f991c541da59b11d97",
+      "historical_payload": false
+    },
+    {
+      "path": "source-map.json",
+      "bytes": 271681,
+      "sha256": "5aa5590aac8d5f8e178ed445e55f896f397f8df29f61d815fdaabfb886f11170",
+      "historical_payload": false
+    }
+  ],
+  "historical_paths_outside_deposit": [
+    "GUIDES/Entry_Card.md",
+    "GUIDES/Integration_Guide.md",
+    "GUIDES/Module_Map.md",
+    "GUIDES/Safety_Handbook.md",
+    "INTEGRATION/Behavioral_Probes.md",
+    "INTEGRATION/agent-skill/acr/KERNEL.md",
+    "INTEGRATION/agent-skill/acr/SKILL.md",
+    "INTEGRATION/mcp_server_config.example.json",
+    "INTEGRATION/probes.json",
+    "KERNEL.md",
+    "KERNEL_CARD.md",
+    "README.md",
+    "REFERENCE/Implementation_Limits.md",
+    "REFERENCE/Load_Tiers.csv",
+    "REFERENCE/Selection_Contract.md",
+    "RELEASE/Components.json",
+    "RELEASE/External_Reference_Points.md",
+    "RELEASE/Release_Status.json",
+    "RELEASE/Source_Provenance.json",
+    "START_HERE.md",
+    "TEMPLATES/Review_Record.md",
+    "TEMPLATES/Task_Record.md",
+    "TEMPLATES/Trace_Reading.md",
+    "TOOLS/acr.py",
+    "TOOLS/acr_host.py",
+    "TOOLS/acr_mcp_server.py",
+    "TOOLS/calibrate.py",
+    "TOOLS/command_interface.py",
+    "TOOLS/probe_runner.py",
+    "TOOLS/selection_preflight.py",
+    "TOOLS/test_acr_host.py",
+    "TOOLS/test_acr_tools.py",
+    "TOOLS/test_command_interface.py",
+    "TOOLS/verify_release.py"
+  ]
+}
