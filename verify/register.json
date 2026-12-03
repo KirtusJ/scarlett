@@ -803,8 +803,8 @@
       "issue": "ACR",
       "family": "ACR",
       "treatment": "Red and white",
-      "bytes": 253134,
-      "sha256": "b3fc4e44cf966a0175bca350a506616b41dc2e435d1755c7719012fe612b3dd1",
+      "bytes": 253239,
+      "sha256": "f7bdf5f6581c751ea6242a9b04d5fdbc7de4853b99738c488d1166c0e09b53dc",
       "pdf": "/scarlett/publications/acr/red-and-white.pdf",
       "record": "/scarlett/records/acr/",
       "current": true,
@@ -814,8 +814,8 @@
       "issue": "ACR",
       "family": "ACR",
       "treatment": "Bas-relief",
-      "bytes": 373484,
-      "sha256": "cd5a2d45c2102507417936fe934a052a9b35c62bb0d6461612d037dd3b270937",
+      "bytes": 373590,
+      "sha256": "96eef977c6de6ba3c2dc2e19bc345306bd346b68544556b030f924dab2ebb53d",
       "pdf": "/scarlett/publications/acr/bas-relief.pdf",
       "record": "/scarlett/records/acr/",
       "current": true,
@@ -868,6 +868,30 @@
       "current": false,
       "productVersion": "v1.0.0",
       "sourceCommit": "9d2438033805b49c29cb44c716b759fbe29b47d2"
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 253134,
+      "sha256": "b3fc4e44cf966a0175bca350a506616b41dc2e435d1755c7719012fe612b3dd1",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/8c793c82fe0b717de0c12550d4dc57c09a7d7b7c/publications/acr/red-and-white.pdf",
+      "record": "/scarlett/records/deposit/b3fc4e44cf966a0175bca350a506616b41dc2e435d1755c7719012fe612b3dd1/",
+      "current": false,
+      "productVersion": "v1.0.0",
+      "sourceCommit": "8c793c82fe0b717de0c12550d4dc57c09a7d7b7c"
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 373484,
+      "sha256": "cd5a2d45c2102507417936fe934a052a9b35c62bb0d6461612d037dd3b270937",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/8c793c82fe0b717de0c12550d4dc57c09a7d7b7c/publications/acr/bas-relief.pdf",
+      "record": "/scarlett/records/deposit/cd5a2d45c2102507417936fe934a052a9b35c62bb0d6461612d037dd3b270937/",
+      "current": false,
+      "productVersion": "v1.0.0",
+      "sourceCommit": "8c793c82fe0b717de0c12550d4dc57c09a7d7b7c"
     }
   ],
   "companionRegister": "paired",
@@ -3019,8 +3043,8 @@
       "pdf": "/scarlett/publications/scarlett/brand/colour.pdf",
       "record": "/scarlett/publications/scarlett/brand/",
       "current": true,
-      "sha256": "896ae680592c0b8489e8575341d822ae6873b71d568206c66c18f6505d3d8693",
-      "bytes": 16104402
+      "sha256": "abd500bd6f8115a71369be12916286db4cbd454caaf449262556c1ee35c2f03d",
+      "bytes": 16109563
     },
     {
       "title": "Scarlett Brand overview",
@@ -3028,8 +3052,30 @@
       "pdf": "/scarlett/publications/scarlett/brand/bas-relief.pdf",
       "record": "/scarlett/publications/scarlett/brand/",
       "current": true,
+      "sha256": "fd2c3e7c0b39b253c3495b101dfe5c0637b06e75e6044f1a3e3f799c80f38bf1",
+      "bytes": 7828928
+    }
+  ],
+  "brandDeposits": [
+    {
+      "title": "Scarlett Brand overview",
+      "treatment": "Colour",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/f856cdc8d0b75ab5c58d74e2af45f611edff04a9/publications/scarlett/brand/colour.pdf",
+      "record": "/scarlett/records/deposit/896ae680592c0b8489e8575341d822ae6873b71d568206c66c18f6505d3d8693/",
+      "current": false,
+      "sha256": "896ae680592c0b8489e8575341d822ae6873b71d568206c66c18f6505d3d8693",
+      "bytes": 16104402,
+      "sourceCommit": "f856cdc8d0b75ab5c58d74e2af45f611edff04a9"
+    },
+    {
+      "title": "Scarlett Brand overview",
+      "treatment": "Bas-relief",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/f856cdc8d0b75ab5c58d74e2af45f611edff04a9/publications/scarlett/brand/bas-relief.pdf",
+      "record": "/scarlett/records/deposit/7edf8a0efa25998518101958d0b9ea0aee935753a3d4af4e8535d50ce44dce0b/",
+      "current": false,
       "sha256": "7edf8a0efa25998518101958d0b9ea0aee935753a3d4af4e8535d50ce44dce0b",
-      "bytes": 7823751
+      "bytes": 7823751,
+      "sourceCommit": "f856cdc8d0b75ab5c58d74e2af45f611edff04a9"
     }
   ]
 }

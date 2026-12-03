@@ -155,6 +155,19 @@
         files.push({...row, name:row.title})
       }
     }
+    if ('brandDeposits' in raw) {
+      if (!Array.isArray(raw.brandDeposits) || !raw.brandGuides) throw new Error('Invalid Brand deposits')
+      for (const row of raw.brandDeposits) {
+        if (!row || row.current !== false || row.title !== 'Scarlett Brand overview' ||
+            !['Colour', 'Bas-relief'].includes(row.treatment) ||
+            !/^[0-9a-f]{40}$/.test(row.sourceCommit) || !/^[0-9a-f]{64}$/.test(row.sha256) ||
+            !Number.isSafeInteger(row.bytes) || row.bytes < 1 || files.some(f => f.sha256 === row.sha256) ||
+            row.record !== '/scarlett/records/deposit/' + row.sha256 + '/' ||
+            row.pdf !== 'https://github.com/KirtusJ/scarlett/blob/' + row.sourceCommit + '/publications/scarlett/brand/' + row.treatment.toLowerCase() + '.pdf')
+          throw new Error('Invalid deposited Brand overview')
+        files.push({...row, name:row.title})
+      }
+    }
     return {files}
   }
 
