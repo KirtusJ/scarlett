@@ -14,6 +14,8 @@ Adversarial Claim Review governs the examination of claims in Scarlett. A review
 
 Use the [saved PDF checker](https://kirtusj.github.io/scarlett/verify/) to identify a file and the notices indexed for it. Each notice names the affected document, printed cover or catalogue entry. [Publication notices](https://kirtusj.github.io/scarlett/corrections/)
 
+The [Brand guide’s officer and member portraits](https://kirtusj.github.io/scarlett/publications/scarlett/brand/#roster) identify the figures used in Scarlett publications. Review commissions and publication appointments identify the people responsible for findings and release decisions.
+
 ## Scarlett Brand and technical publications
 
 The [Brand overview in colour](publications/scarlett/brand/colour.pdf) and the [bas-relief PDF](publications/scarlett/brand/bas-relief.pdf) contain the approved identity, portraits and reproduction guidance. Scarlett is for actual publication and review work. Its use for roleplaying is prohibited. Core and the six specialist modules contain the technical method and its editorial applications. [Scarlett Brand overview](https://kirtusj.github.io/scarlett/publications/scarlett/brand/) · [Module source correspondence](https://kirtusj.github.io/scarlett/publications/scarlett/method/)
