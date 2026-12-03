@@ -53,6 +53,8 @@ The same printed references apply in colour and bas-relief. The module directory
 
 The design system supplies the Scarlett wordmark, approved portraits, module colour profiles and print treatments. Its usage guidance covers both digital distribution and inspection of an office print. [Brand portal](https://kirtusj.github.io/scarlett/) · [Tier identity and usage](https://kirtusj.github.io/scarlett/design-system/scarlett-tiers/) · [Artwork and colour profiles](https://kirtusj.github.io/scarlett/design-system/module-covers/) · [Profile and banner assets](https://kirtusj.github.io/scarlett/design-system/identity/)
 
+The [office-printer proof record](https://kirtusj.github.io/scarlett/design-system/print-proof/) accepts individual pages and page ranges. A reviewer can check the member portraits on page 4, the joint portrait on page 5 or the module palette table on page 6 of the Brand overview.
+
 ## Publication records and reference materials
 
 Use a printed section reference to recover its passage, or identify a complete saved PDF by its contents. Publication notices describe the affected material and the scope of a correction. [Printed reference index](https://kirtusj.github.io/scarlett/publications/documents/requirements/) · [Identify a saved PDF](https://kirtusj.github.io/scarlett/verify/) · [Publication notices](https://kirtusj.github.io/scarlett/corrections/) · [Design system](https://kirtusj.github.io/scarlett/design-system/)

@@ -4,13 +4,13 @@
   "files": [
     {
       "path": "colour.pdf",
-      "bytes": 3272898,
-      "sha256": "6a663b342730f21464dc4ccb4398a875695e971314e8650f6d527daf0e3f4ec3"
+      "bytes": 3272185,
+      "sha256": "7b3d3713aed28ab526bc28eb056fcd90e577361035dd916960f4201499302e3f"
     },
     {
       "path": "bas-relief.pdf",
-      "bytes": 1663525,
-      "sha256": "f4531c163bec63f49f0328917f212c484bff61f7cb9d949d761ef4118b91fce8"
+      "bytes": 1662812,
+      "sha256": "ba43d779baa190c3b3e39f984cfb86f3b957b051fa47fa2bbffafed0a9087129"
     }
   ],
   "module": "Core",
