@@ -82,12 +82,15 @@
     })
     if ('companions' in raw) {
       if (legacy) throw new Error('Unexpected companion register')
-      files.push(...validateCompanions(raw.companions,files))
+      if ('companionRegister' in raw && raw.companionRegister!=='paired') throw new Error('Unknown companion register')
+      files.push(...validateCompanions(raw.companions,files,raw.companionRegister==='paired'))
+    } else if ('companionRegister' in raw) {
+      throw new Error('Missing companion register')
     }
     return {files}
   }
 
-  function validateCompanions(entries, guides) {
+  function validateCompanions(entries, guides, paired) {
     const expected = new Set(['/scarlett/publications/acr/specification/'])
     const modules = ['core','science','mathematics','engineering','cryptography','statistics','quality-assurance']
     for (const unit of modules) {
@@ -95,7 +98,9 @@
         expected.add('/scarlett/publications/scarlett/modules/'+unit+'/'+role+'/')
       }
     }
-    if (!Array.isArray(entries) || entries.length!==expected.size) throw new Error('Incomplete companion register')
+    if (!Array.isArray(entries)) throw new Error('Incomplete companion register')
+    if (paired) return pairedCompanions(entries,guides,expected)
+    if (entries.length!==expected.size) throw new Error('Incomplete companion register')
     const hashes = new Set(guides.map(guide=>guide.sha256))
     return entries.map(entry=>{
       if (!entry || !expected.delete(entry.record) || entry.pdf!==entry.record+'document.pdf' ||
@@ -105,6 +110,49 @@
       hashes.add(entry.sha256)
       return {name:entry.title,bytes:entry.bytes,sha256:entry.sha256,record:entry.record,notices:entry.notices}
     })
+  }
+
+  function pairedCompanions(entries,guides,documents) {
+    const hashes=new Set(guides.map(entry=>entry.sha256))
+    const current=new Set()
+    const archived=new Set()
+    const pinnedFiles=new Set()
+    const titles=new Map()
+    const files=entries.map(entry=>{
+      if (!entry || !documents.has(entry.document) || !Number.isSafeInteger(entry.bytes) || entry.bytes<1 ||
+          typeof entry.sha256!=='string' || !/^[0-9a-f]{64}$/.test(entry.sha256) || hashes.has(entry.sha256) ||
+          typeof entry.title!=='string' || !entry.title.trim() || entry.title.length>200 || entry.notices!==companionNotices)
+        throw new Error('Invalid companion identity')
+      hashes.add(entry.sha256)
+      const sameTitle=titles.get(entry.title)
+      if (sameTitle && sameTitle!==entry.document) throw new Error('Title bound to unrelated documents')
+      titles.set(entry.title,entry.document)
+      const isBrand=entry.document.startsWith('/scarlett/publications/scarlett/')
+      const standard=isBrand?'Colour':'Red and white'
+      if (entry.current===true) {
+        const relief=entry.treatment==='Bas-relief'
+        const file=relief?'bas-relief.pdf':isBrand?'colour.pdf':'red-and-white.pdf'
+        if ((!relief && entry.treatment!==standard) || entry.pdf!==entry.document+file || entry.record!==entry.document ||
+            'sourceCommit' in entry || 'source' in entry ||
+            (relief ? !Array.isArray(entry.aliases) || entry.aliases.length!==1 || entry.aliases[0]!==entry.document+'document.pdf' : 'aliases' in entry))
+          throw new Error('Invalid companion treatment or alias')
+        if (current.has(entry.pdf)) throw new Error('Repeated companion treatment')
+        current.add(entry.pdf)
+      } else if (entry.current===false) {
+        const repo=isBrand?'scarlett':'acr-protocol'
+        const source='https://github.com/KirtusJ/'+repo+'/blob/'+entry.sourceCommit+'/'+entry.document.slice('/scarlett/'.length)
+        if (entry.treatment!=='Neutral' || typeof entry.sourceCommit!=='string' || !/^[0-9a-f]{40}$/.test(entry.sourceCommit) ||
+            entry.record!=='/scarlett/records/deposit/'+entry.sha256+'/' || entry.pdf!==source+'document.pdf' ||
+            entry.source!==source+'source.md' || typeof entry.sourceSha256!=='string' || !/^[0-9a-f]{64}$/.test(entry.sourceSha256) ||
+            'aliases' in entry || pinnedFiles.has(entry.pdf)) throw new Error('Invalid neutral deposit')
+        pinnedFiles.add(entry.pdf)
+        archived.add(entry.document)
+      } else throw new Error('Unknown companion status')
+      return {name:entry.title,bytes:entry.bytes,sha256:entry.sha256,record:entry.record,notices:entry.notices,
+              treatment:entry.treatment,current:entry.current,document:entry.document}
+    })
+    if (current.size!==2*documents.size || archived.size!==documents.size || titles.size!==documents.size) throw new Error('Incomplete companion treatments')
+    return files
   }
 
   function forgetDigest() {
@@ -125,8 +173,11 @@
     for (const entry of matches) {
       const li = document.createElement('li')
       if (entry.notices) {
-        li.append(element('strong',entry.name),element('p','Current companion publication'),
-          link(entry.record,'Read this companion'),document.createTextNode(' · '),link(entry.notices,'Check companion notices'))
+        const prior=entry.current===false
+        li.append(element('strong',entry.treatment ? entry.name+' · '+entry.treatment : entry.name),
+          element('p',prior ? 'Archived companion publication · Prior deposited neutral reading copy' : 'Current companion publication'),
+          link(entry.record,prior ? 'Open the permanent record for this neutral PDF' : 'Read this companion'),
+          document.createTextNode(' · '),link(entry.notices,'Check companion notices'))
       } else li.append(element('strong',entry.name + ' · ' + entry.treatment),
         element('p',entry.current ? 'Current publication' : 'Archived publication'),
         link(entry.record,entry.current ? 'Open the current publication record' : 'Open the historical publication record'))

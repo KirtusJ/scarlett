@@ -1,0 +1,650 @@
+{
+  "renderer": "PCP Native Studio SVGProof",
+  "artwork_placement_mm": [
+    210,
+    135
+  ],
+  "assets": [
+    {
+      "module": "core",
+      "treatment": "colour",
+      "source": "/scarlett/assets/identity/modules/core/colour.svg",
+      "png": "/scarlett/assets/identity/modules/core/colour.png",
+      "source_sha256": "069a9478b9cf5590685f0425590401e3b5797061530bc1cd589c45465aadb597",
+      "png_sha256": "ac45ffc1e3d272a050ecca53d160d756049cd519b51d89a72326e632b06c1615",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "069a9478b9cf5590685f0425590401e3b5797061530bc1cd589c45465aadb597",
+        "wire_stream_sha256": "d790978f9a04d188fc3f9a036bbe64667924faf3eb00320999115abfdd9c0db9",
+        "guest_png_sha256": "9285952fd8f3fc2a515fa6900b13a5ffa55b065ae4698c81eb38b1f2935f5050",
+        "guest_rgb_sha256": "8fba2f296224956e44f514ee1eb0f97684317270c18df2df4b22ac730995b56a",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          36.0,
+          97.0,
+          140.0
+        ],
+        "whole_field_neutral": false,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless RGB storage of guest pixels."
+    },
+    {
+      "module": "core",
+      "treatment": "relief",
+      "source": "/scarlett/assets/identity/modules/core/relief.svg",
+      "png": "/scarlett/assets/identity/modules/core/relief.png",
+      "source_sha256": "e26bac721bce5b09ff61f84e19fd5b5daf7bef5c2028c3644ae9e84bd24d1512",
+      "png_sha256": "c5b7838357a4f677b41c302053f11a53308aade94ab00e197d2dc89eb0ff1dca",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "e26bac721bce5b09ff61f84e19fd5b5daf7bef5c2028c3644ae9e84bd24d1512",
+        "wire_stream_sha256": "d0ac9ef14887f66983096b69bd6483951a62e808c78d2af2d3c922983fed7548",
+        "guest_png_sha256": "fd7b34ffb4227713e1fce6f73601b59e8a03c965761458fcc2ee174186b12556",
+        "guest_rgb_sha256": "f9b059059bb22b214279f31b9f907f9060e3976db7747859afa88411373ed5e8",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          168.0,
+          240.0,
+          255.0
+        ],
+        "whole_field_neutral": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless single-channel storage of identical guest RGB channels."
+    },
+    {
+      "module": "science",
+      "treatment": "colour",
+      "source": "/scarlett/assets/identity/modules/science/colour.svg",
+      "png": "/scarlett/assets/identity/modules/science/colour.png",
+      "source_sha256": "7e8ba996e2429f46da9383a5b3f933ac3e6c2ba6bcc6cabe4df6c7b51f1ea1dd",
+      "png_sha256": "cff2ae50dcf8a597da55fbb1dfe089faed9a0bc653b923cf7bc15927fa4898c9",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "7e8ba996e2429f46da9383a5b3f933ac3e6c2ba6bcc6cabe4df6c7b51f1ea1dd",
+        "wire_stream_sha256": "24e6c3a67f08d949a8c292b356aa04be87c9cdf6e43854e0319cc7570925e25d",
+        "guest_png_sha256": "535813c9dbc89ecad827593a39c51c214fcf2791c8410db8e26c3478990c6574",
+        "guest_rgb_sha256": "0be8cc5bc33c9a3f95881356f875683d5b69d0cc714e7d138f99b8de647ac4bb",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          41.0,
+          69.0,
+          190.0
+        ],
+        "whole_field_neutral": false,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless RGB storage of guest pixels."
+    },
+    {
+      "module": "science",
+      "treatment": "relief",
+      "source": "/scarlett/assets/identity/modules/science/relief.svg",
+      "png": "/scarlett/assets/identity/modules/science/relief.png",
+      "source_sha256": "8903dff6713ce9cc0c2cc486023c088701ff39b6ed87b4ebc47748bc4a85cf88",
+      "png_sha256": "65b575d026c9e1ca5d93824f6bedcca01650120091562b15b7bb7c7d51db67df",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "8903dff6713ce9cc0c2cc486023c088701ff39b6ed87b4ebc47748bc4a85cf88",
+        "wire_stream_sha256": "99f928c6913cbbb636eed5fbdc3339a51ae43d40033f184c556e1f1a722b43c4",
+        "guest_png_sha256": "c0389727df3e30c416f6b77e9e264b700c385144aee63dd0542783f1fb1f2e35",
+        "guest_rgb_sha256": "af5598d00a48c6c7be23f355ab08ad99788de8831654500f4432e2dccf12fc42",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          200.0,
+          244.0,
+          254.0
+        ],
+        "whole_field_neutral": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless single-channel storage of identical guest RGB channels."
+    },
+    {
+      "module": "mathematics",
+      "treatment": "colour",
+      "source": "/scarlett/assets/identity/modules/mathematics/colour.svg",
+      "png": "/scarlett/assets/identity/modules/mathematics/colour.png",
+      "source_sha256": "e24dfe39b2225d38ebe34e3e17f0bdce07c41df0d7fff28c2a7ae2ac69c91518",
+      "png_sha256": "650d4eb7c4cbec0d186cd76aeae3c8bc95cfff8312e8358c526bb53667c41b15",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "e24dfe39b2225d38ebe34e3e17f0bdce07c41df0d7fff28c2a7ae2ac69c91518",
+        "wire_stream_sha256": "1448dff281535ceb1533de9774b2628bfd34993d869bbca02eab6700583ee3c7",
+        "guest_png_sha256": "f123c5026eb654104a529fa9e23e0d34cd8db7ef375576b135c5258fc8add374",
+        "guest_rgb_sha256": "984f262eb921b3c3414f7175d7cab61a962b4608155f88f7a87ef450e850ec0f",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          58.0,
+          143.0,
+          219.0
+        ],
+        "whole_field_neutral": false,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless RGB storage of guest pixels."
+    },
+    {
+      "module": "mathematics",
+      "treatment": "relief",
+      "source": "/scarlett/assets/identity/modules/mathematics/relief.svg",
+      "png": "/scarlett/assets/identity/modules/mathematics/relief.png",
+      "source_sha256": "04d39a6e39ec34f323285f23458919a736b2508a398c2f6e3c0b2825b4f083b5",
+      "png_sha256": "2b23da5bf6da85646c8437cd9668060f6af9222c021535fa65d9e0a284264101",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "04d39a6e39ec34f323285f23458919a736b2508a398c2f6e3c0b2825b4f083b5",
+        "wire_stream_sha256": "f20ed3d499db41c39786cc7ea6f406c07a0f11656cf591a0536138654f2e35e0",
+        "guest_png_sha256": "df1247ac18914404810b44d915ea7b73ea09823eae9746554c4e0a29e1bda346",
+        "guest_rgb_sha256": "18cb9ceb74cd65adbf2268da6bd83a415e78eb6fbbf40b40040a4133b0ee28af",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          202.0,
+          238.0,
+          254.0
+        ],
+        "whole_field_neutral": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless single-channel storage of identical guest RGB channels."
+    },
+    {
+      "module": "engineering",
+      "treatment": "colour",
+      "source": "/scarlett/assets/identity/modules/engineering/colour.svg",
+      "png": "/scarlett/assets/identity/modules/engineering/colour.png",
+      "source_sha256": "4acb5f0a0ca8defe63f23fa9183c3b288ff13aa676b4b3f0ecfc89200548bf8f",
+      "png_sha256": "c09cbc7648a1ffa74465b6eac793bb805aea1fc2a625979d3fa5e9130587776e",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "4acb5f0a0ca8defe63f23fa9183c3b288ff13aa676b4b3f0ecfc89200548bf8f",
+        "wire_stream_sha256": "0e0404e603e871ef93a03b0c8c59a144c99d7c372404e6a624aa4c1d6531198d",
+        "guest_png_sha256": "5e1cf72ddd2de7dc4e6d7e78e58906f1c789e980967f1668c200c86f3c669800",
+        "guest_rgb_sha256": "a5bc6c22a9a4ba4a1ca76f3f5cd2c9535a9f64b5d2a89f0449eb3d1911c1e87a",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          30.0,
+          56.0,
+          192.0
+        ],
+        "whole_field_neutral": false,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless RGB storage of guest pixels."
+    },
+    {
+      "module": "engineering",
+      "treatment": "relief",
+      "source": "/scarlett/assets/identity/modules/engineering/relief.svg",
+      "png": "/scarlett/assets/identity/modules/engineering/relief.png",
+      "source_sha256": "194d732d0fe01e4c242d05d5c571d65745a36afc2e30d58eecf05dbb5692a7f0",
+      "png_sha256": "4155a083f7ef465caba22d240e547299d151f003d24106a6e9f6fb99c0f7767c",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "194d732d0fe01e4c242d05d5c571d65745a36afc2e30d58eecf05dbb5692a7f0",
+        "wire_stream_sha256": "2e7bf4872ef5eb007625dc7ab05741a2701feb6d0b1923831eba13c0787ef2c8",
+        "guest_png_sha256": "9b3072a3b3e2ddf7a25cadcc71ec26b387574078280af8b0613d81c8769b3579",
+        "guest_rgb_sha256": "30747080fa019fb61a42a66d57f428f9d9f5adf63fc330d08a48f33f8fa960b2",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          189.0,
+          246.0,
+          254.0
+        ],
+        "whole_field_neutral": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless single-channel storage of identical guest RGB channels."
+    },
+    {
+      "module": "statistics",
+      "treatment": "colour",
+      "source": "/scarlett/assets/identity/modules/statistics/colour.svg",
+      "png": "/scarlett/assets/identity/modules/statistics/colour.png",
+      "source_sha256": "f77a0bf3a64df5f249e0691d555118e3d195dd8ba5e3ace01a0286bb4f51805a",
+      "png_sha256": "9367f42bb047fb3263aa68cf37383339a3e409aaaeb0fa358e1a53584d19b3f4",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "f77a0bf3a64df5f249e0691d555118e3d195dd8ba5e3ace01a0286bb4f51805a",
+        "wire_stream_sha256": "feaac29131420c03db9aa06522b10e30ca3d752bc9caa222a437c07a80847613",
+        "guest_png_sha256": "c4efeb729c50970e6f3148c505a0544e6fe5d0928465a6d579822ed417ede13d",
+        "guest_rgb_sha256": "1ccb7a582410e426d307bacca5edc312a5ad28ae68c68c95e875846fed48e3a3",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          49.0,
+          74.0,
+          174.0
+        ],
+        "whole_field_neutral": false,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless RGB storage of guest pixels."
+    },
+    {
+      "module": "statistics",
+      "treatment": "relief",
+      "source": "/scarlett/assets/identity/modules/statistics/relief.svg",
+      "png": "/scarlett/assets/identity/modules/statistics/relief.png",
+      "source_sha256": "47c069d1c2a88d13d132053507a8ca325dc7e2865b7064477044a6c5ba57e3f0",
+      "png_sha256": "abe521eeb12cd70a0f680fc67284e997f67a1be9d1e8b9f0f63eca87e8035b9f",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "47c069d1c2a88d13d132053507a8ca325dc7e2865b7064477044a6c5ba57e3f0",
+        "wire_stream_sha256": "715e9bcecd40fce625023a9fa98959235202bd42d6580d492afbd3a5a7a639b8",
+        "guest_png_sha256": "5c799c8613657079ea6538ea0492a1fd15f87c802b1b562c0e4771e80aa3fa13",
+        "guest_rgb_sha256": "16e1de82d456030904842d23be3a7b2acf05aee4f7923cf82ec72f73571ff636",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          203.0,
+          249.0,
+          255.0
+        ],
+        "whole_field_neutral": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless single-channel storage of identical guest RGB channels."
+    },
+    {
+      "module": "quality-assurance",
+      "treatment": "colour",
+      "source": "/scarlett/assets/identity/modules/quality-assurance/colour.svg",
+      "png": "/scarlett/assets/identity/modules/quality-assurance/colour.png",
+      "source_sha256": "f86e12ba28dd28a18b8c7d5041dc5015cc0430fe116f640d949ee13ec63a5ff8",
+      "png_sha256": "d01c385d598a87305bf0d6af14d322b7e807f57933c95d347a835944c25a8ae4",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "f86e12ba28dd28a18b8c7d5041dc5015cc0430fe116f640d949ee13ec63a5ff8",
+        "wire_stream_sha256": "4deda40db332a46b466be2d3b53eb087bc24db06b47f568f4fcf02fcb01133a7",
+        "guest_png_sha256": "eaa71155837729b3053b72668b070b323ae00327e5c78666f3e9bd3b224f5c80",
+        "guest_rgb_sha256": "d76e2ed7a23329f4ecb76ef16194953b647b596bd74803b00d55fc9175742539",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          56.0,
+          192.0,
+          210.0
+        ],
+        "whole_field_neutral": false,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless RGB storage of guest pixels."
+    },
+    {
+      "module": "quality-assurance",
+      "treatment": "relief",
+      "source": "/scarlett/assets/identity/modules/quality-assurance/relief.svg",
+      "png": "/scarlett/assets/identity/modules/quality-assurance/relief.png",
+      "source_sha256": "635488d781477b891b0ccc524ca4218062c4e6b18a420b1ded70e30017cfde6b",
+      "png_sha256": "a42bf6ef618cd49be82ce69dc216bdf545d6d8954892bda011bdb2c2f51d9a06",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "635488d781477b891b0ccc524ca4218062c4e6b18a420b1ded70e30017cfde6b",
+        "wire_stream_sha256": "5eeb597efbbe76b56713b10958895e92ae168564f4317ce444609cf0504af55f",
+        "guest_png_sha256": "61fae70ef04381a2da1c061d49b9aeecdaad5b7432ac9965c0cd60a7a2e4e55f",
+        "guest_rgb_sha256": "676d41e94dd3dbe0fec308d852f9e20a6ad3283cb38526818598560e949cf578",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          195.0,
+          247.0,
+          254.0
+        ],
+        "whole_field_neutral": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless single-channel storage of identical guest RGB channels."
+    },
+    {
+      "module": "cryptography",
+      "treatment": "colour",
+      "source": "/scarlett/assets/identity/modules/cryptography/colour.svg",
+      "png": "/scarlett/assets/identity/modules/cryptography/colour.png",
+      "source_sha256": "8897d8095bc546af9d0a9d57aebd965fd0891376e51922966286a1d3493adc98",
+      "png_sha256": "8b8ea8870a4f03c4ccdfb5a604b2be690b46b5fe67361c5a0e5a7358abca1d20",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "8897d8095bc546af9d0a9d57aebd965fd0891376e51922966286a1d3493adc98",
+        "wire_stream_sha256": "25f9ae50998ad08bad8e05f116f44f39519f02bf56d4a4dc9019d4131266aaf5",
+        "guest_png_sha256": "6e685fb4fa9142e8e62bc0d0ca43b2a411fa1dfc7065234c68a5b5164985a361",
+        "guest_rgb_sha256": "677055a65be9699ad7b0f345830d6c28657ea20438a77adc5a1b1b80e3d98429",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          33.0,
+          53.0,
+          179.0
+        ],
+        "whole_field_neutral": false,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless RGB storage of guest pixels."
+    },
+    {
+      "module": "cryptography",
+      "treatment": "relief",
+      "source": "/scarlett/assets/identity/modules/cryptography/relief.svg",
+      "png": "/scarlett/assets/identity/modules/cryptography/relief.png",
+      "source_sha256": "a875e65315cf958bf13166bca4d97664766a730ac24cadcff1613a4d3fa48f16",
+      "png_sha256": "c41663bdf7f7cbab20b873b3c0bcd6e07eb7528dc75a5f31f8c824d21b679be9",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "a875e65315cf958bf13166bca4d97664766a730ac24cadcff1613a4d3fa48f16",
+        "wire_stream_sha256": "bef858c3b3dd62cca0312268a6b7c320c5fb49994100104f707802cc4530e69a",
+        "guest_png_sha256": "33cef5586c325f041c6bc0e3776cdbdfc6f3fc32580725dd99e7a6f5ebd1705a",
+        "guest_rgb_sha256": "6fa310923fc3196512c03464f919d821f1b2de35ca9662cbb5c701da52f1fe09",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          205.0,
+          247.0,
+          255.0
+        ],
+        "whole_field_neutral": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless single-channel storage of identical guest RGB channels."
+    },
+    {
+      "module": "acr",
+      "treatment": "colour",
+      "source": "/scarlett/assets/identity/modules/acr/colour.svg",
+      "png": "/scarlett/assets/identity/modules/acr/colour.png",
+      "source_sha256": "6845c30a7d500f595839b693256672b9036ed656616ce10af486af0f2ce3ea89",
+      "png_sha256": "054f62883e9bd69d35fd7defbfcfdecfbfbb1f8718d9b28a291e63671fba0410",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "6845c30a7d500f595839b693256672b9036ed656616ce10af486af0f2ce3ea89",
+        "wire_stream_sha256": "daded836e40abc10c2f8a906a69e8ddbd9d4813f0d842e4d198adb8ce2e7f93f",
+        "guest_png_sha256": "6671afa7dbc0648076fb76f36842d7fb601527d6e41761e54c41aa323b930b68",
+        "guest_rgb_sha256": "55b2eda47773cdcb220a754240d15dbdbc6acb6bfb8d8062d8825a9f2a0c5cf1",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          56.0,
+          69.0,
+          255.0
+        ],
+        "whole_field_neutral": false,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Two authorized ink indices. Nearest-ink quantization is applied only to antialiased boundary pixels in the native RGB image."
+    },
+    {
+      "module": "acr",
+      "treatment": "relief",
+      "source": "/scarlett/assets/identity/modules/acr/relief.svg",
+      "png": "/scarlett/assets/identity/modules/acr/relief.png",
+      "source_sha256": "584b9375c48ee46f2db9d1dd9a49a121acbf682d04e82dcfdd956efa60005ac6",
+      "png_sha256": "086b46d815945ef76c0bff278e93460b014fd833042b4b5360b9e32d575709cc",
+      "dimensions_px": [
+        2480,
+        1594
+      ],
+      "native": {
+        "application": "PCP OS SVGProof",
+        "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+        "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+        "boot_test_passes": 71,
+        "source_sha256": "584b9375c48ee46f2db9d1dd9a49a121acbf682d04e82dcfdd956efa60005ac6",
+        "wire_stream_sha256": "07a380f98e8f1f6b58164d329fb96b1b12a55f2c73d29c53a0fe6ebdc9ba068c",
+        "guest_png_sha256": "a3beaad1f7f6d9489fe0a6676b1429cccebf62950e757fd887e2dee8d833f7c7",
+        "guest_rgb_sha256": "923ff85f2e6b9379777014762abddd966ef670d7f3f5576e55e8b1838c677091",
+        "verified_qmp_frame_pixels": 2073600
+      },
+      "digital_checks": {
+        "gray_luminance_p01_median_p99_at_160": [
+          197.0,
+          246.0,
+          255.0
+        ],
+        "whole_field_neutral": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "placed_ppi": [
+          299.96,
+          299.91
+        ]
+      },
+      "export_method": "Lossless single-channel storage of identical guest RGB channels."
+    }
+  ],
+  "validation": "Native input, image pixels, recovered output and full guest framebuffer were checked for each plate. ACR colour exports use the approved two inks. Physical print inspection is separate."
+}
