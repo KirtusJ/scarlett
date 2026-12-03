@@ -1,6 +1,6 @@
 # SCARLETT
 
-[![Scarlett in profile with layered blue, turquoise and green feathers](branding/scarlett-colour.png)](https://kirtusj.github.io/scarlett/scarlett/)
+[![Scarlett in profile, with a blue cheek and green feathers curving from her nape to her shoulder](branding/scarlett-colour.png)](https://kirtusj.github.io/scarlett/scarlett/)
 
 Scarlett publishes proceedings and reports for the Debate Club and Scarlett OS. The brand overview shows how an editor credits contributors, traces a disputed caption to its source and records a correction so someone holding a printed page can find it.
 
@@ -21,6 +21,10 @@ The shared design system supplies the colour and relief artwork, profile banners
 ## Evidence from a printed reading copy
 
 The guide follows Scarlett’s portrait from the cover to the smaller officers’ print on page 8. A proof reader records the legibility of the caption and the visible boundary between the two birds separately. The printable record identifies the PDF, printer, paper, settings and decision. [Office print inspection record](https://kirtusj.github.io/scarlett/design-system/print-proof/) · [Deposited reading copies](https://kirtusj.github.io/scarlett/archive/#publication-deposits)
+
+## Sources supporting the published guidance
+
+When crediting a quotation, consult the W3C definitions for the passage and its source. Compare its intended use with the catalogue register. The cover examples in the source register describe choices made by their respective publishers. [Publication sources](https://kirtusj.github.io/scarlett/design-system/sources/) · [Cited passage](https://kirtusj.github.io/scarlett/design-system/sources/#text-quote-selector) · [Related publication deposits](https://kirtusj.github.io/scarlett/archive/#sources-deposits)
 
 ## Identifying a saved copy and locating notices
 

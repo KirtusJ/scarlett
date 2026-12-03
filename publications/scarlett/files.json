@@ -5,14 +5,14 @@
     {
       "path": "colour.pdf",
       "treatment": "Colour",
-      "bytes": 16207745,
-      "sha256": "2fe11afdf73dc921a7a6fd4d6ad0383f0f8a71e37686598afd26a89daff55fbc"
+      "bytes": 16209751,
+      "sha256": "49d43b0e49def0200da8494c4ee724538202f0efefbdca167504a872bd0050e0"
     },
     {
       "path": "bas-relief.pdf",
       "treatment": "Bas-relief",
-      "bytes": 7614220,
-      "sha256": "ad2c81f820a9bff696a7f454da7a4f1c6d1ef9493982e3004d05e5dc50dcb780"
+      "bytes": 7616227,
+      "sha256": "af36388e212728886f3a56b39bc61dff6cdf84623387eb8a2ac257fd3c22e3cd"
     }
   ]
 }
