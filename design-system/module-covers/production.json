@@ -1,5 +1,5 @@
 {
-  "renderer": "PCP Native Studio SVGProof",
+  "renderer": "Native Studio SVGProof",
   "artwork_placement_mm": [
     210,
     135
@@ -17,7 +17,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -57,7 +57,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -97,7 +97,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -137,7 +137,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -177,7 +177,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -217,7 +217,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -257,7 +257,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -297,7 +297,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -337,7 +337,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -377,7 +377,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -417,7 +417,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -457,7 +457,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -497,7 +497,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -537,7 +537,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -577,7 +577,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,
@@ -617,7 +617,7 @@
         1594
       ],
       "native": {
-        "application": "PCP OS SVGProof",
+        "application": "SVGProof",
         "app_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
         "verified_kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
         "boot_test_passes": 71,

@@ -1,0 +1,20 @@
+{
+  "personal": {
+    "name": "Personal",
+    "colour": "#F6F0E4",
+    "ink": "#1B2733",
+    "accent": "#A25600"
+  },
+  "commercial": {
+    "name": "Commercial",
+    "colour": "#0F6B67",
+    "ink": "#F4FBF9",
+    "accent": "#A6F0E4"
+  },
+  "enterprise": {
+    "name": "Enterprise",
+    "colour": "#16151F",
+    "ink": "#F3F2F8",
+    "accent": "#B7A4F7"
+  }
+}

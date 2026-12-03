@@ -1,16 +1,18 @@
 {
-  "publication": "Scarlett Personal Core overview",
+  "publication": "Scarlett Core overview · Personal tier",
   "audience": "Personal",
   "files": [
     {
       "path": "colour.pdf",
-      "bytes": 16262459,
-      "sha256": "60f9fc03f58b87a7e0016c8b9790e7ce7e465967b3bed4009c1a4fbfc56ff289"
+      "bytes": 16264608,
+      "sha256": "39236f37a9cd2f14b056e7d3b935c41cd7fdb14d57aa3343d6cc65d3629a89b3"
     },
     {
       "path": "bas-relief.pdf",
-      "bytes": 7669000,
-      "sha256": "79703230cc0708d87c625891a2227cbc17f9599834e544047639570d1c11f9a6"
+      "bytes": 7671139,
+      "sha256": "bd5ce48fbf17471519b22947f54ee057054aee9ffe4d1a72c993bd58606c951e"
     }
-  ]
+  ],
+  "module": "Core",
+  "tier": "Personal"
 }

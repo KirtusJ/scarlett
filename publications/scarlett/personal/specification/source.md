@@ -1,4 +1,4 @@
-# Scarlett Personal Core specification
+# Scarlett Core specification · Personal tier
 
 An individual author can keep the source, permission and correction record with the work itself. A reader who receives the published file still needs a route back to its evidence and notices. This specification gives the five common Core requirements and the acceptance case for Personal.
 

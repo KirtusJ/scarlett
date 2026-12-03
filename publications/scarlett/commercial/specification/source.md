@@ -1,4 +1,4 @@
-# Scarlett Commercial Core specification
+# Scarlett Core specification · Commercial tier
 
 A client engagement brings distinct responsibilities for preparation, review, acceptance and distribution. The handover identifies the deliverable and the terms recorded for its use. This specification gives the five common Core requirements and the acceptance case for Commercial.
 

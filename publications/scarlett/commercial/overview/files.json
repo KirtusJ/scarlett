@@ -1,16 +1,18 @@
 {
-  "publication": "Scarlett Commercial Core overview",
+  "publication": "Scarlett Core overview · Commercial tier",
   "audience": "Commercial",
   "files": [
     {
       "path": "colour.pdf",
-      "bytes": 16262628,
-      "sha256": "d900ff9e2d2a26ec9a463113589eba0f462ac2d65794bf1ad6877889a4f3a9c3"
+      "bytes": 16264785,
+      "sha256": "5055b11823c3b2b9549c06dfebd0dff3c09597825e5c9653701b9def6f9e00ac"
     },
     {
       "path": "bas-relief.pdf",
-      "bytes": 7669186,
-      "sha256": "a5ca3bf6172a93f60371964c25071e7bba44dbbda772a5ea1c438bda1b924292"
+      "bytes": 7671455,
+      "sha256": "fe040abd0001d2fe440ac438ab50e40ffa0edf1e6f6673b4daec9d05f35d209e"
     }
-  ]
+  ],
+  "module": "Core",
+  "tier": "Commercial"
 }

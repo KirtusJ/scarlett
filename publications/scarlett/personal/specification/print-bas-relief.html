@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Scarlett Core specification</title><style>@font-face{font-family:'Libre Bodoni';src:url('../../print-assets/4b38d82140e15d98401f4479d3fb6fc99fc6f44444a57c987f5c8fe2ad6f0b16.ttf') format('truetype');font-display:swap;font-weight:400}
+<html lang="en"><head><meta charset="utf-8"><title>Scarlett Core specification · Personal tier</title><style>@font-face{font-family:'Libre Bodoni';src:url('../../print-assets/4b38d82140e15d98401f4479d3fb6fc99fc6f44444a57c987f5c8fe2ad6f0b16.ttf') format('truetype');font-display:swap;font-weight:400}
 :root{font-family:'Segoe UI',Arial,sans-serif;background:#fff;color:#191919;font-size:100%;line-height:1.55;color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0}
@@ -63,7 +63,7 @@ footer{margin-top:2rem;padding-top:1rem;border-top:1px solid #aaa}
  li{margin:.23em 0}
 }
 
-    @page{@top-left{content:"Scarlett Personal Core specification";font:8pt 'Segoe UI',sans-serif;color:#393939}@bottom-left{content:"scarlett-core-specification.pdf" "\a" "kirtusj.github.io/scarlett/publications/scarlett/modules/core/specification/";white-space:pre;font:7.8pt 'Segoe UI',sans-serif;color:#393939}@bottom-right{content:counter(page) " / " counter(pages);font:8pt 'Segoe UI',sans-serif;color:#393939}}
+    @page{@top-left{content:"Scarlett Core specification · Personal tier";font:8pt 'Segoe UI',sans-serif;color:#393939}@bottom-left{content:"scarlett-core-specification.pdf" "\a" "kirtusj.github.io/scarlett/publications/scarlett/modules/core/specification/";white-space:pre;font:7.8pt 'Segoe UI',sans-serif;color:#393939}@bottom-right{content:counter(page) " / " counter(pages);font:8pt 'Segoe UI',sans-serif;color:#393939}}
     .cover{break-after:page;min-height:210mm;display:flex;flex-direction:column;padding:2mm 0}
     .wordmark{font-size:30pt;line-height:1.15;padding-bottom:6mm;border-bottom:2pt solid #222;letter-spacing:-.035em}
     .rubric{font-size:12pt;margin:14mm 0 4mm}
@@ -102,7 +102,18 @@ html,body{margin:0;padding:0}
 @page{@top-right{content:"Bas-relief";font:8.5pt "Segoe UI",sans-serif;color:#333}
 @bottom-left{content:"scarlett-personal-core-specification-bas-relief.pdf" "\a" "kirtusj.github.io/scarlett/publications/scarlett/personal/specification/";white-space:pre;font:7.8pt "Segoe UI",sans-serif;color:#393939}}
 @page artwork{@top-left{content:none}@top-right{content:none}@bottom-left{content:none}@bottom-right{content:none}}
-</style></head><body class="scarlett"><main><section class="new-cover relief"><div class="nameplate"><div class="cover-meta"><span>Scarlett’s Debate Club</span><span>Bas-relief</span></div><h1>SCARLETT Personal Core specification</h1></div>
+</style><style>
+.publication-identity{display:flex;align-items:center;gap:5mm;margin:3.5mm 0 0;font:normal 11pt/1.12 "Segoe UI",Arial,sans-serif;letter-spacing:normal}
+.publication-identity .document-kind{font-weight:600;font-size:17pt}
+.publication-identity dl{display:flex;gap:6mm;margin:0;padding:0 0 0 5mm;border-left:.35mm solid currentColor}
+.publication-identity dl>div{display:block}
+.publication-identity dt,.publication-identity dd{display:block;margin:0;padding:0;color:inherit}
+.publication-identity dt{font:600 8pt/1.1 "Segoe UI",Arial,sans-serif;letter-spacing:.04em}
+.publication-identity dd{margin-top:1.0mm;font:600 13pt/1.12 "Segoe UI",Arial,sans-serif}
+.new-cover .nameplate{justify-content:flex-start}
+.new-cover .nameplate h1{margin-top:auto;margin-bottom:0}
+.new-cover .publication-identity{margin-top:3mm}
+</style></head><body class="scarlett"><main><section class="new-cover relief"><div class="nameplate"><div class="cover-meta"><span>Scarlett’s Debate Club</span><span>Bas-relief</span></div><h1>SCARLETT</h1><div class="publication-identity"><span class="document-kind">Specification</span><dl><div><dt>Module</dt><dd>Core</dd></div><div><dt>Tier</dt><dd>Personal</dd></div></dl></div></div>
 <img class="plate" src="../../print-assets/6ff808ed507accd7b6d83d1c5feea83db651707ed54939fbb62bd02952ebc810.png" alt="Scarlett’s eye, hooked bill and layered mantle feathers in profile.">
 <div class="cover-bottom"><div class="lead"><p>An individual author can keep the source, permission and correction record with the work itself. A reader who receives the published file still needs a route back to its evidence and notices. This specification gives the five common Core requirements and the acceptance case for Personal.</p></div><p class="recovery"><span>3 December 2026</span><a href="https://kirtusj.github.io/scarlett/publications/scarlett/personal/specification/">kirtusj.github.io/scarlett/publications/scarlett/personal/specification/</a></p></div></section><section class="toc" aria-labelledby="contents"><h2 id="contents">Contents</h2><ol><li><a href="#publication-identity-and-ownership"><span>Publication identity and ownership</span><span class="page-number" data-ref="publication-identity-and-ownership" aria-hidden="true">00</span></a></li><li><a href="#evidence-scope-and-correction"><span>Evidence, scope and correction</span><span class="page-number" data-ref="evidence-scope-and-correction" aria-hidden="true">00</span></a></li><li><a href="#interfaces-with-specialist-publications"><span>Interfaces with specialist publications</span><span class="page-number" data-ref="interfaces-with-specialist-publications" aria-hidden="true">00</span></a></li><li><a href="#appendix-a-acceptance-record-for-a-publication-handover"><span>Appendix A. Acceptance record for a publication handover</span><span class="page-number" data-ref="appendix-a-acceptance-record-for-a-publication-handover" aria-hidden="true">00</span></a></li><li><a href="#tier-acceptance"><span>Appendix B. The individual publication record</span><span class="page-number" data-ref="tier-acceptance" aria-hidden="true">00</span></a></li></ol></section><section aria-labelledby="publication-identity-and-ownership" class="chapter"><h2 id="publication-identity-and-ownership" tabindex="-1">Publication identity and ownership</h2>
 <p><strong>CORE-01 — Identifying the publication.</strong> Give the work a title, issuing office, publication date, named document type and stable route to its publication record or document page. Identify a specialist contribution by its full Scarlett module name. Carry the title or an unambiguous short form, page number and recovery address onto printed reading pages. A colleague who receives one sheet must be able to locate the corresponding passage and inspect applicable notices.</p>
