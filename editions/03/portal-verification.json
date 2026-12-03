@@ -1,0 +1,85 @@
+{
+  "checkedBy": "Codex using Chromium, 3 December 2026",
+  "entryPages": [
+    "/scarlett/",
+    "/scarlett/design-system/",
+    "/scarlett/design-system/03/",
+    "/scarlett/design-system/03/examples/",
+    "/scarlett/archive/",
+    "/scarlett/corrections/"
+  ],
+  "viewports": [
+    {
+      "width": 320,
+      "height": 568,
+      "downloadBottoms": [
+        316,
+        316,
+        533,
+        533
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "downloadBottoms": [
+        316,
+        316,
+        489,
+        489
+      ]
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "downloadBottoms": [
+        518,
+        518,
+        518,
+        518
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "downloadBottoms": [
+        570,
+        570,
+        595,
+        595
+      ]
+    }
+  ],
+  "keyboardDownloadsAndResources": [
+    "/scarlett/editions/03/scarlett.pdf",
+    "/scarlett/editions/03/scarlett-relief.pdf",
+    "/scarlett/editions/03/acr.pdf",
+    "/scarlett/editions/03/acr-relief.pdf",
+    "/scarlett/design-system/",
+    "/scarlett/corrections/",
+    "/scarlett/archive/"
+  ],
+  "imagesSuppressed": "Identifiers, edition and subject remained visible.",
+  "contrastSamples": [
+    {
+      "element": "p",
+      "ratio": 7.51
+    },
+    {
+      "element": ".nav a",
+      "ratio": 15.15
+    },
+    {
+      "element": ".button",
+      "ratio": 13.33
+    },
+    {
+      "element": ".kicker",
+      "ratio": 7.51
+    }
+  ],
+  "localTargets": 47,
+  "broken": [],
+  "observedAndCorrected": "The initial 320 by 568 CSS-pixel layout placed ACR below the first screen. A compact mobile layout brought both families and all four download links into view.",
+  "scope": "Local browser and route checks. Public download integrity is verified separately. Independent reader testing and physical press proofing remain open."
+}

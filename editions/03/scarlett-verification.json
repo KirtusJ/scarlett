@@ -1,0 +1,671 @@
+{
+  "schema": "enterprise-reading-copy-verification/1",
+  "document_id": "SC-BR-03",
+  "publication_date": "2026-12-03",
+  "reference_status": "Reference edition",
+  "scope": "Production self-check of local final reading copies before publication. Public delivery and deployment require separately observed evidence.",
+  "observed_by": "Codex production reviewer and delegated rendering utility within the umbrella unary review. Technical assistance does not establish an independent assessor.",
+  "files": [
+    {
+      "path": "scarlett.html",
+      "role": "HTML print master",
+      "bytes": 3276330,
+      "sha256": "827a7fdb265eca12c07bd9d0adabe2a65ddbc9f587b599a494fa5f03b9b4a563"
+    },
+    {
+      "path": "scarlett-relief.html",
+      "role": "HTML print master",
+      "bytes": 1221040,
+      "sha256": "4693995e5cedc3e06d7a7de70d8bf477512528012465a3cd6f8126f932e2df89"
+    },
+    {
+      "path": "scarlett.pdf",
+      "role": "PDF reading copy",
+      "bytes": 3287453,
+      "sha256": "dc8e1ae1c52a496aecd3cc60d8a9b4c738c5fa07bbf6002e23256efab4382698"
+    },
+    {
+      "path": "scarlett-relief.pdf",
+      "role": "PDF reading copy",
+      "bytes": 1499047,
+      "sha256": "f0d8e32443e91d99e05570fae76c8f7af2a023d9ced3b730b0b99ffe753a4b9b"
+    },
+    {
+      "path": "artwork/officers-colour.png",
+      "role": "reusable artwork",
+      "bytes": 2242529,
+      "sha256": "e75d39dd8f8072f7b45e61507d83a3f77608d701668f5ff7c454c4be819c4f04"
+    },
+    {
+      "path": "artwork/officers-bas-relief.png",
+      "role": "reusable artwork",
+      "bytes": 829198,
+      "sha256": "b6c8e0324c381d3e56dc597be04e05e67c97bda763a9d7aa2339c60e0b443871"
+    }
+  ],
+  "reading_copies": [
+    {
+      "document": "scarlett",
+      "format": "PDF and HTML print master",
+      "page_count": 7,
+      "page_structure": "Dedicated cover, linked contents on page 2, final appendix.",
+      "page_evidence": [
+        {
+          "page": 1,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Scarlett",
+          "words_extracted": 62,
+          "production_raster_sha256": "4175cd091b1c5caf1c124e1ab3f6ee10ee6bcde159c0ae0718b9372d7a4f6f26",
+          "pixel_count": 967590,
+          "chromatic_pixels": 965922,
+          "max_channel_delta": 246
+        },
+        {
+          "page": 2,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Contents",
+          "words_extracted": 89,
+          "production_raster_sha256": "41cd0e7aad5c3225e9cb420899e0c224990a3d3cfba37f8a49c542b76cc3147c",
+          "pixel_count": 967590,
+          "chromatic_pixels": 965936,
+          "max_channel_delta": 108
+        },
+        {
+          "page": 3,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Who is speaking",
+          "words_extracted": 271,
+          "production_raster_sha256": "ec7792ae6fb43646bebd5d19bd1f226029828ae84f88febd6fc1e9f12042ca15",
+          "pixel_count": 967590,
+          "chromatic_pixels": 965936,
+          "max_channel_delta": 108
+        },
+        {
+          "page": 4,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "The officers’ portrait",
+          "words_extracted": 221,
+          "production_raster_sha256": "9f80d49368c4adea5a3ef56abc24a8a9feaf28f9b50b109646de69d42fb8f05c",
+          "pixel_count": 967590,
+          "chromatic_pixels": 965920,
+          "max_channel_delta": 229
+        },
+        {
+          "page": 5,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "A correction in print",
+          "words_extracted": 241,
+          "production_raster_sha256": "cd769a7c0642fa3bdff5b7f8838dfc9eaadd42eb483ea9315f35bb3a2af60a26",
+          "pixel_count": 967590,
+          "chromatic_pixels": 965936,
+          "max_channel_delta": 108
+        },
+        {
+          "page": 6,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Closing the distribution record",
+          "words_extracted": 217,
+          "production_raster_sha256": "51cb26735bdce8cfccdf597f732fc3f8ac44f9b12e4bcccef49329b3ea92511a",
+          "pixel_count": 967590,
+          "chromatic_pixels": 965936,
+          "max_channel_delta": 108
+        },
+        {
+          "page": 7,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Appendix. Production basis",
+          "words_extracted": 265,
+          "production_raster_sha256": "d6925ecce882e2b11f2af96555d7af14d84396d22a3397be18889db62d039e12",
+          "pixel_count": 967590,
+          "chromatic_pixels": 965936,
+          "max_channel_delta": 108
+        }
+      ],
+      "render_resolution_dpi": 100,
+      "tagged_pdf": true,
+      "bookmarks": [
+        {
+          "title": "Scarlett",
+          "page": 1
+        },
+        {
+          "title": "Contents",
+          "page": 2
+        },
+        {
+          "title": "Who is speaking",
+          "page": 3
+        },
+        {
+          "title": "Offices and contributions",
+          "page": 3
+        },
+        {
+          "title": "Editorial attribution",
+          "page": 3
+        },
+        {
+          "title": "The officers in a scene",
+          "page": 3
+        },
+        {
+          "title": "The officers’ portrait",
+          "page": 4
+        },
+        {
+          "title": "Read the feathers at two distances",
+          "page": 4
+        },
+        {
+          "title": "Translate the portrait into relief",
+          "page": 4
+        },
+        {
+          "title": "A correction in print",
+          "page": 5
+        },
+        {
+          "title": "Preserve the decision boundary",
+          "page": 5
+        },
+        {
+          "title": "Identify the corrected issue",
+          "page": 5
+        },
+        {
+          "title": "Closing the distribution record",
+          "page": 6
+        },
+        {
+          "title": "Read back the exact reference",
+          "page": 6
+        },
+        {
+          "title": "Keep the evidence with the quotation",
+          "page": 6
+        },
+        {
+          "title": "Appendix. Production basis",
+          "page": 7
+        },
+        {
+          "title": "Publication identity",
+          "page": 7
+        },
+        {
+          "title": "Technical references",
+          "page": 7
+        },
+        {
+          "title": "Artwork and reading conditions",
+          "page": 7
+        },
+        {
+          "title": "Checking a saved copy",
+          "page": 7
+        }
+      ],
+      "contents_destinations": {
+        "p1": 1,
+        "p3": 3,
+        "p4": 4,
+        "p5": 5,
+        "p6": 6,
+        "p7": 7
+      },
+      "external_link_annotations": [
+        "https://academy.allaboutbirds.org/feathers-article/",
+        "https://kirtusj.github.io/scarlett/corrections/",
+        "https://www.crossref.org/documentation/crossmark/",
+        "https://www.faa.gov/about/initiatives/maintenance_hf/FFP_Operator_Manual.pdf#page=23",
+        "https://www.ibm.com/annualreport/assets/past-reports/2022-ibm-annual-report.pdf#page=1",
+        "https://www.investor.jnj.com/files/doc_financials/2024/q4/Form-10-K-2024-as-filed-13Feb2025.pdf#page=1"
+      ],
+      "viewport_widths_css_px": [
+        320,
+        768,
+        1280
+      ],
+      "print_layout_overflow_detected": false,
+      "html_horizontal_overflow_detected": false,
+      "normalized_paired_html_text_sha256": {
+        "text": "7472f8806fea439f7aabd598ac28afc1481f067df95d84e6c69fdbb44727093a",
+        "printText": "7472f8806fea439f7aabd598ac28afc1481f067df95d84e6c69fdbb44727093a"
+      },
+      "normalized_paired_pdf_text_sha256": "448fc2bd51db37d7ebb37e7842f860ea849274b201e05e6d081bdecdd35b6784",
+      "relief_image_samples": [],
+      "computed_paint": {}
+    },
+    {
+      "document": "scarlett-relief",
+      "format": "PDF and HTML print master",
+      "page_count": 7,
+      "page_structure": "Dedicated cover, linked contents on page 2, final appendix.",
+      "page_evidence": [
+        {
+          "page": 1,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Scarlett",
+          "words_extracted": 62,
+          "production_raster_sha256": "c10cda7559504926d590e39ad2ea8f313f62b579be48d9d31d12e9918f31407e",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 2,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Contents",
+          "words_extracted": 89,
+          "production_raster_sha256": "5f7c704817d40cba3a7fad451943c325c48f032b3fd0143d8807de9825ac8999",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 3,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Who is speaking",
+          "words_extracted": 271,
+          "production_raster_sha256": "590cd529307a2d8a9fafacbff7f73bc3786b393b6c3c28e611607cb1328144b6",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 4,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "The officers’ portrait",
+          "words_extracted": 221,
+          "production_raster_sha256": "3e2660bf00db116a92f484841d7e1e1516493c94b93fecb613804b2b16bf2676",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 5,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "A correction in print",
+          "words_extracted": 241,
+          "production_raster_sha256": "c4038e5d2e7204f0554e7c9b93fa949ab6cf9ca635d1f041b7453f3e1964d7ae",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 6,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Closing the distribution record",
+          "words_extracted": 217,
+          "production_raster_sha256": "56d06ea21675ba15d6041a5c3a82521e70369e583fbdc486448ab9ea5ee93c29",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 7,
+          "document_id": "SC-BR-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Appendix. Production basis",
+          "words_extracted": 265,
+          "production_raster_sha256": "6a7e06baec712b420c4da8a1a7d06f419695011b6728c6bf673e02d8c4165557",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        }
+      ],
+      "render_resolution_dpi": 100,
+      "tagged_pdf": true,
+      "bookmarks": [
+        {
+          "title": "Scarlett",
+          "page": 1
+        },
+        {
+          "title": "Contents",
+          "page": 2
+        },
+        {
+          "title": "Who is speaking",
+          "page": 3
+        },
+        {
+          "title": "Offices and contributions",
+          "page": 3
+        },
+        {
+          "title": "Editorial attribution",
+          "page": 3
+        },
+        {
+          "title": "The officers in a scene",
+          "page": 3
+        },
+        {
+          "title": "The officers’ portrait",
+          "page": 4
+        },
+        {
+          "title": "Read the feathers at two distances",
+          "page": 4
+        },
+        {
+          "title": "Translate the portrait into relief",
+          "page": 4
+        },
+        {
+          "title": "A correction in print",
+          "page": 5
+        },
+        {
+          "title": "Preserve the decision boundary",
+          "page": 5
+        },
+        {
+          "title": "Identify the corrected issue",
+          "page": 5
+        },
+        {
+          "title": "Closing the distribution record",
+          "page": 6
+        },
+        {
+          "title": "Read back the exact reference",
+          "page": 6
+        },
+        {
+          "title": "Keep the evidence with the quotation",
+          "page": 6
+        },
+        {
+          "title": "Appendix. Production basis",
+          "page": 7
+        },
+        {
+          "title": "Publication identity",
+          "page": 7
+        },
+        {
+          "title": "Technical references",
+          "page": 7
+        },
+        {
+          "title": "Artwork and reading conditions",
+          "page": 7
+        },
+        {
+          "title": "Checking a saved copy",
+          "page": 7
+        }
+      ],
+      "contents_destinations": {
+        "p1": 1,
+        "p3": 3,
+        "p4": 4,
+        "p5": 5,
+        "p6": 6,
+        "p7": 7
+      },
+      "external_link_annotations": [
+        "https://academy.allaboutbirds.org/feathers-article/",
+        "https://kirtusj.github.io/scarlett/corrections/",
+        "https://www.crossref.org/documentation/crossmark/",
+        "https://www.faa.gov/about/initiatives/maintenance_hf/FFP_Operator_Manual.pdf#page=23",
+        "https://www.ibm.com/annualreport/assets/past-reports/2022-ibm-annual-report.pdf#page=1",
+        "https://www.investor.jnj.com/files/doc_financials/2024/q4/Form-10-K-2024-as-filed-13Feb2025.pdf#page=1"
+      ],
+      "viewport_widths_css_px": [
+        320,
+        768,
+        1280
+      ],
+      "print_layout_overflow_detected": false,
+      "html_horizontal_overflow_detected": false,
+      "normalized_paired_html_text_sha256": {
+        "text": "7472f8806fea439f7aabd598ac28afc1481f067df95d84e6c69fdbb44727093a",
+        "printText": "7472f8806fea439f7aabd598ac28afc1481f067df95d84e6c69fdbb44727093a"
+      },
+      "normalized_paired_pdf_text_sha256": "448fc2bd51db37d7ebb37e7842f860ea849274b201e05e6d081bdecdd35b6784",
+      "relief_image_samples": [
+        {
+          "alt": "Rodrick looks toward Scarlett. Her eye leads right into the publication title.",
+          "pixel_count": 1573180,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "alt": "Detail of Rodrick’s nape and shoulder",
+          "pixel_count": 71918,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "alt": "Detail of Scarlett’s cheek and breast",
+          "pixel_count": 39216,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        }
+      ],
+      "computed_paint": {
+        "screen320": [
+          {
+            "page": 1,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 2,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 3,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 4,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 5,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 6,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 7,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          }
+        ],
+        "screen768": [
+          {
+            "page": 1,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 2,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 3,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 4,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 5,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 6,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 7,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          }
+        ],
+        "screen1280": [
+          {
+            "page": 1,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 2,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 3,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 4,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 5,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 6,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 7,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          }
+        ],
+        "print": [
+          {
+            "page": 1,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 2,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 3,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 4,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 5,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 6,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 7,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          }
+        ]
+      }
+    }
+  ],
+  "worked_example_checks": [
+    {
+      "source": "Fictional notice C-02 on page 5 and the distribution record on page 6.",
+      "test": "Select acknowledgements identifying the notice, then compare against a deliberately faulty selector that admits every acknowledgement.",
+      "confirmed_notice_receipts": [
+        "Maps"
+      ],
+      "faulty_selector_would_admit": [
+        "Maps",
+        "Rights"
+      ],
+      "interpretation": "Copy has a send record only. The Rights acknowledgement identifies the earlier issue. The editor can record confirmed receipt for Maps."
+    }
+  ],
+  "comparison_method": "Paired HTML and print-visible text were whitespace-normalized. The two edition labels were replaced by one token. PDF comparison used Unicode normalization and removed whitespace caused by line breaks. Document ID, substantive wording, section order and evidence remained in the comparison.",
+  "reader_tasks": "The production check recovered the issue, date, reference status, page number and literal correction address from all 14 pages in this family. It traced the worked claim or notice to its printed evidence. The operator inspected rendered proofs. This records documentary retrieval rather than observed success by an enterprise reader.",
+  "superseded_proof_observations": [
+    {
+      "observation": "The first rendered covers identified the issue only in the footer. The publication check found the identifier lacked prominence beside the edition name.",
+      "change": "The final cover repeats its issue identifier alongside the edition label. The final exports were regenerated, visually inspected and rechecked.",
+      "affected": "Page 1 of both editions."
+    }
+  ],
+  "limits": [
+    "No independent enterprise audit or user comprehension study was performed.",
+    "A digital grayscale render does not establish physical photocopy, press or embossing performance.",
+    "The presence of PDF tags and destinations does not establish full accessibility conformance.",
+    "The contents-link checks resolve local PDF destinations. External link annotations were checked for preservation in these PDFs."
+  ]
+}
