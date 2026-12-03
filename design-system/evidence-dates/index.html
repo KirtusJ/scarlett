@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coverage and receipt dates · Scarlett and ACR</title><meta name="description" content="Read a three-entry desk ledger to determine which record covers a target instant and had reached the desk by a chosen cutoff.">
+<style>:root{color:#191b20;background:#fff;font:100%/1.57 Arial,Helvetica,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0}
+header,main,.skip{width:min(100% - 2rem,58rem);margin-inline:auto}
+.skip{display:block;padding:.45rem 0;font-size:.9rem}
+header{border-bottom:1px solid #afb0b4;padding:.8rem 0}
+header span{padding:0 .4rem}
+a{color:#28303d;text-decoration:underline;text-underline-offset:.16em;text-decoration-thickness:.085em;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:.15em}
+:focus-visible{outline:3px solid #5a4691;outline-offset:3px}
+main{padding:clamp(2rem,5vw,4rem) 0 2rem}
+h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.08;letter-spacing:-.036em;text-wrap:balance}
+h1{font-size:clamp(2.65rem,6.8vw,5.2rem);margin:0 0 .9rem}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:0 0 .55rem}
+h3{font-size:1.25rem;line-height:1.3;margin:1.4rem 0 .45rem}
+p{max-width:72ch;margin:.6rem 0}
+.lead{font-size:clamp(1.12rem,2vw,1.35rem);max-width:61ch}
+.contents{border-block:1px solid #90949b;display:flex;flex-wrap:wrap;gap:.35rem 1.3rem;padding:.7rem 0;margin:1.5rem 0}
+section{margin-top:2.25rem}
+table{border-collapse:collapse;width:100%;margin:.9rem 0}
+caption{text-align:left;font-weight:600;padding:.4rem 0}
+th,td{text-align:left;vertical-align:top;padding:.6rem .5rem;border-bottom:1px solid #c1c4c8}
+thead{background:#edeff1}
+th:first-child,td:first-child{padding-left:.4rem}
+table time{font-variant-numeric:tabular-nums}
+table time span{white-space:nowrap}
+.outcomes th[scope=row]{width:31%}
+.download{font-size:.95rem}
+ol{padding-left:1.45rem;max-width:73ch}
+li{margin:.35rem 0}
+label{display:block;font-weight:600;margin-bottom:.22rem}
+.fields{border-block:1px solid #a1a4aa;display:flex;flex-wrap:wrap;align-items:flex-end;gap:.65rem 1rem;padding:1rem 0}
+button,select{font:inherit;border:1px solid #737980;border-radius:0;min-height:2.7rem;padding:.4rem .7rem}
+button{font-weight:600;background:#23272f;color:#fff;cursor:pointer}
+select{background:#fff;color:#202329}
+#result:not(:empty){background:#f1f2f3;border-left:3px solid #6c7481;padding:.62rem .9rem;margin-top:.8rem}
+#result p{margin:.3rem 0}
+#result ul{padding-left:1.2rem}
+.narrow-label,.on-paper{display:none}
+footer{border-top:1px solid #aaa;padding-top:.8rem;margin-top:2rem}
+[id]{scroll-margin-top:1rem}
+@media(max-width:38rem){
+ #intake thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ #intake tbody,#intake tr{display:block}
+ #intake tr{border-top:1px solid #989da5;padding:.4rem 0}
+ #intake td,#intake tbody th{display:block;border:0;padding:.12rem 0}
+ #intake th[scope=row]{font-size:1.1rem}
+ #intake .narrow-label{display:inline-block;width:8rem;font-size:.93rem;color:#444b55}
+ .outcomes tbody th{width:36%}
+ .fields{align-items:flex-start;flex-direction:column}
+}
+@media print{
+ @page{size:auto;margin:13mm 15mm}
+ :root{font:11pt/1.33 Arial,sans-serif;color:#000}
+ header,.skip,.contents,form,footer,.download,.narrow-label{display:none}
+ main{width:100%;padding:0}
+ .on-paper{display:block;overflow-wrap:anywhere}
+ h1{font-size:25pt}h2{font-size:18pt}h3{font-size:12pt}
+ h1,h2,h3,caption{break-after:avoid}
+ .lead{font-size:12pt}p,.lead,ol{max-width:none}
+ p{margin:.36em 0}li{margin:.25em 0}
+ section{margin-top:1em}
+ table{font-size:10pt}
+ tr{break-inside:avoid}
+ .worked{break-inside:avoid}
+ th,td{padding:.34em;border-bottom:1px solid #777}
+ #result:not(:empty){background:#fff}
+ a{color:#000}
+}
+</style></head><body><a class="skip" href="#main">Skip to worksheet</a>
+<header><nav aria-label="Breadcrumb"><a href="/scarlett/">Publication library</a><span aria-hidden="true"> / </span><a href="/scarlett/design-system/">Design system</a></nav></header>
+<main id="main" tabindex="-1"><h1>Coverage and receipt dates</h1>
+<p class="lead">A record can cover an instrument at 09:00 and reach the desk twenty minutes later. Use the ledger to reconstruct what the desk could report at each cutoff.</p>
+<nav class="contents" aria-label="Worksheet contents"><a href="#ledger">Desk ledger</a><a href="#exercise">Check a cutoff</a><a href="#scarlett">Scarlett addendum</a><a href="#acr">ACR assessment</a></nav>
+<p class="on-paper">Worksheet and CSV <b>kirtusj.github.io/scarlett/design-system/evidence-dates/</b></p>
+<section aria-labelledby="ledger"><h2 id="ledger">Desk ledger</h2>
+<p>This fictional intake is complete for the exercise. All times are UTC. The target is fixed at <strong><time id="target" datetime="2026-05-12T09:00:00Z">09:00 on 12 May 2026</time></strong>. Only the instrument and the desk’s receipt cutoff can change below.</p>
+<table id="intake" role="table"><caption>Instrument desk intake · May 2026 · UTC</caption><thead role="rowgroup"><tr role="row"><th scope="col">Record</th><th scope="col">Instrument</th><th scope="col">Coverage starts</th><th scope="col">Coverage ends</th><th scope="col">Received by desk</th></tr></thead><tbody><tr role="row"><th role="rowheader" scope="row" data-record>C101</th><td role="cell" data-label="Instrument"><span class="narrow-label" aria-hidden="true">Instrument</span>G-17</td><td role="cell" data-label="Coverage starts"><span class="narrow-label" aria-hidden="true">Coverage starts</span><time datetime="2026-05-11T09:00:00Z">11 May <span>09:00</span></time></td><td role="cell" data-label="Coverage ends"><span class="narrow-label" aria-hidden="true">Coverage ends</span><time datetime="2026-05-12T09:00:00Z">12 May <span>09:00</span></time></td><td role="cell" data-label="Received by desk"><span class="narrow-label" aria-hidden="true">Received by desk</span><time datetime="2026-05-11T08:45:00Z">11 May <span>08:45</span></time></td></tr><tr role="row"><th role="rowheader" scope="row" data-record>C102</th><td role="cell" data-label="Instrument"><span class="narrow-label" aria-hidden="true">Instrument</span>G-71</td><td role="cell" data-label="Coverage starts"><span class="narrow-label" aria-hidden="true">Coverage starts</span><time datetime="2026-05-12T08:30:00Z">12 May <span>08:30</span></time></td><td role="cell" data-label="Coverage ends"><span class="narrow-label" aria-hidden="true">Coverage ends</span><time datetime="2026-05-13T09:00:00Z">13 May <span>09:00</span></time></td><td role="cell" data-label="Received by desk"><span class="narrow-label" aria-hidden="true">Received by desk</span><time datetime="2026-05-12T08:35:00Z">12 May <span>08:35</span></time></td></tr><tr role="row"><th role="rowheader" scope="row" data-record>C103</th><td role="cell" data-label="Instrument"><span class="narrow-label" aria-hidden="true">Instrument</span>G-17</td><td role="cell" data-label="Coverage starts"><span class="narrow-label" aria-hidden="true">Coverage starts</span><time datetime="2026-05-12T09:00:00Z">12 May <span>09:00</span></time></td><td role="cell" data-label="Coverage ends"><span class="narrow-label" aria-hidden="true">Coverage ends</span><time datetime="2026-05-13T09:00:00Z">13 May <span>09:00</span></time></td><td role="cell" data-label="Received by desk"><span class="narrow-label" aria-hidden="true">Received by desk</span><time datetime="2026-05-12T09:20:00Z">12 May <span>09:20</span></time></td></tr></tbody></table>
+<p class="download"><a href="desk-intake.csv" download="desk-intake.csv">Download the complete desk ledger (CSV)</a>. Each timestamp includes its date, time and UTC designator.</p>
+<h3>How to read one row</h3><ol>
+<li>Match the full instrument identifier. G-17 and G-71 are different instruments.</li>
+<li>Check that the target is at or after the coverage start and strictly before the coverage end. A row that ends exactly at the target has expired for this exercise.</li>
+<li>Check that desk receipt occurred at or before the cutoff. A row received exactly at the cutoff is available. Keep its recorded receipt time even when its coverage began earlier.</li></ol></section>
+<section aria-labelledby="exercise"><h2 id="exercise">Check a cutoff</h2>
+<p>Start with G-17. Keep the target fixed and compare the two desk reports. To test whether you matched the right asset, repeat the check for G-71.</p>
+<form id="controls" hidden><div class="fields"><div><label for="instrument">Instrument</label><select id="instrument"><option>G-17</option><option>G-71</option></select></div>
+<div><label for="cutoff">Receipt cutoff on 12 May (UTC)</label><select id="cutoff"><option>08:34</option><option>08:35</option><option selected>09:00</option><option>09:19</option><option>09:20</option></select></div>
+<button type="submit">Check the ledger</button></div></form>
+<div id="result" role="status" aria-live="polite" aria-atomic="true"></div>
+<div class="worked"><h3 id="worked">Worked results</h3><p>Cover the answer column and use the three rules above. Then compare the row you selected with the recorded result.</p>
+<table class="outcomes" role="table"><caption>Same target of 09:00 on 12 May · all receipt cutoffs UTC</caption>
+<thead role="rowgroup"><tr role="row"><th scope="col">Instrument and cutoff</th><th scope="col">Qualifying record and reason</th></tr></thead>
+<tbody><tr><th scope="row">G-17 · 09:00</th><td>None. C101 ends at the target, C102 belongs to G-71 and C103 reaches the desk at 09:20.</td></tr>
+<tr><th scope="row">G-17 · 09:19</th><td>None. C103 covers the target but is still one minute from receipt.</td></tr>
+<tr><th scope="row">G-17 · 09:20</th><td>C103. Its coverage starts at the target and the desk receives it exactly at this cutoff.</td></tr>
+<tr><th scope="row">G-71 · 08:34 / 08:35</th><td>None at 08:34. C102 qualifies at 08:35, the minute of receipt. Its interval covers the target.</td></tr>
+<tr><th scope="row">G-71 · 09:00 / 09:19 / 09:20</th><td>C102 at all three cutoffs. C103 adds evidence for G-17 only.</td></tr></tbody></table></div></section>
+<section aria-labelledby="scarlett"><h2 id="scarlett">Preserve the earlier desk report</h2>
+<p>Scarlett’s 09:00 report can accurately say the desk held no qualifying G-17 record for the 09:00 target. Add a dated note at 09:20 identifying C103, its coverage start and its receipt time. Keep the original report available so a reader can see why the answers differ.</p>
+<p>If the earlier report instead claimed that no qualifying record existed anywhere, correct that unsupported wording. Identify the affected sentence and what the desk evidence actually established.</p>
+<p><a href="/scarlett/publications/scarlett/#SC-12.1">The desk report at 09:00 UTC</a> · <a href="/scarlett/publications/scarlett/#SC-12.2">The dated addendum at 09:20 UTC</a></p></section>
+<section aria-labelledby="acr"><h2 id="acr">Assess each evidence cutoff</h2>
+<p>Test the claim that the desk had received a qualifying G-17 entry by 09:00 for the 09:00 target. The complete ledger supplies contrary evidence for that claim. Repeating the question with a 09:20 cutoff changes its scope. C103 supports the later claim. Retain both results with their respective cutoffs.</p>
+<p>These entries establish administrative coverage in this fictional ledger. The ledger contains no instrument readings, calibration results, fitness determination or operational authorisation. If the log were incomplete, a missing entry alone could not settle the earlier claim.</p>
+<p><a href="/scarlett/publications/acr/#AC-10.1">Findings at the two evidence cutoffs</a> · <a href="/scarlett/publications/acr/#AC-10.2">Checks on instrument, interval and receipt</a></p></section>
+<section aria-labelledby="sources"><h2 id="sources">Time values and their meaning</h2>
+<p>The CSV uses the Internet timestamp format with a complete date and a Z for UTC. The format specifies how to read an instant. The desk rule above determines whether that instant qualifies. <a href="https://www.rfc-editor.org/rfc/rfc3339.html#section-5.6">RFC 3339, §5.6</a> · <a href="/scarlett/design-system/sources/#utc-timestamps">Timestamp source note</a></p>
+<p>IBM’s database period example also uses a starting instant that counts and an ending instant that does not. The desk’s separate cutoff depends on recorded receipt. <a href="/scarlett/design-system/sources/#effective-periods">Period boundary source note</a></p>
+<p>W3C’s provenance model attaches a time to an identified event. Name the event when recording a timestamp so a colleague can distinguish desk receipt from the beginning of coverage. This worksheet uses ordinary ledger fields and claims no formal provenance encoding. <a href="https://www.w3.org/TR/prov-o/#atTime">PROV-O, atTime</a></p></section>
+<footer><a href="#main">Return to worksheet</a></footer></main><script>(() => {
+  const form=document.getElementById('controls');
+  const instrument=document.getElementById('instrument');
+  const cutoff=document.getElementById('cutoff');
+  const result=document.getElementById('result');
+  const target=document.getElementById('target').dateTime;
+  const day=target.slice(0,10);
+  const records=Array.from(document.querySelectorAll('#intake tbody tr'),tr=>{
+    const [start,end,received]=Array.from(tr.querySelectorAll('time'),t=>t.dateTime);
+    const asset=tr.cells[1].lastChild.textContent;
+    return {id:tr.cells[0].textContent,asset,start,end,received};
+  });
+  function node(tag,words){const e=document.createElement(tag);e.textContent=words;return e;}
+  function short(stamp){return stamp.slice(8,10)+' May at '+stamp.slice(11,16)+' UTC';}
+  function check(event){
+    event.preventDefault();
+    const asset=instrument.value;
+    const asOf=day+'T'+cutoff.value+':00Z';
+    if (!asset || !cutoff.value) {
+      result.replaceChildren(node('p','Choose an instrument and a receipt cutoff.'));
+      return;
+    }
+    const qualifying=[];
+    const reasons=document.createElement('ul');
+    for(const r of records){
+      const why=[];
+      if(r.asset!==asset) why.push('belongs to '+r.asset);
+      if(target<r.start) why.push('coverage starts after the target');
+      if(target>=r.end) why.push('coverage ended on '+short(r.end));
+      if(r.received>asOf) why.push('received on '+short(r.received)+', after the cutoff');
+      if(why.length===0) qualifying.push(r.id);
+      reasons.append(node('li',r.id+' · '+(why.length ? why.join(' and ')+'.' : 'Correct instrument, active interval and receipt by cutoff.')));
+    }
+    const heading=node('strong',qualifying.length ? 'Qualifying record · '+qualifying.join(', ') : 'No qualifying record');
+    const summary=document.createElement('p');summary.append(heading);
+    result.replaceChildren(summary,node('p',asset+' · Target 09:00 UTC · Receipt cutoff '+cutoff.value+' UTC · 12 May 2026'),reasons);
+  }
+  form.addEventListener('submit',check);
+  form.addEventListener('change',()=>result.replaceChildren());
+  form.hidden=false;
+})();
+</script></body></html>
