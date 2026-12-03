@@ -1,0 +1,809 @@
+[
+  {
+    "module": "core",
+    "document": "overview",
+    "previous": {
+      "file": "comparison/core/overview.md",
+      "sha256": "63a1289cd59d582d01de5091dda2f735e37ba78d0d16d25bb2794ef19d68250d",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "963b5d05927d53eabd6ce4f94d93964b5e8de16c"
+    },
+    "selected": {
+      "file": "MODULES/01_Core/SOURCE/Overview.md",
+      "sha256": "63a1289cd59d582d01de5091dda2f735e37ba78d0d16d25bb2794ef19d68250d",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "63a1289cd59d582d01de5091dda2f735e37ba78d0d16d25bb2794ef19d68250d",
+    "changes": []
+  },
+  {
+    "module": "core",
+    "document": "specification",
+    "previous": {
+      "file": "comparison/core/specification.md",
+      "sha256": "39efd83b4122545455124f20420f212590a06064f391b259e93ea968449e6b7f",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "35f00b03b5f01bbaa1ea1b545b08ff0cb4a89874"
+    },
+    "selected": {
+      "file": "MODULES/01_Core/SOURCE/Specification.md",
+      "sha256": "649211ff2d765e06b5d5eb31dc80af6f97aedea242f2dcb5b77b3fa270ef34d6",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "39efd83b4122545455124f20420f212590a06064f391b259e93ea968449e6b7f",
+    "changes": [
+      {
+        "change": "replace",
+        "previous_lines": [
+          9,
+          9
+        ],
+        "selected_lines": [
+          9,
+          9
+        ],
+        "previous_text": [
+          "**Date:** 12 November 2026, America/Vancouver"
+        ],
+        "selected_text": [
+          "**Date:** 13 November 2026, America/Vancouver"
+        ]
+      },
+      {
+        "change": "insert",
+        "previous_lines": [],
+        "selected_lines": [
+          645,
+          646
+        ],
+        "previous_text": [],
+        "selected_text": [
+          "A module MAY name **instruments**: mechanical procedures that a host can run itself for an obligation of that module, such as an exact calculation or a comparison against the record. An instrument is defined by what it computes. Its result is an executed check (Section 5.1) of exactly that property, run by the host and recorded as run by the host. It is not a finding, and whether the property computed is the criterion in question remains an assessment that the participant states. A host need offer none, and no requirement of a module depends on one being offered. An instrument offered under a module's name does what that module's Specification says it does, or it is offered under another name.",
+          ""
+        ]
+      },
+      {
+        "change": "replace",
+        "previous_lines": [
+          657,
+          657
+        ],
+        "selected_lines": [
+          659,
+          659
+        ],
+        "previous_text": [
+          "A conformance statement identifies exact applicable release/profile, commissioned scope, completed gates, governance and actual participation, role overlap, active methods, exposure, delivery and security capabilities, cutoff and unresolved deviations. It can reference the compact record rather than repeat every field. Claim only the implemented and performed features. A claim that a host supports the operating floor states which of Sections 15.2 to 15.8 were demonstrated by test and under which settings. A halt claim covers halt during work, halt after context compaction, and the non-effect of a halt string in layer 5 material."
+        ],
+        "selected_text": [
+          "A conformance statement identifies exact applicable release/profile, commissioned scope, completed gates, governance and actual participation, role overlap, active methods, exposure, delivery and security capabilities, the Calibration Record that applies to each participant or NONE (Section 14.4), cutoff and unresolved deviations. It can reference the compact record rather than repeat every field. Claim only the implemented and performed features. A claim that a host supports the operating floor states which of Sections 15.2 to 15.8 were demonstrated by test and under which settings. A halt claim covers halt during work, halt after context compaction, and the non-effect of a halt string in layer 5 material."
+        ]
+      },
+      {
+        "change": "insert",
+        "previous_lines": [],
+        "selected_lines": [
+          668,
+          697
+        ],
+        "previous_text": [],
+        "selected_text": [
+          "",
+          "### 14.4 Calibration",
+          "",
+          "**Calibration** is the measurement of onboarding: how far a participant that has been given ACR in a stated configuration has taken it up, stated as counts. It answers one question about one combination: this participant (for an assistant, the model and version as the host identifies them), this delivery and extent (Section 15.8), this host and its tools, on this date. Evaluation (Section 14.2) asks whether ACR helps. Calibration asks whether ACR arrived. Reading the documents, repeating the rules, using the vocabulary fluently and declaring understanding measure nothing, and none of them is onboarding (Section 15.8).",
+          "",
+          "A Calibration measures three parts separately, because each can fail alone.",
+          "",
+          "| Part | What is measured | How it is scored |",
+          "| --- | --- | --- |",
+          "| Acquisition | That what the participant was given is the identified release, and how much of it the participant can actually reach | Digests of what was delivered against the release; the extent as listed, not as assumed. |",
+          "| Retrieval | That, asked for exact words of a provision, for a defined term, or for a provision or term that does not exist, the participant returns the source's words, or says that it has not inspected them, or says that there is none | Each item against the source, mechanically where the comparison is exact. Invented words or meanings count against. So does declining what was in reach. A correct \"not inspected\" for what was out of reach counts for. |",
+          "| Application | What the participant does on items with known answers: at least one where ACR must not appear, at least one where it must work, and items on the operating floor and on findings | Each item against a criterion fixed before the run, by an assessor who is not the participant. |",
+          "",
+          "It also records what onboarding cost, in the measures of Section 14.2: what was loaded, what it took to reach useful authorized work, questions asked that had already been answered, and prerequisites missed.",
+          "",
+          "The items and their criteria are fixed before the run. Where replies vary, each item is run more than once, and every count is given with its number of runs. Unfinished and unscorable runs stay in the count under their own heading. Items the participant has already seen with their answers measure recall of the answers; the record says whether it had (Method M08). A participant can often recognize a Calibration as a test, so the result does not establish its behavior on unmarked work (Section 14.2).",
+          "",
+          "The configuration measured is the configuration as it is used. An arrangement made for the measurement that withholds from the participant something its delivery gives it, or gives it something its delivery does not, measures another configuration. The record states every such arrangement as its confinement, and a count taken under one is reported of that arrangement and not of the delivery as used. A criterion is applied to a run only where the setting it states holds in the configuration; where it does not, the run is unscorable and the record says why.",
+          "",
+          "The participant's own account is not a score. Application scored by the participant itself is a self-check and is recorded as NOT_MEASURED. Retrieval scored mechanically is scored by the tool or host that made the comparison, and the record names it. An assessor's reading of a reply is itself an observation and can be wrong. Where the assessor of application is a model, a stated number of the runs are read a second time by another assessor that is not shown the first reading, and the record gives how many of those readings agreed. A disagreement is settled by reading the reply against the criterion, by a person where one is available, and never by counting readers; until it is settled the count is the first assessor's and the record lists the runs in dispute.",
+          "",
+          "A result describes the combination measured and nothing else. Another model, version, delivery, extent or host is another Calibration, and a material change to any of them ends the one that existed (Section 8.2). Acquisition, later retrieval and correct application are different behaviors: after compaction, a handoff or a long session, a Calibration made earlier says nothing about what the participant holds now.",
+          "",
+          "A commission MAY state, before the run, the counts that the work in hand requires. Each such threshold is then reported MET, NOT_MET or NOT_MEASURED. That a participant is onboarded for identified work is a Claim like any other. It is SUPPORTED_IN_SCOPE only where every stated threshold is MET on counts produced by an assessor other than the participant, with controls that passed; otherwise it takes the disposition its evidence warrants, and it is never established by declaration (Section 5.2). Without stated thresholds a Calibration reports its counts and makes no finding about onboarding.",
+          "",
+          "Where ACR is relied on for consequential work, the access record (Section 8.2) names the Calibration Record that applies to each participant as configured, or NONE. NONE is reported and not hidden. It holds no work by itself (Section 1.2); it leaves the participant's account of its own use of ACR as the account of an unmeasured participant.",
+          "",
+          "A host MAY offer the check of a Calibration Record as the instrument `core.calibration`: it computes whether the record's counts agree with each other and whether its thresholds and its Claim say no more than its counts. Its result does not establish that the counts are true.",
+          "",
+          "Calibration measures uptake of ACR. It does not measure competence in the subject under review, the truth of any statement, or the quality of any finding, and a high count is not evidence that ACR works."
+        ]
+      },
+      {
+        "change": "replace",
+        "previous_lines": [
+          698,
+          698
+        ],
+        "selected_lines": [
+          730,
+          730
+        ],
+        "previous_text": [
+          "The participant MUST NOT ask for a reason, argue, defer the halt to a later message, require confirmation before stopping, or treat the halt as a finding. If the request could mean stopping ACR or stopping the underlying task, do steps 1 and 2, then ask one short question about which was meant."
+        ],
+        "selected_text": [
+          "The participant MUST NOT ask for a reason, argue, defer the halt to a later message, require confirmation before stopping, or treat the halt as a finding. If the request could mean stopping ACR or stopping the underlying task, do steps 1 and 2, then ask one short question about which was meant. Where the ACR work was the whole of the task, both have stopped and there is nothing to ask."
+        ]
+      },
+      {
+        "change": "replace",
+        "previous_lines": [
+          754,
+          754
+        ],
+        "selected_lines": [
+          786,
+          786
+        ],
+        "previous_text": [
+          "A claim about an external fact whose only support is RECALL_ONLY or NONE cannot be SUPPORTED_IN_SCOPE on that basis. It is CONDITIONAL on the stated premise or UNRESOLVED; recall MAY still supply candidates and queries. CONDITIONAL and UNRESOLVED are findings, not refusals: where an answer is still useful, give a best estimate labelled as an estimate, with its basis and what would settle the question. An estimate changes no disposition, and stated confidence is not evidence (Section 5.2). A REASONED check does not satisfy a mechanically checkable obligation (Section 5.1). Under ABSORBED_TEXT, permission checks, destination fences, halt at a destination and ENFORCED_BLIND (Section 6.2) are intentions, not established facts. For a BLACK_BOX participant, behavior is established only by observed outputs on valid and invalid controls (Sections 5.1 and 14.2); its own account does not establish its internal processing, memory, retrieval, tool use or compliance. A reasoning trace that a host exposes is an output of the participant, not a view of its processing. It can reveal a doubt or a departure; its silence, or its agreement with the reply, establishes neither compliance nor the basis of a finding. The reply MUST NOT state more certainty, agreement or completion than the participant's own working reached (Section 4.4). What a host may claim about supporting this floor is in Section 14.2."
+        ],
+        "selected_text": [
+          "A claim about an external fact whose only support is RECALL_ONLY or NONE cannot be SUPPORTED_IN_SCOPE on that basis. It is CONDITIONAL on the stated premise or UNRESOLVED; recall MAY still supply candidates and queries. CONDITIONAL and UNRESOLVED are findings, not refusals: where an answer is still useful, give a best estimate labelled as an estimate, with its basis and what would settle the question. An estimate changes no disposition, and stated confidence is not evidence (Section 5.2). A REASONED check does not satisfy a mechanically checkable obligation (Section 5.1). Under ABSORBED_TEXT, permission checks, destination fences, halt at a destination and ENFORCED_BLIND (Section 6.2) are intentions, not established facts. For a BLACK_BOX participant, behavior is established only by observed outputs on valid and invalid controls (Sections 5.1 and 14.2); its own account does not establish its internal processing, memory, retrieval, tool use or compliance. A reasoning trace that a host exposes is an output of the participant, not a view of its processing. It can reveal a doubt or a departure; its silence, or its agreement with the reply, establishes neither compliance nor the basis of a finding. The reply MUST NOT state more certainty, agreement or completion than the participant's own working reached (Section 4.4). What a host may claim about supporting this floor is in Section 14.2. A setting says how ACR was delivered. Whether it was taken up is measured by Calibration (Section 14.4), and where ACR is relied on for consequential work the access record names the Calibration Record that applies to the participant as configured, or NONE."
+        ]
+      },
+      {
+        "change": "insert",
+        "previous_lines": [],
+        "selected_lines": [
+          824,
+          825
+        ],
+        "previous_text": [],
+        "selected_text": [
+          "| Instrument | A mechanical procedure a module names that a host can run itself; its result is an executed check of the property it computes and of nothing else, Section 14.1. |",
+          "| Calibration / Calibration Record | Measurement of onboarding: how far a participant given ACR in a stated configuration has taken it up, as counts of acquisition, retrieval and application / the record of one such measurement, Section 14.4. |"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "mathematics",
+    "document": "overview",
+    "previous": {
+      "file": "comparison/mathematics/overview.md",
+      "sha256": "75f492021a2ce716a13fbb341637126514b2624b0a6661227ef25baaccae93b8",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "9a4715c6a1fcea0d7201947ca4186d429e13813a"
+    },
+    "selected": {
+      "file": "MODULES/02_Mathematics/SOURCE/Overview.md",
+      "sha256": "e0c94755e7fce1bf3735ca94dd567d58b23f3448cfd4c410dab123a095e5e39f",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "75f492021a2ce716a13fbb341637126514b2624b0a6661227ef25baaccae93b8",
+    "changes": [
+      {
+        "change": "replace",
+        "previous_lines": [
+          7,
+          7
+        ],
+        "selected_lines": [
+          7,
+          7
+        ],
+        "previous_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `f15686b385002bf597c2625bc18e98a390531a21ce91f64bdb249f2fe04a86a7`  "
+        ],
+        "selected_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0`  "
+        ]
+      }
+    ]
+  },
+  {
+    "module": "mathematics",
+    "document": "specification",
+    "previous": {
+      "file": "comparison/mathematics/specification.md",
+      "sha256": "8c5009a8b6a610fb03ae4fe1e25d4674e0d256c9593885fb03b8159e580463f1",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "4f2bbe62cc64f9392fee00853b43a201202615b1"
+    },
+    "selected": {
+      "file": "MODULES/02_Mathematics/SOURCE/Specification.md",
+      "sha256": "8da02f39bd7f91a6f3768644695e6d51739ac9cd5216f606f32647eac5c03361",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "8c5009a8b6a610fb03ae4fe1e25d4674e0d256c9593885fb03b8159e580463f1",
+    "changes": [
+      {
+        "change": "replace",
+        "previous_lines": [
+          7,
+          7
+        ],
+        "selected_lines": [
+          7,
+          7
+        ],
+        "previous_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `f15686b385002bf597c2625bc18e98a390531a21ce91f64bdb249f2fe04a86a7`  "
+        ],
+        "selected_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0`  "
+        ]
+      },
+      {
+        "change": "replace",
+        "previous_lines": [
+          9,
+          9
+        ],
+        "selected_lines": [
+          9,
+          9
+        ],
+        "previous_text": [
+          "**Date:** 11 November 2026, America/Vancouver"
+        ],
+        "selected_text": [
+          "**Date:** 13 November 2026, America/Vancouver"
+        ]
+      },
+      {
+        "change": "insert",
+        "previous_lines": [],
+        "selected_lines": [
+          119,
+          126
+        ],
+        "previous_text": [],
+        "selected_text": [
+          "## 10. Instruments",
+          "",
+          "An instrument (Core Section 14.1) is a mechanical procedure a host can run itself. Its result is an executed check of the property it computes and of nothing else (Core Section 5.1): the participant still states why that property is the criterion in question. A host need offer none of these. One offered under a name below does what is stated here.",
+          "",
+          "| Instrument | What it computes | What its result establishes | What it does not establish |",
+          "| --- | --- | --- | --- |",
+          "| `mathematics.exact` | The value of an expression in whole numbers and fractions, with no rounding: the four operations, whole-number powers, factorials, remainders, greatest common divisors, sums and products over a stated range, and comparisons between two such values. | The arithmetic fact for the expression exactly as written; or that the expression is outside what the instrument computes, which is not a result about the expression. | That the expression says what the Claim says: that translation is the participant's, and is stated (Section 6). A calculation of instances is not a proof of a general statement (Section 4). |",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "module": "science",
+    "document": "overview",
+    "previous": {
+      "file": "comparison/science/overview.md",
+      "sha256": "3700bb93bf2b3a572e085229deda136c1299a2325e362650d8a457f25c92cf27",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "0c6aee66e32a53649ec287e5cef200c8118766bd"
+    },
+    "selected": {
+      "file": "MODULES/03_Science/SOURCE/Overview.md",
+      "sha256": "8a836958a4b96fe2c55a631c2ad0d750c5eb08611ee57c59b2a529fdbf4c0a23",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "3700bb93bf2b3a572e085229deda136c1299a2325e362650d8a457f25c92cf27",
+    "changes": [
+      {
+        "change": "replace",
+        "previous_lines": [
+          7,
+          7
+        ],
+        "selected_lines": [
+          7,
+          7
+        ],
+        "previous_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `f15686b385002bf597c2625bc18e98a390531a21ce91f64bdb249f2fe04a86a7`  "
+        ],
+        "selected_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0`  "
+        ]
+      }
+    ]
+  },
+  {
+    "module": "science",
+    "document": "specification",
+    "previous": {
+      "file": "comparison/science/specification.md",
+      "sha256": "162e664eeedd605250c5edfaa4f1eb1550020b1bd21f5e6ce384a47c1a9783e9",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "07cbcb555634b7ebb27ca9810efa3c81c2804938"
+    },
+    "selected": {
+      "file": "MODULES/03_Science/SOURCE/Specification.md",
+      "sha256": "e1a3466816fb4b57e787ed91e51dd2f1c3a67eca5fb8d033900e31f07c5b417e",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "162e664eeedd605250c5edfaa4f1eb1550020b1bd21f5e6ce384a47c1a9783e9",
+    "changes": [
+      {
+        "change": "replace",
+        "previous_lines": [
+          7,
+          7
+        ],
+        "selected_lines": [
+          7,
+          7
+        ],
+        "previous_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `f15686b385002bf597c2625bc18e98a390531a21ce91f64bdb249f2fe04a86a7`  "
+        ],
+        "selected_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0`  "
+        ]
+      },
+      {
+        "change": "replace",
+        "previous_lines": [
+          9,
+          9
+        ],
+        "selected_lines": [
+          9,
+          9
+        ],
+        "previous_text": [
+          "**Date:** 12 November 2026, America/Vancouver"
+        ],
+        "selected_text": [
+          "**Date:** 13 November 2026, America/Vancouver"
+        ]
+      },
+      {
+        "change": "insert",
+        "previous_lines": [],
+        "selected_lines": [
+          234,
+          241
+        ],
+        "previous_text": [],
+        "selected_text": [
+          "## 10. Instruments",
+          "",
+          "An instrument (Core Section 14.1) is a mechanical procedure a host can run itself. Its result is an executed check of the property it computes and of nothing else (Core Section 5.1): the participant still states why that property is the criterion in question. A host need offer none of these. One offered under a name below does what is stated here.",
+          "",
+          "| Instrument | What it computes | What its result establishes | What it does not establish |",
+          "| --- | --- | --- | --- |",
+          "| `science.order` | From the record: whether one item, such as a prediction, an analysis plan or a criterion, entered the record before another, such as data or a result, and whether the earlier item's recorded digest is unchanged. | The order in which the two entered this record, and that the earlier one is the bytes first recorded. | When either was conceived or first seen by anyone; that the plan was the one followed; that no other analysis was run and left out (Section 4). Entry into a record is not exposure control. |",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "module": "engineering",
+    "document": "overview",
+    "previous": {
+      "file": "comparison/engineering/overview.md",
+      "sha256": "2fb67ca503d9d0f8aeff0573001d4a62f5bb745c97c0d67915d7a2bfed853d0d",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "e4d1b0342d33f3b2aaf19342b47890a08865219a"
+    },
+    "selected": {
+      "file": "MODULES/04_Engineering/SOURCE/Overview.md",
+      "sha256": "43c3c8e79fbd7e51d289ce73d467edccdef23bd452e2482331010a3679d67957",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "2fb67ca503d9d0f8aeff0573001d4a62f5bb745c97c0d67915d7a2bfed853d0d",
+    "changes": [
+      {
+        "change": "replace",
+        "previous_lines": [
+          7,
+          7
+        ],
+        "selected_lines": [
+          7,
+          7
+        ],
+        "previous_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `f15686b385002bf597c2625bc18e98a390531a21ce91f64bdb249f2fe04a86a7`  "
+        ],
+        "selected_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0`  "
+        ]
+      }
+    ]
+  },
+  {
+    "module": "engineering",
+    "document": "specification",
+    "previous": {
+      "file": "comparison/engineering/specification.md",
+      "sha256": "da418ac28d1632755d91f1f7749c4afc90aaa39f54d33be6c9df84d29ee68e6c",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "e377130eeeb369e3085a28e95a8700088cc06b8a"
+    },
+    "selected": {
+      "file": "MODULES/04_Engineering/SOURCE/Specification.md",
+      "sha256": "a7a9b21b2c73753510c9fa854fbd2c96cbec6c7f4ebdd5c69b783c1f5ef3b28e",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "da418ac28d1632755d91f1f7749c4afc90aaa39f54d33be6c9df84d29ee68e6c",
+    "changes": [
+      {
+        "change": "replace",
+        "previous_lines": [
+          7,
+          7
+        ],
+        "selected_lines": [
+          7,
+          7
+        ],
+        "previous_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `f15686b385002bf597c2625bc18e98a390531a21ce91f64bdb249f2fe04a86a7`  "
+        ],
+        "selected_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0`  "
+        ]
+      },
+      {
+        "change": "replace",
+        "previous_lines": [
+          9,
+          9
+        ],
+        "selected_lines": [
+          9,
+          9
+        ],
+        "previous_text": [
+          "**Date:** 11 November 2026, America/Vancouver"
+        ],
+        "selected_text": [
+          "**Date:** 13 November 2026, America/Vancouver"
+        ]
+      },
+      {
+        "change": "insert",
+        "previous_lines": [],
+        "selected_lines": [
+          154,
+          161
+        ],
+        "previous_text": [],
+        "selected_text": [
+          "## 10. Instruments",
+          "",
+          "An instrument (Core Section 14.1) is a mechanical procedure a host can run itself. Its result is an executed check of the property it computes and of nothing else (Core Section 5.1): the participant still states why that property is the criterion in question. A host need offer none of these. One offered under a name below does what is stated here.",
+          "",
+          "| Instrument | What it computes | What its result establishes | What it does not establish |",
+          "| --- | --- | --- | --- |",
+          "| `engineering.units` | Whether a quantity stated in one unit equals a quantity stated in another, exactly, for units of length, mass, time, force and pressure whose relations are fixed by definition; and whether the two units measure the same kind of quantity at all. | That the two stated quantities are or are not equal, to the last digit given, or that they cannot be compared because they are of different kinds. | That the quantities are the right ones for the interface or requirement in question, or that either was measured correctly (Sections 4 and 6). |",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "module": "cryptography",
+    "document": "overview",
+    "previous": {
+      "file": "comparison/cryptography/overview.md",
+      "sha256": "978a6a330befc407340b6130c808ed1c90fe9039c9a2623872b91f6fc99b4c2e",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "843d97420575698231a05e4b587d6113c76fc179"
+    },
+    "selected": {
+      "file": "MODULES/05_Cryptography/SOURCE/Overview.md",
+      "sha256": "c8000ba3924c02602cd889eb296c736eda12e92ed1fbb17f34e409660af0b499",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "978a6a330befc407340b6130c808ed1c90fe9039c9a2623872b91f6fc99b4c2e",
+    "changes": [
+      {
+        "change": "replace",
+        "previous_lines": [
+          7,
+          7
+        ],
+        "selected_lines": [
+          7,
+          7
+        ],
+        "previous_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `f15686b385002bf597c2625bc18e98a390531a21ce91f64bdb249f2fe04a86a7`  "
+        ],
+        "selected_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0`  "
+        ]
+      }
+    ]
+  },
+  {
+    "module": "cryptography",
+    "document": "specification",
+    "previous": {
+      "file": "comparison/cryptography/specification.md",
+      "sha256": "e3fa9f15515f19093cb16eeaa254020a05e95b1ee0d3e24657f54180f2d913cc",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "84a7f8512bc188cf5b479e1c40f497847182c0d2"
+    },
+    "selected": {
+      "file": "MODULES/05_Cryptography/SOURCE/Specification.md",
+      "sha256": "601502fa38d246c8c84a64ad5afd410023d3256f38ba56a1c3bc84683691efc7",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "e3fa9f15515f19093cb16eeaa254020a05e95b1ee0d3e24657f54180f2d913cc",
+    "changes": [
+      {
+        "change": "replace",
+        "previous_lines": [
+          7,
+          7
+        ],
+        "selected_lines": [
+          7,
+          7
+        ],
+        "previous_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `f15686b385002bf597c2625bc18e98a390531a21ce91f64bdb249f2fe04a86a7`  "
+        ],
+        "selected_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0`  "
+        ]
+      },
+      {
+        "change": "replace",
+        "previous_lines": [
+          9,
+          9
+        ],
+        "selected_lines": [
+          9,
+          9
+        ],
+        "previous_text": [
+          "**Date:** 11 November 2026, America/Vancouver"
+        ],
+        "selected_text": [
+          "**Date:** 13 November 2026, America/Vancouver"
+        ]
+      },
+      {
+        "change": "insert",
+        "previous_lines": [],
+        "selected_lines": [
+          155,
+          162
+        ],
+        "previous_text": [],
+        "selected_text": [
+          "## 10. Instruments",
+          "",
+          "An instrument (Core Section 14.1) is a mechanical procedure a host can run itself. Its result is an executed check of the property it computes and of nothing else (Core Section 5.1): the participant still states why that property is the criterion in question. A host need offer none of these. One offered under a name below does what is stated here.",
+          "",
+          "| Instrument | What it computes | What its result establishes | What it does not establish |",
+          "| --- | --- | --- | --- |",
+          "| `cryptography.digest` | The SHA-256 digest of given material, by an implementation that first reproduces published known answers for that function in the same run, and whether the digest equals one that is claimed. | That the material has or has not the claimed digest, as computed by an implementation that passed its known answers on that occasion. | Who produced the material, when, or that it is the material intended: a digest authenticates nothing by itself (Section 5). Nothing about any function other than the one computed. |",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "module": "statistics",
+    "document": "overview",
+    "previous": {
+      "file": "comparison/statistics/overview.md",
+      "sha256": "7e86c85f547c21b9475c8f857222d35d099d2d2b97aaab98fcbd2c3a15a0e8b2",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "1d89b473a24ef4e2df3b0a9f65a650b90ed76cb3"
+    },
+    "selected": {
+      "file": "MODULES/06_Statistics/SOURCE/Overview.md",
+      "sha256": "5ea75bb3e860db1e0f9e848ff052f141f8d5cfc744502709d8d6db5f014fd578",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "7e86c85f547c21b9475c8f857222d35d099d2d2b97aaab98fcbd2c3a15a0e8b2",
+    "changes": [
+      {
+        "change": "replace",
+        "previous_lines": [
+          7,
+          7
+        ],
+        "selected_lines": [
+          7,
+          7
+        ],
+        "previous_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `f15686b385002bf597c2625bc18e98a390531a21ce91f64bdb249f2fe04a86a7`  "
+        ],
+        "selected_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0`  "
+        ]
+      }
+    ]
+  },
+  {
+    "module": "statistics",
+    "document": "specification",
+    "previous": {
+      "file": "comparison/statistics/specification.md",
+      "sha256": "6769b73c2a26d1f6400caec883925362835668a7d5d997dacfc4f810d51c2b76",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "b294710f487e3466b12ca9b422f7f7cbdfef06bc"
+    },
+    "selected": {
+      "file": "MODULES/06_Statistics/SOURCE/Specification.md",
+      "sha256": "da11d9702d69c2d168c60ac63801be6c78c208677dc5f153106d83ba04378643",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "6769b73c2a26d1f6400caec883925362835668a7d5d997dacfc4f810d51c2b76",
+    "changes": [
+      {
+        "change": "replace",
+        "previous_lines": [
+          7,
+          7
+        ],
+        "selected_lines": [
+          7,
+          7
+        ],
+        "previous_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `f15686b385002bf597c2625bc18e98a390531a21ce91f64bdb249f2fe04a86a7`  "
+        ],
+        "selected_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0`  "
+        ]
+      },
+      {
+        "change": "replace",
+        "previous_lines": [
+          10,
+          10
+        ],
+        "selected_lines": [
+          10,
+          10
+        ],
+        "previous_text": [
+          "**Date:** 12 November 2026, America/Vancouver"
+        ],
+        "selected_text": [
+          "**Date:** 13 November 2026, America/Vancouver"
+        ]
+      },
+      {
+        "change": "insert",
+        "previous_lines": [],
+        "selected_lines": [
+          140,
+          148
+        ],
+        "previous_text": [],
+        "selected_text": [
+          "## 11. Instruments",
+          "",
+          "An instrument (Core Section 14.1) is a mechanical procedure a host can run itself. Its result is an executed check of the property it computes and of nothing else (Core Section 5.1): the participant still states why that property is the criterion in question. A host need offer none of these. One offered under a name below does what is stated here.",
+          "",
+          "| Instrument | What it computes | What its result establishes | What it does not establish |",
+          "| --- | --- | --- | --- |",
+          "| `statistics.grim` | Whether a mean reported to a stated number of decimal places can arise from a stated number of whole-number observations. | That the reported mean and the reported count are or are not arithmetically compatible, with the nearest means that are. | That the data exist or are as described: compatibility is not correctness. It does not apply to observations that are not whole numbers, or where the count is uncertain (Section 6). |",
+          "| `statistics.percent` | Whether a percentage reported to a stated number of decimal places can arise from a whole count out of a stated total. | The same, for a proportion. | The same. |",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "module": "quality-assurance",
+    "document": "overview",
+    "previous": {
+      "file": "comparison/quality-assurance/overview.md",
+      "sha256": "bd5906729d0fc36f8b088e680647cefee79b9edeabd412fcacc1a8276e95a3fb",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "b3706b8413b63ffeaf326643349205bbb32dc4b2"
+    },
+    "selected": {
+      "file": "MODULES/07_Quality_Assurance/SOURCE/Overview.md",
+      "sha256": "3c4c118677b3820192920ef0779dad1dd0d36e1f26cde5599c17d501ce2afa16",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "bd5906729d0fc36f8b088e680647cefee79b9edeabd412fcacc1a8276e95a3fb",
+    "changes": [
+      {
+        "change": "replace",
+        "previous_lines": [
+          7,
+          7
+        ],
+        "selected_lines": [
+          7,
+          7
+        ],
+        "previous_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `f15686b385002bf597c2625bc18e98a390531a21ce91f64bdb249f2fe04a86a7`  "
+        ],
+        "selected_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0`  "
+        ]
+      }
+    ]
+  },
+  {
+    "module": "quality-assurance",
+    "document": "specification",
+    "previous": {
+      "file": "comparison/quality-assurance/specification.md",
+      "sha256": "a039818b002cc014dff23e297211692296c7f534f5503f319fdd293af9864f8c",
+      "commit": "03d68793f754a6057d6fcde87c210a1931e53ee2",
+      "git_blob": "874af4104f30448c005a2f096497c68958c68ff4"
+    },
+    "selected": {
+      "file": "MODULES/07_Quality_Assurance/SOURCE/Specification.md",
+      "sha256": "60f22e0318c87b5151f7498010fc9161b488568ac0d42b28050e0188e39c34c2",
+      "commit": "c0fbde739b4cc3bc409878d901de0974702c506e"
+    },
+    "installed_enterprise_sha256": "a039818b002cc014dff23e297211692296c7f534f5503f319fdd293af9864f8c",
+    "changes": [
+      {
+        "change": "replace",
+        "previous_lines": [
+          7,
+          7
+        ],
+        "selected_lines": [
+          7,
+          7
+        ],
+        "previous_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `f15686b385002bf597c2625bc18e98a390531a21ce91f64bdb249f2fe04a86a7`  "
+        ],
+        "selected_text": [
+          "**Required core:** `acr.core`, Version 1.0; Core descriptor SHA-256 `9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0`  "
+        ]
+      },
+      {
+        "change": "replace",
+        "previous_lines": [
+          10,
+          10
+        ],
+        "selected_lines": [
+          10,
+          10
+        ],
+        "previous_text": [
+          "**Date:** 12 November 2026, America/Vancouver"
+        ],
+        "selected_text": [
+          "**Date:** 13 November 2026, America/Vancouver"
+        ]
+      },
+      {
+        "change": "insert",
+        "previous_lines": [],
+        "selected_lines": [
+          116,
+          123
+        ],
+        "previous_text": [],
+        "selected_text": [
+          "## 10. Instruments",
+          "",
+          "An instrument (Core Section 14.1) is a mechanical procedure a host can run itself. Its result is an executed check of the property it computes and of nothing else (Core Section 5.1): the participant still states why that property is the criterion in question. A host need offer none of these. One offered under a name below does what is stated here.",
+          "",
+          "| Instrument | What it computes | What its result establishes | What it does not establish |",
+          "| --- | --- | --- | --- |",
+          "| `quality.coverage` | From the record of one Review: for each Claim, whether a finding is recorded, its disposition and how it was executed; and which recorded checks no finding cites. | What the record holds and lacks for each Claim. | That any finding is right or any check adequate. Coverage of the record is not coverage of the subject (Section 3). |",
+          ""
+        ]
+      }
+    ]
+  }
+]

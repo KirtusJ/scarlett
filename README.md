@@ -4,9 +4,13 @@
 
 Scarlett provides editorial standards for organizations that publish technical reports, briefs and proceedings. It relies on Adversarial Claim Review (ACR) to test the claims those publications carry. Scarlett Core identifies the work and its contributors, records who can authorize release and gives readers a route to corrections. [ACR protocol and governing references](https://github.com/KirtusJ/acr-protocol)
 
+## Scarlett Brand and technical publications
+
+The [Brand overview in colour](publications/scarlett/brand/colour.pdf) and the [bas-relief PDF](publications/scarlett/brand/bas-relief.pdf) contain the approved identity, portraits and reproduction guidance. Scarlett is for actual publication and review work. Its use for roleplaying is prohibited. Core and the six specialist modules contain the technical method and its editorial applications. [Scarlett Brand overview](https://kirtusj.github.io/scarlett/publications/scarlett/brand/) · [Module source correspondence](https://kirtusj.github.io/scarlett/publications/scarlett/method/)
+
 ## Scarlett Core publications by audience
 
-The Enterprise guides follow a controlled bulletin through release and distribution across two facilities. The Commercial guides examine the scope of a client’s acceptance, and the Personal guides follow an individual author’s evidence and correction record. Each pair applies the same five requirements of the Core module. The tier identifies the working context for its examples and appendix.
+The Enterprise guides follow a controlled bulletin through release and distribution across two facilities. The Commercial guides examine the scope of a client’s acceptance, and the Personal guides follow an individual author’s evidence and correction record. Each pair applies the complete Core method and the same five editorial acceptance requirements. The tier identifies the working context for its examples and appendix.
 
 | Tier | Intended readers | Editorial overview | Acceptance requirements |
 | --- | --- | --- | --- |
