@@ -8,6 +8,7 @@
   const digestOutput = document.getElementById('digest')
   const loadState = document.getElementById('load-state')
   const historyUrl = '/scarlett/corrections/'
+  const companionNotices = historyUrl+'#companions'
   let register
   let selection = 0
 
@@ -79,7 +80,31 @@
       const name = file.productVersion ? 'ACR Protocol '+file.productVersion : file.family
       return {name, current, treatment:file.treatment, bytes:file.bytes, sha256:file.sha256.toLowerCase(), record}
     })
+    if ('companions' in raw) {
+      if (legacy) throw new Error('Unexpected companion register')
+      files.push(...validateCompanions(raw.companions,files))
+    }
     return {files}
+  }
+
+  function validateCompanions(entries, guides) {
+    const expected = new Set(['/scarlett/publications/acr/specification/'])
+    const modules = ['core','science','mathematics','engineering','cryptography','statistics','quality-assurance']
+    for (const unit of modules) {
+      for (const role of unit==='core' ? ['specification'] : ['overview','specification']) {
+        expected.add('/scarlett/publications/scarlett/modules/'+unit+'/'+role+'/')
+      }
+    }
+    if (!Array.isArray(entries) || entries.length!==expected.size) throw new Error('Incomplete companion register')
+    const hashes = new Set(guides.map(guide=>guide.sha256))
+    return entries.map(entry=>{
+      if (!entry || !expected.delete(entry.record) || entry.pdf!==entry.record+'document.pdf' ||
+          entry.notices!==companionNotices || !Number.isSafeInteger(entry.bytes) || entry.bytes<1 ||
+          typeof entry.title!=='string' || !entry.title.trim() || entry.title.length>200 ||
+          typeof entry.sha256!=='string' || !/^[0-9a-f]{64}$/.test(entry.sha256) || hashes.has(entry.sha256)) throw new Error('Invalid companion identity')
+      hashes.add(entry.sha256)
+      return {name:entry.title,bytes:entry.bytes,sha256:entry.sha256,record:entry.record,notices:entry.notices}
+    })
   }
 
   function forgetDigest() {
@@ -99,7 +124,10 @@
     const list = document.createElement('ul')
     for (const entry of matches) {
       const li = document.createElement('li')
-      li.append(element('strong',entry.name + ' · ' + entry.treatment),
+      if (entry.notices) {
+        li.append(element('strong',entry.name),element('p','Current companion publication'),
+          link(entry.record,'Read this companion'),document.createTextNode(' · '),link(entry.notices,'Check companion notices'))
+      } else li.append(element('strong',entry.name + ' · ' + entry.treatment),
         element('p',entry.current ? 'Current publication' : 'Archived publication'),
         link(entry.record,entry.current ? 'Open the current publication record' : 'Open the historical publication record'))
       list.append(li)

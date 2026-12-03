@@ -651,6 +651,52 @@
       "treatment": "Colour",
       "bytes": 16232900,
       "sha256": "d56d9cdd03fe1e0ff99b57040f8e50e39df4ab8d7519a23be1e304caebb97f8a",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/80431b6aa3f31d455f24af2034ae002bbcd25b9e/publications/scarlett/colour.pdf",
+      "record": "/scarlett/records/deposit/d56d9cdd03fe1e0ff99b57040f8e50e39df4ab8d7519a23be1e304caebb97f8a/",
+      "current": false,
+      "sourceCommit": "80431b6aa3f31d455f24af2034ae002bbcd25b9e"
+    },
+    {
+      "issue": "Scarlett",
+      "family": "Scarlett",
+      "treatment": "Bas-relief",
+      "bytes": 7639398,
+      "sha256": "60b866d7df89c547109123d6efcd98ff56aa862d3b3a48c78e1288bca6b6f6dd",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/80431b6aa3f31d455f24af2034ae002bbcd25b9e/publications/scarlett/bas-relief.pdf",
+      "record": "/scarlett/records/deposit/60b866d7df89c547109123d6efcd98ff56aa862d3b3a48c78e1288bca6b6f6dd/",
+      "current": false,
+      "sourceCommit": "80431b6aa3f31d455f24af2034ae002bbcd25b9e"
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 250955,
+      "sha256": "93bf73309b1bf4164dd6634b53c4beccd1d6d688bbabc656e81a030bbfcdbfaf",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/73139943e406802f2cff27aa474c24da78902a8a/publications/acr/red-and-white.pdf",
+      "record": "/scarlett/records/deposit/93bf73309b1bf4164dd6634b53c4beccd1d6d688bbabc656e81a030bbfcdbfaf/",
+      "current": false,
+      "productVersion": "v1.0.0",
+      "sourceCommit": "73139943e406802f2cff27aa474c24da78902a8a"
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 371304,
+      "sha256": "8287fb70c4cb67f3b7f9ea6b0ac8146f1a6081767667de9ba75a40979ffdba53",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/73139943e406802f2cff27aa474c24da78902a8a/publications/acr/bas-relief.pdf",
+      "record": "/scarlett/records/deposit/8287fb70c4cb67f3b7f9ea6b0ac8146f1a6081767667de9ba75a40979ffdba53/",
+      "current": false,
+      "productVersion": "v1.0.0",
+      "sourceCommit": "73139943e406802f2cff27aa474c24da78902a8a"
+    },
+    {
+      "issue": "Scarlett",
+      "family": "Scarlett",
+      "treatment": "Colour",
+      "bytes": 16243256,
+      "sha256": "00dfceb21635bcef4c2f324663a2184b1b2ff31b8fc1da07fce8de1930154b66",
       "pdf": "/scarlett/publications/scarlett/colour.pdf",
       "record": "/scarlett/records/scarlett/",
       "current": true
@@ -659,8 +705,8 @@
       "issue": "Scarlett",
       "family": "Scarlett",
       "treatment": "Bas-relief",
-      "bytes": 7639398,
-      "sha256": "60b866d7df89c547109123d6efcd98ff56aa862d3b3a48c78e1288bca6b6f6dd",
+      "bytes": 7649759,
+      "sha256": "29beb72efbc0507734c60a8346583227e0e2471d0eeb779e8cfe901eaf7429bc",
       "pdf": "/scarlett/publications/scarlett/bas-relief.pdf",
       "record": "/scarlett/records/scarlett/",
       "current": true
@@ -669,8 +715,8 @@
       "issue": "ACR",
       "family": "ACR",
       "treatment": "Red and white",
-      "bytes": 250955,
-      "sha256": "93bf73309b1bf4164dd6634b53c4beccd1d6d688bbabc656e81a030bbfcdbfaf",
+      "bytes": 251884,
+      "sha256": "61d28fbf8f3505e2a3eb30137ba2fb5558261e07db1d9453ad7cb9a8b070578f",
       "pdf": "/scarlett/publications/acr/red-and-white.pdf",
       "record": "/scarlett/records/acr/",
       "current": true,
@@ -680,12 +726,126 @@
       "issue": "ACR",
       "family": "ACR",
       "treatment": "Bas-relief",
-      "bytes": 371304,
-      "sha256": "8287fb70c4cb67f3b7f9ea6b0ac8146f1a6081767667de9ba75a40979ffdba53",
+      "bytes": 372234,
+      "sha256": "68e781e6e23cf28b619e570119ffde503a6d0132ed4c756060ad7237c394e305",
       "pdf": "/scarlett/publications/acr/bas-relief.pdf",
       "record": "/scarlett/records/acr/",
       "current": true,
       "productVersion": "v1.0.0"
+    }
+  ],
+  "companions": [
+    {
+      "title": "Scarlett Core specification",
+      "bytes": 74438,
+      "sha256": "6d66a1b65af4ff25c23b366531352175542fcfcd718d123943d02c40eb3ad6b3",
+      "record": "/scarlett/publications/scarlett/modules/core/specification/",
+      "pdf": "/scarlett/publications/scarlett/modules/core/specification/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
+    },
+    {
+      "title": "Scarlett Science overview",
+      "bytes": 58998,
+      "sha256": "cfe231ac9cc3f440382972b3bcdfd25c0457e72c62ad07eadefae6da6a99a1a8",
+      "record": "/scarlett/publications/scarlett/modules/science/overview/",
+      "pdf": "/scarlett/publications/scarlett/modules/science/overview/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
+    },
+    {
+      "title": "Scarlett Science specification",
+      "bytes": 67323,
+      "sha256": "6e13caa6323ae86955b5042f9eaf47360163b2714a8bdbdff80a145142cfdcea",
+      "record": "/scarlett/publications/scarlett/modules/science/specification/",
+      "pdf": "/scarlett/publications/scarlett/modules/science/specification/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
+    },
+    {
+      "title": "Scarlett Mathematics overview",
+      "bytes": 52781,
+      "sha256": "d9ce62118cbe9b0e26a0f8e53a4d392346388ccb42b32e4147f605ad903bcc75",
+      "record": "/scarlett/publications/scarlett/modules/mathematics/overview/",
+      "pdf": "/scarlett/publications/scarlett/modules/mathematics/overview/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
+    },
+    {
+      "title": "Scarlett Mathematics specification",
+      "bytes": 67840,
+      "sha256": "6367d3a152467bb07b4f3bd940927ab1595cc0d66ad58a357581743266e3c323",
+      "record": "/scarlett/publications/scarlett/modules/mathematics/specification/",
+      "pdf": "/scarlett/publications/scarlett/modules/mathematics/specification/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
+    },
+    {
+      "title": "Scarlett Engineering overview",
+      "bytes": 53656,
+      "sha256": "709a0295403c228afbecee20fc2e7ca466a7ae91e9a818195c7a90313437f6cc",
+      "record": "/scarlett/publications/scarlett/modules/engineering/overview/",
+      "pdf": "/scarlett/publications/scarlett/modules/engineering/overview/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
+    },
+    {
+      "title": "Scarlett Engineering specification",
+      "bytes": 68010,
+      "sha256": "e817807516e62e48d80470071153ffca0c1a22da3a4586dd8aacf23a9c979080",
+      "record": "/scarlett/publications/scarlett/modules/engineering/specification/",
+      "pdf": "/scarlett/publications/scarlett/modules/engineering/specification/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
+    },
+    {
+      "title": "Scarlett Statistics overview",
+      "bytes": 52898,
+      "sha256": "474b98dc8918a34e7e76499e2cc0b1a5dc3f1968458743779e3e954bb3aef93a",
+      "record": "/scarlett/publications/scarlett/modules/statistics/overview/",
+      "pdf": "/scarlett/publications/scarlett/modules/statistics/overview/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
+    },
+    {
+      "title": "Scarlett Statistics specification",
+      "bytes": 68251,
+      "sha256": "eca8fd833407c7bdac81c16d8c33dc0e44f0052afcf8ed90f0d1cbb767f369b2",
+      "record": "/scarlett/publications/scarlett/modules/statistics/specification/",
+      "pdf": "/scarlett/publications/scarlett/modules/statistics/specification/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
+    },
+    {
+      "title": "Scarlett Quality Assurance overview",
+      "bytes": 53947,
+      "sha256": "95ec6d33d357686a0a5494832935c80765236abb3a053a999e47154c2df16452",
+      "record": "/scarlett/publications/scarlett/modules/quality-assurance/overview/",
+      "pdf": "/scarlett/publications/scarlett/modules/quality-assurance/overview/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
+    },
+    {
+      "title": "Scarlett Quality Assurance specification",
+      "bytes": 67760,
+      "sha256": "b02480cfe80558d7d021459366e2c4d242da60ff8ff0bc688380605e06bb6e07",
+      "record": "/scarlett/publications/scarlett/modules/quality-assurance/specification/",
+      "pdf": "/scarlett/publications/scarlett/modules/quality-assurance/specification/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
+    },
+    {
+      "title": "Scarlett Cryptography overview",
+      "bytes": 57620,
+      "sha256": "e08ae620c9589de67edcb2c53cc2f436a5ba2f36aaecdd14c62c4888707858d8",
+      "record": "/scarlett/publications/scarlett/modules/cryptography/overview/",
+      "pdf": "/scarlett/publications/scarlett/modules/cryptography/overview/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
+    },
+    {
+      "title": "Scarlett Cryptography specification",
+      "bytes": 72819,
+      "sha256": "d0f02b2b729b48621d3851aa81997cb6ce9f350e828292da3ccbf7b8d355491b",
+      "record": "/scarlett/publications/scarlett/modules/cryptography/specification/",
+      "pdf": "/scarlett/publications/scarlett/modules/cryptography/specification/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
+    },
+    {
+      "title": "ACR Protocol v1.0.0 implementation specification",
+      "bytes": 104095,
+      "sha256": "5720683a392447f1a01c0939cbd2aa6a14a08c8d43504a7e06608151b7c985e8",
+      "record": "/scarlett/publications/acr/specification/",
+      "pdf": "/scarlett/publications/acr/specification/document.pdf",
+      "notices": "/scarlett/corrections/#companions"
     }
   ]
 }
