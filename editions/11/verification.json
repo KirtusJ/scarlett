@@ -1173,5 +1173,28 @@
       "remote_requests": 0
     }
   ],
-  "original_record": "https://github.com/KirtusJ/scarlett/blob/12ea590740f6fa9c3076c7f970d0cef3754a2e08/editions/11/verification.json"
+  "original_record": "https://github.com/KirtusJ/scarlett/blob/12ea590740f6fa9c3076c7f970d0cef3754a2e08/editions/11/verification.json",
+  "acr_pdf_provenance": {
+    "record": "/scarlett/records/acr-ov-11/#portal-copies",
+    "original_files": [
+      {
+        "url": "https://raw.githubusercontent.com/KirtusJ/scarlett/12ea590740f6fa9c3076c7f970d0cef3754a2e08/editions/11/acr-relief.pdf",
+        "sha256": "29e8c80c65a435a46bc13bcb6c641b99bd264e00cd583dc5697209ced1ceb612"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KirtusJ/scarlett/12ea590740f6fa9c3076c7f970d0cef3754a2e08/editions/11/acr.pdf",
+        "sha256": "8c61eb314788ba4930b2ce1497c7517a66f407a31f772434733679d71c0f21a0"
+      }
+    ],
+    "portal_copies": [
+      {
+        "url": "/scarlett/editions/11/acr-relief.pdf",
+        "sha256": "f4a3f366f7b0f07346f29c74168113989c9ddea58c1c0e4f4e08fc4eae1de233"
+      },
+      {
+        "url": "/scarlett/editions/11/acr.pdf",
+        "sha256": "a02dde21ea42961e77ccf5423c346ed6ba5194670f896cfc01b50d55325a5426"
+      }
+    ]
+  }
 }

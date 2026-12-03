@@ -307,5 +307,28 @@
       "sha256": "2c910aeb93c356e2ef27f01bcce421ad1f92bff160b67322ab8366a28fb239d5",
       "bytes": 226746
     }
-  ]
+  ],
+  "acr_pdf_provenance": {
+    "record": "/scarlett/records/acr-ov-12/#portal-copies",
+    "original_files": [
+      {
+        "url": "https://raw.githubusercontent.com/KirtusJ/scarlett/12ea590740f6fa9c3076c7f970d0cef3754a2e08/editions/12/acr-relief.pdf",
+        "sha256": "a01ab5c867f04a8f7977f86da83ce7218d4939d2045198603d06bdfcf1fcc314"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KirtusJ/scarlett/12ea590740f6fa9c3076c7f970d0cef3754a2e08/editions/12/acr.pdf",
+        "sha256": "2c910aeb93c356e2ef27f01bcce421ad1f92bff160b67322ab8366a28fb239d5"
+      }
+    ],
+    "portal_copies": [
+      {
+        "url": "/scarlett/editions/12/acr-relief.pdf",
+        "sha256": "fedab4d58e8f6d2f0ac49cb0c357351c3173ee6fb2f329dbbdc8aec9ac2e661a"
+      },
+      {
+        "url": "/scarlett/editions/12/acr.pdf",
+        "sha256": "7b58643593c2924116ae38c400b92b6a0c105595474f01e22f18f06e6c32e3d0"
+      }
+    ]
+  }
 }

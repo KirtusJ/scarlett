@@ -2303,5 +2303,28 @@
     "hex": "#A41E11"
   },
   "original_record": "https://github.com/KirtusJ/scarlett/blob/12ea590740f6fa9c3076c7f970d0cef3754a2e08/editions/05/acr-verification.json",
-  "source_locator_note": "The on-screen source address points to the identical governing text in the protocol repository. The original observation and its recorded locators are retained in the linked deposit."
+  "source_locator_note": "The on-screen source address points to the identical governing text in the protocol repository. The original observation and its recorded locators are retained in the linked deposit.",
+  "acr_pdf_provenance": {
+    "record": "/scarlett/records/acr-ov-05/#portal-copies",
+    "original_files": [
+      {
+        "url": "https://raw.githubusercontent.com/KirtusJ/scarlett/12ea590740f6fa9c3076c7f970d0cef3754a2e08/editions/05/acr-relief.pdf",
+        "sha256": "1d06390a8974b9b16d33ffadab919df06f5d4c4decb93f6a797a3d447bc8da64"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KirtusJ/scarlett/12ea590740f6fa9c3076c7f970d0cef3754a2e08/editions/05/acr.pdf",
+        "sha256": "310a5a8d093a292118e1f6baf17400e74ca3a67e0467b87c4d651784fdf2b7cf"
+      }
+    ],
+    "portal_copies": [
+      {
+        "url": "/scarlett/editions/05/acr-relief.pdf",
+        "sha256": "2a04be210ea8924ada67c86c2562efde43d00b2c1b7794b427d52cbd6b0c0af4"
+      },
+      {
+        "url": "/scarlett/editions/05/acr.pdf",
+        "sha256": "87a41900f119085d7f2424ac18ec5f6941fce525e98c41a8afd09a603fc1f2da"
+      }
+    ]
+  }
 }

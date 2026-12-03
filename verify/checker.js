@@ -62,6 +62,10 @@
         if (serial==='01' || serial==='02') {
           const pinned = /^https:\/\/github\.com\/KirtusJ\/([^/]+)\/blob\/([0-9a-f]{40})\/(.+)$/.exec(file.pdf)
           if (!pinned || pinned[1]!==repo || pinned[3]!=='editions/2026-12-03/'+serial+'/'+historicName) throw new Error('Invalid early PDF source')
+        } else if ('issuedSourceCommit' in file) {
+          if (isBrand || !/^[0-9a-f]{40}$/.test(file.issuedSourceCommit) ||
+              file.pdf!=='https://github.com/KirtusJ/scarlett/blob/'+file.issuedSourceCommit+'/editions/'+serial+'/'+historicName)
+            throw new Error('Invalid original deposit address')
         } else if (file.pdf!=='/scarlett/editions/'+serial+'/'+historicName) throw new Error('Invalid historical PDF source')
       }
       if (deposit) {
@@ -122,6 +126,23 @@
         hashes.add(row.sha256)
         files.push({...row, name: row.title})
       }
+    }
+    if ('archiveReaders' in raw) {
+      if (!Array.isArray(raw.archiveReaders)) throw new Error('Invalid archive reading copies')
+      const originals = new Map(raw.files.filter(row => row.issuedSourceCommit).map(row => [row.sha256, row]))
+      const hashes = new Set(files.map(row => row.sha256))
+      for (const copy of raw.archiveReaders) {
+        const original = copy && originals.get(copy.originalSha256)
+        if (!original || copy.current !== false || copy.issue !== original.issue || copy.family !== original.family ||
+            copy.treatment !== original.treatment || copy.record !== original.record + '#portal-copies' ||
+            copy.pdf !== '/scarlett/' + original.pdf.split('/' + original.issuedSourceCommit + '/')[1] ||
+            !Number.isSafeInteger(copy.bytes) || copy.bytes < 1 || !/^[0-9a-f]{64}$/.test(copy.sha256) || hashes.has(copy.sha256))
+          throw new Error('Invalid archive reading copy identity')
+        originals.delete(copy.originalSha256)
+        hashes.add(copy.sha256)
+        files.push({...copy, name: copy.issue + ' portal reading copy'})
+      }
+      if (originals.size) throw new Error('Missing archive reading copies')
     }
     return {files}
   }
