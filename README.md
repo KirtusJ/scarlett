@@ -1,14 +1,25 @@
 # SCARLETT
 
-[![Scarlett in profile, with a blue cheek and green feathers curving from her nape to her shoulder](branding/scarlett-colour.png)](https://kirtusj.github.io/scarlett/scarlett/)
+[![Scarlett in profile, with a blue cheek and layered green mantle feathers](branding/scarlett-colour.png)](https://kirtusj.github.io/scarlett/publications/scarlett/tiers/)
 
-Scarlett publishes proceedings, briefs and reports for the Debate Club and Scarlett OS. Core identifies the publication, credits contributors and records the office responsible for release. The specialist publications describe what evidence an editor needs for a particular claim.
+Scarlett provides editorial standards for organizations that publish technical reports, briefs and proceedings. Teams use Core to identify the work, attribute contributions, document release authority and give readers a reliable way to find corrections. Six specialist modules define the evidence required to support claims in their respective disciplines.
 
-## Scarlett publication catalogue
+## Scarlett Core publications by audience
+
+The Enterprise guides follow a controlled bulletin through release and distribution across two facilities. The Commercial guides examine the scope of a client’s acceptance, and the Personal guides follow an individual author’s evidence and correction record. Each pair applies the same five Core requirements.
+
+| Audience | Intended readers | Editorial overview | Acceptance requirements |
+| --- | --- | --- | --- |
+| **Personal** | Individual authors and editors. | [Core overview](https://kirtusj.github.io/scarlett/publications/scarlett/personal/overview/) | [Core specification](https://kirtusj.github.io/scarlett/publications/scarlett/personal/specification/) |
+| **Commercial** | Client teams, studios and publishing practices. | [Core overview](https://kirtusj.github.io/scarlett/publications/scarlett/commercial/overview/) | [Core specification](https://kirtusj.github.io/scarlett/publications/scarlett/commercial/specification/) |
+| **Enterprise** | Organizations coordinating several accountable offices. | [Core overview](https://kirtusj.github.io/scarlett/publications/scarlett/enterprise/overview/) | [Core specification](https://kirtusj.github.io/scarlett/publications/scarlett/enterprise/specification/) |
+
+## Specialist publications and their scope
+
+Each discipline provides one overview and one specification for every Scarlett audience. Optional applications may support a particular audience while preserving access to every Core function. The independent ACR protocol applies the same review method across all three tiers.
 
 | Module and subject | Overview | Specification |
 | --- | --- | --- |
-| **Core** · Publication identity, attribution and release | [Read the overview](https://kirtusj.github.io/scarlett/publications/scarlett/) | [Read the specification](https://kirtusj.github.io/scarlett/publications/scarlett/modules/core/specification/) |
 | **Science** · Observations and empirical interpretation | [Read the overview](https://kirtusj.github.io/scarlett/publications/scarlett/modules/science/overview/) | [Read the specification](https://kirtusj.github.io/scarlett/publications/scarlett/modules/science/specification/) |
 | **Mathematics** · Definitions, derivations and proof | [Read the overview](https://kirtusj.github.io/scarlett/publications/scarlett/modules/mathematics/overview/) | [Read the specification](https://kirtusj.github.io/scarlett/publications/scarlett/modules/mathematics/specification/) |
 | **Engineering** · Requirements and configuration-specific verification | [Read the overview](https://kirtusj.github.io/scarlett/publications/scarlett/modules/engineering/overview/) | [Read the specification](https://kirtusj.github.io/scarlett/publications/scarlett/modules/engineering/specification/) |
@@ -18,9 +29,9 @@ Scarlett publishes proceedings, briefs and reports for the Debate Club and Scarl
 
 The same printed references apply in colour and bas-relief. The module directory explains when a claim requires evidence from a second discipline. [Download the PDF collections](https://kirtusj.github.io/scarlett/publications/documents/#collections) · [Module scope and referrals](https://kirtusj.github.io/scarlett/design-system/modules/)
 
-## Editorial identity and artwork
+## Brand identity and publication assets
 
-Scarlett and Rodrick serve as President and Vice President. Kai, Scout and Taylor appear in the club roster. The design system supplies the officers’ portrait, the module artwork, the profile image and the LinkedIn banners. [Roster and officers’ portrait](https://kirtusj.github.io/scarlett/publications/scarlett/#SC-07) · [Module artwork and colour profiles](https://kirtusj.github.io/scarlett/design-system/module-covers/) · [Profile and banner assets](https://kirtusj.github.io/scarlett/design-system/identity/)
+The design system supplies the Scarlett wordmark, approved portraits, module colour profiles and print treatments. Its usage guidance covers both digital distribution and inspection of an office print. [Brand portal](https://kirtusj.github.io/scarlett/) · [Tier identity and usage](https://kirtusj.github.io/scarlett/design-system/scarlett-tiers/) · [Artwork and colour profiles](https://kirtusj.github.io/scarlett/design-system/module-covers/) · [Profile and banner assets](https://kirtusj.github.io/scarlett/design-system/identity/)
 
 ## Publication records and reference materials
 

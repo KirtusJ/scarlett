@@ -1,0 +1,16 @@
+{
+  "publication": "Scarlett Enterprise Core overview",
+  "audience": "Enterprise",
+  "files": [
+    {
+      "path": "colour.pdf",
+      "bytes": 16263370,
+      "sha256": "3fe4dcdaec701168d4b9e07bf81acf443e1b3312c6015ecdcbf1b40285ab67f0"
+    },
+    {
+      "path": "bas-relief.pdf",
+      "bytes": 7669904,
+      "sha256": "137d1a37ee14efd15597c9e8820e8c94f7122c827fb54ae478437427c0448dc4"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "publication": "Scarlett Commercial Core overview",
+  "audience": "Commercial",
+  "files": [
+    {
+      "path": "colour.pdf",
+      "bytes": 16262628,
+      "sha256": "d900ff9e2d2a26ec9a463113589eba0f462ac2d65794bf1ad6877889a4f3a9c3"
+    },
+    {
+      "path": "bas-relief.pdf",
+      "bytes": 7669186,
+      "sha256": "a5ca3bf6172a93f60371964c25071e7bba44dbbda772a5ea1c438bda1b924292"
+    }
+  ]
+}
