@@ -1,8 +1,14 @@
 # SCARLETT
 
-[![Scarlett in profile, with a blue cheek and layered green mantle feathers](branding/scarlett-colour.png)](https://kirtusj.github.io/scarlett/publications/scarlett/tiers/)
+[![Scarlett in profile, with a blue cheek and layered green mantle feathers](branding/library/scarlett-page-colour/high.png)](https://kirtusj.github.io/scarlett/scarlett/)
 
-Scarlett provides editorial standards for organizations that publish technical reports, briefs and proceedings. It relies on Adversarial Claim Review (ACR) to test the claims those publications carry. Scarlett Core identifies the work and its contributors, records who can authorize release and gives readers a route to corrections. [ACR protocol and governing references](https://github.com/KirtusJ/acr-protocol)
+Scarlett is a research, development and publishing organization. It conducts its own investigations, develops tools and publishes its findings. It also works with external research teams and publicists, and provides a publication platform for individuals and organizations.
+
+## Research, publishing and technical products
+
+The Scarlett brand encompasses the Core and six specialist modules, the operating-system work known as Scarlett OS / ACR OS, and publications issued under the Scarlett name. Core sets out the shared review method. The six specialist modules define what evidence a reviewer needs for a particular discipline. The operating system lets a reviewer inspect task and participant status in a review register and verify a saved snapshot. A Scarlett paper or report identifies its authors, evidence and release record.
+
+Scarlett uses Adversarial Claim Review (ACR) to examine claims in its research, development and publications. ACR can also be used independently. Within Scarlett, a review can draw on a specialist module when its commission calls for that discipline. [Organization and catalogue](https://kirtusj.github.io/scarlett/scarlett/) · [ACR protocol](https://github.com/KirtusJ/acr-protocol)
 
 ## Scarlett Brand and technical publications
 
@@ -46,3 +52,5 @@ The Scarlett printed references can be recovered from a loose sheet or from the 
 ## Repository copies of the publication library
 
 Each Core tier directory contains the overview and specification in colour and bas-relief. The specialist directories contain the common publications for each discipline. [Personal tier](publications/scarlett/personal) · [Commercial tier](publications/scarlett/commercial) · [Enterprise tier](publications/scarlett/enterprise) · [Specialist modules](publications/scarlett/modules)
+
+The artwork catalogue supplies high-resolution files and smaller previews, with separate compositions for LinkedIn personal profiles and organization Pages. [Artwork downloads](https://kirtusj.github.io/scarlett/design-system/identity/) · [Repository artwork catalogue](branding/library/README.md)
