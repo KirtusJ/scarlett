@@ -4,6 +4,10 @@ This specification applies to observational and experimental claims in Scarlett 
 
 This specification applies to observational and experimental claims in Scarlett publications. Scarlett Core supplies publication identity, credit, correction and release requirements. The Science contributor supplies the evidentiary connection between the question, the observations and the interpretation.
 
+**AI in this publication**
+
+For an AI-assisted interpretation, retain the original measurements and the conditions under which they were obtained. Recalculate each change and test the proposed explanation against the study design. In the two-sheet example, sheet identity changes with location, leaving the effect of either factor unresolved.
+
 ## The observation record and its provenance
 
 **SCI-01 — Question and unit.** State the question, the object or population examined and the period or conditions covered. Identify the unit that was observed. Several readings from one object remain readings from one object when describing how many independent objects were examined.

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kirtusj.github.io/scarlett/</loc>
@@ -81,4 +81,55 @@
   <url>
     <loc>https://kirtusj.github.io/scarlett/verify/</loc>
   </url>
-<url><loc>https://kirtusj.github.io/scarlett/publications/scarlett/tiers/</loc></url><url><loc>https://kirtusj.github.io/scarlett/design-system/scarlett-tiers/</loc></url><url><loc>https://kirtusj.github.io/scarlett/publications/scarlett/personal/overview/</loc></url><url><loc>https://kirtusj.github.io/scarlett/publications/scarlett/personal/specification/</loc></url><url><loc>https://kirtusj.github.io/scarlett/publications/scarlett/commercial/overview/</loc></url><url><loc>https://kirtusj.github.io/scarlett/publications/scarlett/commercial/specification/</loc></url><url><loc>https://kirtusj.github.io/scarlett/publications/scarlett/enterprise/overview/</loc></url><url><loc>https://kirtusj.github.io/scarlett/publications/scarlett/enterprise/specification/</loc></url></urlset>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/publications/scarlett/tiers/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/design-system/scarlett-tiers/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/publications/scarlett/personal/overview/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/publications/scarlett/personal/specification/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/publications/scarlett/commercial/overview/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/publications/scarlett/commercial/specification/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/publications/scarlett/enterprise/overview/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/publications/scarlett/enterprise/specification/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/design-system/sources/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/design-system/templates/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/publications/acr/evaluation/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/publications/scarlett/brand/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/scarlett/claim-review/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/scarlett/organization/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/scarlett/publishing/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/scarlett/research/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/scarlett/technology/</loc>
+  </url>
+</urlset>

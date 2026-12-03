@@ -4,6 +4,10 @@ Scarlett Engineering is for a report that compares an identified configuration w
 
 Scarlett Engineering is for a report that compares an identified configuration with a stated requirement. A measurement can support a conclusion about the item tested only if the reader can recover the configuration, test conditions and acceptance criterion. The editor uses this module when a different setting, drawing or build could change the conclusion.
 
+**AI in this publication**
+
+An AI assistant can compare the printed length of a reference line with the tolerance in PR-14. The reviewer first matches the result to the artwork, printer profile and settings used for that run. A change in scale requires evidence for the changed configuration.
+
 ## Print scaling and the acceptance interval
 
 In a fictional print-room trial, requirement PR-14 calls for a 100.0 mm reference line with an inclusive acceptance range from 99.5 to 100.5 mm. Run E1 used the original artwork, profile P, printer T and an actual-size setting. The recorded reading was 100.2 mm. Run E2 used the same artwork, profile and printer with a fit-to-page setting. The recorded reading was 97.0 mm. The trial applies its stated rule directly to the recorded values.

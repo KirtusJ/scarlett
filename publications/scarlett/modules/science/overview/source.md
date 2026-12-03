@@ -4,6 +4,10 @@ Use Scarlett Science when a publication asks what was observed, how the observat
 
 Use Scarlett Science when a publication asks what was observed, how the observation was obtained and which interpretation the evidence can sustain. An editor should be able to move from a sentence in the results to the specimen, observation and method that produced it. A scientist reviewing the passage should also be able to identify which explanation remains open.
 
+**AI in this publication**
+
+An AI assistant can calculate the changes for the window and interior test sheets and suggest possible causes. Checking the observation record shows that the sheets stayed at their assigned desks. The readings establish a difference, while the effect of light remains unresolved.
+
 ## From a research question to a reportable observation
 
 A fictional paper conservation desk asks whether two test sheets showed the same change in an instrument reading over an afternoon. It records one sheet at each of two desks. The readings below are illustrative instrument units. The sheets were never exchanged between desks, and the observation sheet contains no independent record of illumination or instrument drift.

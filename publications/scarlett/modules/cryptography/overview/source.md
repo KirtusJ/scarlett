@@ -4,6 +4,10 @@ Scarlett Cryptography helps an editor state exactly what a cryptographic check e
 
 Scarlett Cryptography helps an editor state exactly what a cryptographic check establishes about a publication. A reader comparing a saved file with the publisher’s reference needs to know which bytes were checked, where the reference came from and what conclusion follows from agreement. A statement about the identity or authority of a person requires separate evidence.
 
+**AI in this publication**
+
+An AI assistant can suggest comparing a downloaded file with its registered SHA-256 digest. Compute the digest on the actual bytes and obtain the expected value from the identified reference. A match answers the file-identity question. Publisher identity requires a separate basis.
+
 ## Following a saved file to its reference
 
 Consider an editor preparing a small test enclosure. Its entire contents are the three ASCII letters abc, with no trailing space or line ending. The editor registers its SHA-256 digest in a separately controlled publisher record. A colleague obtains that record through the publisher’s established channel and calculates the digest of the enclosure as received.
