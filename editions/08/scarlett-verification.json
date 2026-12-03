@@ -200,5 +200,28 @@
     "sha256": "e018a49a0bd5c25ecb681c567ec71b371624230c7db8e7ebd8f603e7b6ba287e",
     "public_studies": "/scarlett/design-system/08/graphic-review/scarlett-native-evidence.zip",
     "public_studies_sha256": "8cf6ef45fc93ff4c7dcac0f476fa6034bea1fc3c28621b0c0f283cd84e323874"
+  },
+  "scarlett_pdf_provenance": {
+    "record": "/scarlett/records/sc-br-08/#portal-copies",
+    "issued": [
+      {
+        "url": "https://github.com/KirtusJ/scarlett/blob/c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2/editions/08/scarlett.pdf",
+        "sha256": "b41a6523bed76ab1af445dc8894e91fde79084ab05238208eca0560a810eb056"
+      },
+      {
+        "url": "https://github.com/KirtusJ/scarlett/blob/c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2/editions/08/scarlett-relief.pdf",
+        "sha256": "fcc18baa38be4a5e2d8b12d160ee151d19dbc38af81b6c33cda9933af6ddbceb"
+      }
+    ],
+    "reading_copies": [
+      {
+        "url": "/scarlett/editions/08/scarlett.pdf",
+        "sha256": "26999028cc626984f3b6aaebb9a0cfa9d141f958b2ce5894babe99e20d3b6caf"
+      },
+      {
+        "url": "/scarlett/editions/08/scarlett-relief.pdf",
+        "sha256": "d205bc5497064a6bf7335fc1b0f39d0396303f25e2fb66cbe8ab4daf336fd6c9"
+      }
+    ]
   }
 }

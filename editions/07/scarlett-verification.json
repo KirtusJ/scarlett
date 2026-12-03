@@ -3524,5 +3524,28 @@
     "No independent assessor, enterprise-reader study, assistive-technology assessment, physical press proof or embossed sample was used.",
     "Digital grayscale evidence measures the rendering path and tonal separation. Copier and embossing outcomes require physical samples.",
     "This local receipt records external URI preservation. The public deployment is checked in its own release record."
-  ]
+  ],
+  "scarlett_pdf_provenance": {
+    "record": "/scarlett/records/sc-br-07/#portal-copies",
+    "issued": [
+      {
+        "url": "https://github.com/KirtusJ/scarlett/blob/c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2/editions/07/scarlett.pdf",
+        "sha256": "54d88c5b8ee877a7a7e7570faca6eda001d4ec1ebef33928ae11d7f63fe7c84d"
+      },
+      {
+        "url": "https://github.com/KirtusJ/scarlett/blob/c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2/editions/07/scarlett-relief.pdf",
+        "sha256": "1f9d86d6086d5eb782908703e6190f803fd7d6071bb015fa60a9db8b844217ef"
+      }
+    ],
+    "reading_copies": [
+      {
+        "url": "/scarlett/editions/07/scarlett.pdf",
+        "sha256": "1c599e54d17f5e1ccfb0a2fbc004513713a3884936445ba14f262e2b0aa7aae8"
+      },
+      {
+        "url": "/scarlett/editions/07/scarlett-relief.pdf",
+        "sha256": "b58a29b993b88fbaddcdf2b186cb9bb63972475e46b7455549a8a93369392b9b"
+      }
+    ]
+  }
 }

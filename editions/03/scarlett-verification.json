@@ -667,5 +667,28 @@
     "A digital grayscale render does not establish physical photocopy, press or embossing performance.",
     "The presence of PDF tags and destinations does not establish full accessibility conformance.",
     "The contents-link checks resolve local PDF destinations. External link annotations were checked for preservation in these PDFs."
-  ]
+  ],
+  "scarlett_pdf_provenance": {
+    "record": "/scarlett/records/sc-br-03/#portal-copies",
+    "issued": [
+      {
+        "url": "https://github.com/KirtusJ/scarlett/blob/c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2/editions/03/scarlett.pdf",
+        "sha256": "dc8e1ae1c52a496aecd3cc60d8a9b4c738c5fa07bbf6002e23256efab4382698"
+      },
+      {
+        "url": "https://github.com/KirtusJ/scarlett/blob/c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2/editions/03/scarlett-relief.pdf",
+        "sha256": "f0d8e32443e91d99e05570fae76c8f7af2a023d9ced3b730b0b99ffe753a4b9b"
+      }
+    ],
+    "reading_copies": [
+      {
+        "url": "/scarlett/editions/03/scarlett.pdf",
+        "sha256": "9433f79dec9426658c1dcdb5bc1244011482f23356a8313a57ea214210767f04"
+      },
+      {
+        "url": "/scarlett/editions/03/scarlett-relief.pdf",
+        "sha256": "9022f587d602368e2a0a191e50a4ea124ad42a953366745f096e68741ac81d04"
+      }
+    ]
+  }
 }

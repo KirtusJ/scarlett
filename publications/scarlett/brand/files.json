@@ -1,0 +1,17 @@
+{
+  "publication": "Scarlett Brand overview",
+  "files": [
+    {
+      "path": "colour.pdf",
+      "sha256": "896ae680592c0b8489e8575341d822ae6873b71d568206c66c18f6505d3d8693",
+      "bytes": 16104402,
+      "treatment": "Colour"
+    },
+    {
+      "path": "bas-relief.pdf",
+      "sha256": "7edf8a0efa25998518101958d0b9ea0aee935753a3d4af4e8535d50ce44dce0b",
+      "bytes": 7823751,
+      "treatment": "Bas-relief"
+    }
+  ]
+}

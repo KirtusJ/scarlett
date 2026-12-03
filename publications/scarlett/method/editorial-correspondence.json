@@ -1,0 +1,635 @@
+[
+  {
+    "reader": "/scarlett/publications/scarlett/personal/overview/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 155,
+    "retained_after_office_and_citation_name_substitution": 134,
+    "transferred_or_rewritten": [
+      {
+        "prior_section": "SC-03",
+        "prior_text_sha256": "d27750cf98de235ecbe7862e28b301d6342284b61b1329ff51e17091267102d0",
+        "destinations": [
+          "/scarlett/publications/scarlett/personal/overview/#SC-03",
+          "/scarlett/publications/scarlett/brand/#roster"
+        ]
+      },
+      {
+        "prior_section": "SC-03",
+        "prior_text_sha256": "92d41915b9b1ac8e533c7a9cdf0371aa709c9a2f13ce30a4258c40a558f64b40",
+        "destinations": [
+          "/scarlett/publications/scarlett/personal/overview/#SC-03",
+          "/scarlett/publications/scarlett/brand/#roster"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "e74b98b703d4aedf892a91e2b91ab1fbf119455cbfdd55490e8d4150e8a92204",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/personal/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "eb8f9ae25d8fc723816182685197f32e4ba48a3696958fcc56f7fb28112e0649",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/personal/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "9b03330cf68a5900435cdba8f1510de7eb64e937d52c1a9bea83cf4575a816db",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/personal/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "6420d3c1a2dc2dd9067d4a81a135e8c1748eba42519e2ac019abbc7e132254e2",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/personal/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "586a969fc582ddbc9c86e86802b99b319e1b2a031f96048140d87f15e61ecbdf",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/personal/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "cdf0bdb00c04566e78c4f9ef3de8edd75efdf452ae2f222ecaee5b4fb660e435",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/personal/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "3dbbb36db32a37e9e55a4e8d13ae335e807d9780732bf0a1e5928d6d49d5d7c2",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/personal/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "464699ee63b99336cc40659e0ead334d105ca885c6b9a0ae377a4939f7548d9e",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/personal/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "f2f3cd050459c93e67dda13c1bccabf0ad8db4fe9a28147e9d9fc31dd0e0b4c0",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/personal/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "4f1376bd3962fd5bac94708e6afd9d04fbfd6e8f1652d9ea5147133882bff12e",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/personal/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "3bf60b75543a6bdb7aa51dce15dc0383e5d306828810c0e57ebc8737f5f743a2",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/personal/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "5a670518306375086df46e0ae8aca87ac09bcd13ecc723d754be6f52af0e7a01",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/personal/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "9bb4bef212c52820d96e0ebda031cb7be22abfab529af2527f3938ab2e1ae398",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/personal/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "4561f2e1f2788b2c9419259ad767baf3751d6043c00e5694adcc4362671ef31c",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/personal/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "7fa738ac359becc3f1eea4da084d9cf639ac31a3b1f4779a5ea5908dbaac9493",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/personal/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-08",
+        "prior_text_sha256": "3d111e26cca18d2fa088ee1a0c17565f2964c371d900bf2b860fdb423dceef29",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#reproduction",
+          "/scarlett/publications/scarlett/brand/#officers-print"
+        ]
+      },
+      {
+        "prior_section": "SC-08",
+        "prior_text_sha256": "d4f5ed2a554a74d1e66732f9b86fcc9a4d3488d8f424aaa180d985e19a8e8510",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#reproduction",
+          "/scarlett/publications/scarlett/brand/#officers-print"
+        ]
+      },
+      {
+        "prior_section": "SC-08",
+        "prior_text_sha256": "d94d90f2729d80a2ac05372ccc0b02d955bc5affed81fb5e9f7149759cf8380d",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#reproduction",
+          "/scarlett/publications/scarlett/brand/#officers-print"
+        ]
+      },
+      {
+        "prior_section": "SC-11",
+        "prior_text_sha256": "da3c058e821e25adb471b3faa19b0481a5c27a0ea716de29782fe016f91de7b3",
+        "destinations": [
+          "/scarlett/publications/scarlett/personal/overview/#SC-11",
+          "/scarlett/publications/scarlett/brand/#module-identity"
+        ]
+      }
+    ]
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/personal/specification/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 14,
+    "retained_after_office_and_citation_name_substitution": 14,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/commercial/overview/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 155,
+    "retained_after_office_and_citation_name_substitution": 134,
+    "transferred_or_rewritten": [
+      {
+        "prior_section": "SC-03",
+        "prior_text_sha256": "d27750cf98de235ecbe7862e28b301d6342284b61b1329ff51e17091267102d0",
+        "destinations": [
+          "/scarlett/publications/scarlett/commercial/overview/#SC-03",
+          "/scarlett/publications/scarlett/brand/#roster"
+        ]
+      },
+      {
+        "prior_section": "SC-03",
+        "prior_text_sha256": "92d41915b9b1ac8e533c7a9cdf0371aa709c9a2f13ce30a4258c40a558f64b40",
+        "destinations": [
+          "/scarlett/publications/scarlett/commercial/overview/#SC-03",
+          "/scarlett/publications/scarlett/brand/#roster"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "e74b98b703d4aedf892a91e2b91ab1fbf119455cbfdd55490e8d4150e8a92204",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "eb8f9ae25d8fc723816182685197f32e4ba48a3696958fcc56f7fb28112e0649",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "9b03330cf68a5900435cdba8f1510de7eb64e937d52c1a9bea83cf4575a816db",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "6420d3c1a2dc2dd9067d4a81a135e8c1748eba42519e2ac019abbc7e132254e2",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "586a969fc582ddbc9c86e86802b99b319e1b2a031f96048140d87f15e61ecbdf",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "cdf0bdb00c04566e78c4f9ef3de8edd75efdf452ae2f222ecaee5b4fb660e435",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "3dbbb36db32a37e9e55a4e8d13ae335e807d9780732bf0a1e5928d6d49d5d7c2",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "464699ee63b99336cc40659e0ead334d105ca885c6b9a0ae377a4939f7548d9e",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "f2f3cd050459c93e67dda13c1bccabf0ad8db4fe9a28147e9d9fc31dd0e0b4c0",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "4f1376bd3962fd5bac94708e6afd9d04fbfd6e8f1652d9ea5147133882bff12e",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "3bf60b75543a6bdb7aa51dce15dc0383e5d306828810c0e57ebc8737f5f743a2",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "5a670518306375086df46e0ae8aca87ac09bcd13ecc723d754be6f52af0e7a01",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "9bb4bef212c52820d96e0ebda031cb7be22abfab529af2527f3938ab2e1ae398",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "4561f2e1f2788b2c9419259ad767baf3751d6043c00e5694adcc4362671ef31c",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "7fa738ac359becc3f1eea4da084d9cf639ac31a3b1f4779a5ea5908dbaac9493",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/commercial/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-08",
+        "prior_text_sha256": "3d111e26cca18d2fa088ee1a0c17565f2964c371d900bf2b860fdb423dceef29",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#reproduction",
+          "/scarlett/publications/scarlett/brand/#officers-print"
+        ]
+      },
+      {
+        "prior_section": "SC-08",
+        "prior_text_sha256": "d4f5ed2a554a74d1e66732f9b86fcc9a4d3488d8f424aaa180d985e19a8e8510",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#reproduction",
+          "/scarlett/publications/scarlett/brand/#officers-print"
+        ]
+      },
+      {
+        "prior_section": "SC-08",
+        "prior_text_sha256": "d94d90f2729d80a2ac05372ccc0b02d955bc5affed81fb5e9f7149759cf8380d",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#reproduction",
+          "/scarlett/publications/scarlett/brand/#officers-print"
+        ]
+      },
+      {
+        "prior_section": "SC-11",
+        "prior_text_sha256": "da3c058e821e25adb471b3faa19b0481a5c27a0ea716de29782fe016f91de7b3",
+        "destinations": [
+          "/scarlett/publications/scarlett/commercial/overview/#SC-11",
+          "/scarlett/publications/scarlett/brand/#module-identity"
+        ]
+      }
+    ]
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/commercial/specification/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 14,
+    "retained_after_office_and_citation_name_substitution": 14,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/enterprise/overview/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 155,
+    "retained_after_office_and_citation_name_substitution": 134,
+    "transferred_or_rewritten": [
+      {
+        "prior_section": "SC-03",
+        "prior_text_sha256": "d27750cf98de235ecbe7862e28b301d6342284b61b1329ff51e17091267102d0",
+        "destinations": [
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-03",
+          "/scarlett/publications/scarlett/brand/#roster"
+        ]
+      },
+      {
+        "prior_section": "SC-03",
+        "prior_text_sha256": "92d41915b9b1ac8e533c7a9cdf0371aa709c9a2f13ce30a4258c40a558f64b40",
+        "destinations": [
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-03",
+          "/scarlett/publications/scarlett/brand/#roster"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "e74b98b703d4aedf892a91e2b91ab1fbf119455cbfdd55490e8d4150e8a92204",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "eb8f9ae25d8fc723816182685197f32e4ba48a3696958fcc56f7fb28112e0649",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "9b03330cf68a5900435cdba8f1510de7eb64e937d52c1a9bea83cf4575a816db",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "6420d3c1a2dc2dd9067d4a81a135e8c1748eba42519e2ac019abbc7e132254e2",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "586a969fc582ddbc9c86e86802b99b319e1b2a031f96048140d87f15e61ecbdf",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-04",
+        "prior_text_sha256": "cdf0bdb00c04566e78c4f9ef3de8edd75efdf452ae2f222ecaee5b4fb660e435",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#officers-print",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-14"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "3dbbb36db32a37e9e55a4e8d13ae335e807d9780732bf0a1e5928d6d49d5d7c2",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "464699ee63b99336cc40659e0ead334d105ca885c6b9a0ae377a4939f7548d9e",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "f2f3cd050459c93e67dda13c1bccabf0ad8db4fe9a28147e9d9fc31dd0e0b4c0",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "4f1376bd3962fd5bac94708e6afd9d04fbfd6e8f1652d9ea5147133882bff12e",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "3bf60b75543a6bdb7aa51dce15dc0383e5d306828810c0e57ebc8737f5f743a2",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "5a670518306375086df46e0ae8aca87ac09bcd13ecc723d754be6f52af0e7a01",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "9bb4bef212c52820d96e0ebda031cb7be22abfab529af2527f3938ab2e1ae398",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "4561f2e1f2788b2c9419259ad767baf3751d6043c00e5694adcc4362671ef31c",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-07",
+        "prior_text_sha256": "7fa738ac359becc3f1eea4da084d9cf639ac31a3b1f4779a5ea5908dbaac9493",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#roster",
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-15"
+        ]
+      },
+      {
+        "prior_section": "SC-08",
+        "prior_text_sha256": "3d111e26cca18d2fa088ee1a0c17565f2964c371d900bf2b860fdb423dceef29",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#reproduction",
+          "/scarlett/publications/scarlett/brand/#officers-print"
+        ]
+      },
+      {
+        "prior_section": "SC-08",
+        "prior_text_sha256": "d4f5ed2a554a74d1e66732f9b86fcc9a4d3488d8f424aaa180d985e19a8e8510",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#reproduction",
+          "/scarlett/publications/scarlett/brand/#officers-print"
+        ]
+      },
+      {
+        "prior_section": "SC-08",
+        "prior_text_sha256": "d94d90f2729d80a2ac05372ccc0b02d955bc5affed81fb5e9f7149759cf8380d",
+        "destinations": [
+          "/scarlett/publications/scarlett/brand/#reproduction",
+          "/scarlett/publications/scarlett/brand/#officers-print"
+        ]
+      },
+      {
+        "prior_section": "SC-11",
+        "prior_text_sha256": "da3c058e821e25adb471b3faa19b0481a5c27a0ea716de29782fe016f91de7b3",
+        "destinations": [
+          "/scarlett/publications/scarlett/enterprise/overview/#SC-11",
+          "/scarlett/publications/scarlett/brand/#module-identity"
+        ]
+      }
+    ]
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/enterprise/specification/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 14,
+    "retained_after_office_and_citation_name_substitution": 14,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/modules/mathematics/overview/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 5,
+    "retained_after_office_and_citation_name_substitution": 5,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/modules/mathematics/specification/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 7,
+    "retained_after_office_and_citation_name_substitution": 7,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/modules/science/overview/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 17,
+    "retained_after_office_and_citation_name_substitution": 17,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/modules/science/specification/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 7,
+    "retained_after_office_and_citation_name_substitution": 7,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/modules/engineering/overview/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 5,
+    "retained_after_office_and_citation_name_substitution": 5,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/modules/engineering/specification/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 7,
+    "retained_after_office_and_citation_name_substitution": 7,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/modules/cryptography/overview/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 13,
+    "retained_after_office_and_citation_name_substitution": 13,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/modules/cryptography/specification/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 16,
+    "retained_after_office_and_citation_name_substitution": 16,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/modules/statistics/overview/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 5,
+    "retained_after_office_and_citation_name_substitution": 5,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/modules/statistics/specification/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 7,
+    "retained_after_office_and_citation_name_substitution": 7,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/modules/quality-assurance/overview/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 5,
+    "retained_after_office_and_citation_name_substitution": 5,
+    "transferred_or_rewritten": []
+  },
+  {
+    "reader": "/scarlett/publications/scarlett/modules/quality-assurance/specification/",
+    "prior_commit": "c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2",
+    "application_items_checked": 7,
+    "retained_after_office_and_citation_name_substitution": 7,
+    "transferred_or_rewritten": []
+  }
+]

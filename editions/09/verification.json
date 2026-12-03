@@ -566,5 +566,28 @@
         "sha256": "c513adfd28b688c7d1c7dbb7b0ad2e05100acad7c568306525879a93281e8003"
       }
     ]
+  },
+  "scarlett_pdf_provenance": {
+    "record": "/scarlett/records/sc-br-09/#portal-copies",
+    "issued": [
+      {
+        "url": "https://github.com/KirtusJ/scarlett/blob/c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2/editions/09/scarlett.pdf",
+        "sha256": "323d47c17076da113bed28ce461eadda1aca1f19e517d475f46b6ec268e74911"
+      },
+      {
+        "url": "https://github.com/KirtusJ/scarlett/blob/c2d9ad43d3b9feaa1c1d2f03514ca447845ea7c2/editions/09/scarlett-relief.pdf",
+        "sha256": "43ba7834c878b3017d19f93844d5ea9cf6bec1a0a9036e71b9121a25a3d3d676"
+      }
+    ],
+    "reading_copies": [
+      {
+        "url": "/scarlett/editions/09/scarlett.pdf",
+        "sha256": "6ede23904c7d3fdeb9aa10b4cd470f8933126fb747fd1f44f309b029eaadfc84"
+      },
+      {
+        "url": "/scarlett/editions/09/scarlett-relief.pdf",
+        "sha256": "afee218172a4377398cc81d61006015b044ff010d2aea6466e7d6122b21018b8"
+      }
+    ]
   }
 }

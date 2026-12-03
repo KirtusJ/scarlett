@@ -4,5 +4,6 @@
     "Personal": "/scarlett/publications/scarlett/personal/overview/files.json",
     "Commercial": "/scarlett/publications/scarlett/commercial/overview/files.json",
     "Enterprise": "/scarlett/publications/scarlett/enterprise/overview/files.json"
-  }
+  },
+  "brand": "/scarlett/publications/scarlett/brand/files.json"
 }

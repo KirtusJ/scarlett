@@ -63,7 +63,7 @@
           const pinned = /^https:\/\/github\.com\/KirtusJ\/([^/]+)\/blob\/([0-9a-f]{40})\/(.+)$/.exec(file.pdf)
           if (!pinned || pinned[1]!==repo || pinned[3]!=='editions/2026-12-03/'+serial+'/'+historicName) throw new Error('Invalid early PDF source')
         } else if ('issuedSourceCommit' in file) {
-          if (isBrand || !/^[0-9a-f]{40}$/.test(file.issuedSourceCommit) ||
+          if (!/^[0-9a-f]{40}$/.test(file.issuedSourceCommit) ||
               file.pdf!=='https://github.com/KirtusJ/scarlett/blob/'+file.issuedSourceCommit+'/editions/'+serial+'/'+historicName)
             throw new Error('Invalid original deposit address')
         } else if (file.pdf!=='/scarlett/editions/'+serial+'/'+historicName) throw new Error('Invalid historical PDF source')
@@ -120,7 +120,7 @@
           throw new Error('Invalid deposited Core publication')
         }
         const path = 'publications/scarlett/' + row.tier.toLowerCase() + '/' + row.role + '/' + row.treatment.toLowerCase() + '.pdf'
-        if (row.title !== 'Scarlett ' + row.tier + ' Core ' + row.role ||
+        if (!['Scarlett ' + row.tier + ' Core ' + row.role, 'Scarlett Core ' + row.role + ' · ' + row.tier + ' tier'].includes(row.title) ||
             row.pdf !== 'https://github.com/KirtusJ/scarlett/blob/' + row.sourceCommit + '/' + path ||
             row.record !== '/scarlett/records/deposit/' + row.sha256 + '/') throw new Error('Invalid Core deposit address')
         hashes.add(row.sha256)
@@ -143,6 +143,17 @@
         files.push({...copy, name: copy.issue + ' portal reading copy'})
       }
       if (originals.size) throw new Error('Missing archive reading copies')
+    }
+    if ('brandGuides' in raw) {
+      if (!Array.isArray(raw.brandGuides) || raw.brandGuides.length !== 2) throw new Error('Invalid Brand register')
+      const expected = new Set(['Colour','Bas-relief'])
+      for (const row of raw.brandGuides) {
+        if (!row || !expected.delete(row.treatment) || row.current !== true || row.title !== 'Scarlett Brand overview' ||
+            row.record !== '/scarlett/publications/scarlett/brand/' || row.pdf !== row.record + row.treatment.toLowerCase() + '.pdf' ||
+            !Number.isSafeInteger(row.bytes) || row.bytes < 1 || !/^[0-9a-f]{64}$/.test(row.sha256) ||
+            files.some(item => item.sha256 === row.sha256)) throw new Error('Invalid Brand guide')
+        files.push({...row, name:row.title})
+      }
     }
     return {files}
   }
