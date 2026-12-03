@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sources for the publications and design system · Scarlett and ACR</title>
+<meta name="description" content="Inspect the sources behind the Scarlett and ACR guides, see precisely where they apply, and return to the passage that cites them.">
+<style>:root{font-family:Arial,Helvetica,sans-serif;color:#171719;background:#fff;font-size:100%;line-height:1.58;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0}
+header,main{width:min(100% - 2rem,58rem);margin-inline:auto}
+header{padding-block:1rem;border-bottom:1px solid #b5b5b5;font-size:.95rem}
+a{color:#252831;text-decoration:underline;text-decoration-thickness:.085em;text-underline-offset:.19em;overflow-wrap:anywhere}
+a:hover{color:#191919;text-decoration-thickness:.15em}
+:focus-visible{outline:3px solid #5b4297;outline-offset:3px}
+.skip{display:inline-block;margin-left:max(1rem,calc((100% - 58rem)/2));padding-block:.45rem;font-size:.9rem}
+header nav span{padding:0 .45rem;color:#666}
+main{padding-block:clamp(1.75rem,5vw,4rem) 2rem}
+#content:focus{outline:none}
+h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(2.7rem,6.2vw,5.4rem);line-height:1.02;margin:0 0 .8rem}
+h2{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.1;margin:0 0 .5rem}
+h3{font-size:clamp(1.23rem,2vw,1.55rem);font-weight:650;letter-spacing:-.016em;line-height:1.25;margin:0 0 .4rem}
+p{max-width:72ch;margin:.65rem 0}
+.lead,.intro{max-width:62ch}
+.lead{font-size:clamp(1.1rem,1.6vw,1.3rem)}
+.contents{display:flex;gap:.15rem 1.3rem;flex-wrap:wrap;margin-top:1.65rem;border-block:1px solid #717171;padding:.65rem 0}
+.contents a,.shortcuts a{display:inline-block;padding:.1rem 0}
+.shortcuts{margin-top:.65rem;font-size:.93rem}
+section{padding-block-start:2.75rem}
+.intro{color:#3f4144;margin:0 0 1.25rem}
+article{border-top:1px solid #abaeb1;padding-block:1.1rem 1.15rem}
+.locator{margin:0 0 .8rem;font-size:.96rem}
+.limit{color:#35373a}
+.uses{font-size:.96rem;margin-bottom:0}
+.on-paper{display:none}
+footer{border-top:1px solid #5a5a5a;margin-top:.75rem;padding-top:1rem;color:#444;font-size:.94rem}
+article[id],h2[id],main[id]{scroll-margin-top:1rem}
+@media print{
+ @page{size:auto;margin:15mm 17mm}
+ :root{color:#000;font-size:10.5pt;line-height:1.32}
+ body{margin:0}
+ main{width:100%;padding:0}
+ header,.skip,.contents,.shortcuts,footer a[href="#content"]{display:none}
+ h1{font-size:26pt}
+ h2{font-size:19pt;break-after:avoid}
+ h3{font-size:13pt;break-after:avoid}
+ .lead,.intro{font-size:11pt}
+ section{padding-top:3mm}
+ .intro{break-after:avoid;margin:.3em 0 .5em}
+ article{padding:3mm 0;break-inside:avoid}
+ p,.lead,.intro{max-width:none}
+ article p{margin:.3em 0}
+ .locator,.uses,.limit{color:#000}
+ .locator{margin-bottom:.4em}
+ a{color:#000}
+ .on-paper{display:block;font-size:9pt;word-break:break-word}
+}
+</style></head><body>
+<a class="skip" href="#content">Skip to sources</a>
+<header><nav aria-label="Breadcrumb"><a href="/scarlett/">Publication library</a><span aria-hidden="true"> / </span><a href="/scarlett/design-system/">Design system</a></nav></header>
+<main id="content" tabindex="-1"><h1>Publication sources</h1>
+<p class="lead">Check the evidence behind a passage in Scarlett or ACR. Each entry opens the relevant source and links back to the guide or design decision that uses it.</p>
+<p class="on-paper">To open an entry from paper, visit <b>kirtusj.github.io/scarlett/design-system/sources/</b> and append the entry’s fragment.</p>
+<nav class="contents" aria-label="Source categories"><a href="#method">Governing specification</a><a href="#precedents">Design precedents</a><a href="#references">Technical references</a></nav>
+<nav class="shortcuts" aria-label="Common source lookups"><a href="#acr-core">Interpret a finding</a> · <a href="#text-quote-selector">Trace a quotation</a> · <a href="#faa-publications">Find the FAA guidance</a> · <a href="#acrobat-watermarks">Check watermark settings</a></nav>
+<section aria-labelledby="method"><h2 id="method">Governing specification</h2><p class="intro">Use the pinned ACR text to decide what a finding means.</p><article id="acr-core" aria-labelledby="acr-core-title">
+  <h3 id="acr-core-title">ACR Core Specification</h3>
+  <p class="locator"><a href="https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md#52-scoped-findings">§5.2, Scoped findings</a> · <a href="https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md#11-authority-of-this-document">§1.1 authority</a> · <a href="https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md#13-one-compact-working-record">§1.3 working record</a> · <a href="https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md#51-criterion-to-check-mapping">§5.1 criterion and check</a></p>
+  <p>Refutation requires checked contrary evidence that meets the original claim’s scope and refutation criterion. When required evidence is missing or inconclusive, the specification provides an unresolved finding.</p>
+  <p>For the catalogue crop claim, inspect which records were visible, then compare their asset and intended use to the commissioned question. Reassess the original wording if someone proposes a narrower claim.</p>
+  <p class="limit">The pinned Markdown specification governs adopted ACR work. Its examples and external source notes are informative. A guide or analogy cannot change a disposition.</p>
+  <p class="uses"><a href="/scarlett/publications/acr/#AC-08.2">ACR findings for a partial register</a> · <a href="/scarlett/publications/acr/#AC-07.1">ACR source authority</a></p>
+  <p class="on-paper">Source entry <b>#acr-core</b></p>
+</article></section><section aria-labelledby="precedents"><h2 id="precedents">Design precedents</h2><p class="intro">Compare the actual enterprise publications and component guides behind specific layout decisions.</p><article id="ibm-report" aria-labelledby="ibm-report-title">
+  <h3 id="ibm-report-title">IBM annual report</h3>
+  <p class="locator"><a href="https://www.ibm.com/annualreport/assets/past-reports/2022-ibm-annual-report.pdf#page=1">2022 Annual Report, PDF page 1</a></p>
+  <p>Three rising arrows in pale blue cross a white field. The striped IBM mark and the report title sit together near the foot, apart from the short line of display text above.</p>
+  <p>Separate the expressive cover artwork from the publication name. A reader should still be able to identify a saved cover from its type.</p>
+  <p class="limit">This particular report shows one editorial choice. Its use of space gives no assurance about the legibility of a different design on office paper.</p>
+  <p class="uses"><a href="/scarlett/publications/scarlett/#SC-08.1">Scarlett’s two cover precedents</a></p>
+  <p class="on-paper">Source entry <b>#ibm-report</b></p>
+</article><article id="jnj-filing" aria-labelledby="jnj-filing-title">
+  <h3 id="jnj-filing-title">Johnson &amp; Johnson annual filing</h3>
+  <p class="locator"><a href="https://s203.q4cdn.com/636242992/files/doc_financials/2024/q4/Form-10-K-2024-as-filed-13Feb2025.pdf#page=1">As-filed Form 10-K for the year ended 29 December 2024, PDF page 1</a></p>
+  <p>The form title and reporting period appear above the registrant’s red name. Black rules, field labels and a securities table organise a dense white first page.</p>
+  <p>Keep issuer, document purpose and identifying details readable together. In a guide, a short identification block can do that work.</p>
+  <p class="limit">The first page serves a securities filing. Its disclosure fields belong to that filing and supply no requirements for the guides.</p>
+  <p class="uses"><a href="/scarlett/publications/scarlett/#SC-08.1">Scarlett’s two cover precedents</a></p>
+  <p class="on-paper">Source entry <b>#jnj-filing</b></p>
+</article><article id="ibm-carbon-tables" aria-labelledby="ibm-carbon-tables-title">
+  <h3 id="ibm-carbon-tables-title">IBM Carbon data tables</h3>
+  <p class="locator"><a href="https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines#when-to-use">Data table guidelines, When to use</a></p>
+  <p>Carbon uses columns and rows for information that people need to scan or compare, and documents additional interaction patterns separately.</p>
+  <p>Align the same attributes across evidence rows so readers can compare the asset, use and recorded check. Give each column a meaningful heading.</p>
+  <p class="limit">A static evidence table needs no sorting control merely because Carbon offers one. Check the actual data and narrow-screen reading order.</p>
+  <p class="uses"><a href="/scarlett/design-system/#access">Accessible evidence tables</a></p>
+  <p class="on-paper">Source entry <b>#ibm-carbon-tables</b></p>
+</article><article id="visa-design" aria-labelledby="visa-design-title">
+  <h3 id="visa-design-title">Visa Product Design System</h3>
+  <p class="locator"><a href="https://design.visa.com/components/table/">Components, Table</a></p>
+  <p>Visa identifies its table component as a fixed grid that arranges information in rows and columns.</p>
+  <p>Keep comparable facts in consistent fields. Put narrative limits in prose where a reader can follow a full sentence.</p>
+  <p class="limit">This is an independent payments-sector example. It does not establish a rule shared by every enterprise or verify this portal’s accessibility.</p>
+  <p class="uses"><a href="/scarlett/design-system/#access">Design references for reading and navigation</a></p>
+  <p class="on-paper">Source entry <b>#visa-design</b></p>
+</article><article id="carbon-forms" aria-labelledby="carbon-forms-title">
+  <h3 id="carbon-forms-title">IBM Carbon form labels</h3>
+  <p class="locator"><a href="https://www.carbondesignsystem.com/building-blocks/core/components/form/guidelines#labels">Form guidelines, Labels</a></p>
+  <p>The guidance gives a field its own label and treats helper text and placeholders as separate elements.</p>
+  <p>Keep the printer, scale and stock labels visible while someone records observations. Put a hint beside the field when the expected detail could be ambiguous.</p>
+  <p class="limit">The design guidance cannot determine whether a recorded setting is the one the printer actually used.</p>
+  <p class="uses"><a href="/scarlett/design-system/print-proof/#settings">Office proof settings</a></p>
+  <p class="on-paper">Source entry <b>#carbon-forms</b></p>
+</article><article id="red-hat" aria-labelledby="red-hat-title">
+  <h3 id="red-hat-title">Red Hat product identities</h3>
+  <p class="locator"><a href="https://www.redhat.com/en/about/brand/standards/product-logos">Product logos, Product logos versus technology icons</a></p>
+  <p>Red Hat distinguishes the identity of an enterprise product from an icon for a technology. The examples keep an identifiable parent mark in the product logo.</p>
+  <p>Keep Scarlett legible alongside each module’s subject name so the relationship survives a cropped directory view.</p>
+  <p class="limit">Scarlett’s modules identify editorial subjects. Red Hat’s marks and product naming rules belong to Red Hat.</p>
+  <p class="uses"><a href="/scarlett/design-system/modules/#core">Scarlett module directory</a></p>
+  <p class="on-paper">Source entry <b>#red-hat</b></p>
+</article></section><section aria-labelledby="references"><h2 id="references">Technical references</h2><p class="intro">Follow a claim about quotations, assessment, printing, accessibility or contributor records to the relevant passage.</p><article id="text-quote-selector" aria-labelledby="text-quote-selector-title">
+  <h3 id="text-quote-selector-title">W3C Web Annotation Data Model</h3>
+  <p class="locator"><a href="https://www.w3.org/TR/annotation-model/#text-quote-selector">§4.2.4, Text Quote Selector</a></p>
+  <p>The selector records the exact passage. Optional text immediately before or after it helps distinguish repeated wording.</p>
+  <p>Give a reader enough context to find the words in C17. Then inspect the asset identifier and the stated use beside the quotation.</p>
+  <p class="limit">A match locates text. Identical wording can recur, and a correct match alone cannot show that C17 covers the catalogue crop.</p>
+  <p class="uses"><a href="/scarlett/publications/scarlett/#sc-citation-scope">Scarlett’s quotation example</a> · <a href="/scarlett/publications/acr/#acr-citation-scope">ACR’s source comparison</a></p>
+  <p class="on-paper">Source entry <b>#text-quote-selector</b></p>
+</article><article id="quotation-provenance" aria-labelledby="quotation-provenance-title">
+  <h3 id="quotation-provenance-title">W3C PROV-O</h3>
+  <p class="locator"><a href="https://www.w3.org/TR/prov-o/#wasQuotedFrom">Property 25, prov:wasQuotedFrom</a></p>
+  <p>This property relates a quotation to an earlier entity from which it derives. Its examples identify both ends of that relationship.</p>
+  <p>Record which source a quoted extract came from. Pair that relationship with a selector or page locator so a second reader can find the actual passage.</p>
+  <p class="limit">The relationship alone gives neither a text position nor an independent check of the earlier source’s accuracy.</p>
+  <p class="uses"><a href="/scarlett/publications/scarlett/#sc-citation-scope">Scarlett’s quotation example</a> · <a href="/scarlett/publications/acr/#acr-citation-scope">ACR’s source comparison</a></p>
+  <p class="on-paper">Source entry <b>#quotation-provenance</b></p>
+</article><article id="nist-assessment" aria-labelledby="nist-assessment-title">
+  <h3 id="nist-assessment-title">NIST assessment procedures</h3>
+  <p class="locator"><a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53Ar5.pdf#page=22">SP 800-53A Rev. 5, §2.4, printed page 11 (PDF page 22)</a> · <a href="https://csrc.nist.gov/Pubs/sp/800/53/a/r5/final">NIST publication and updates</a></p>
+  <p>An objective specifies what the assessor must determine about a control. Potential methods and objects identify how to gather evidence and what to inspect. Section 2.4.2 includes examination, interview and test.</p>
+  <p>Distinguish the catalogue claim from the act of inspecting the frozen register. Report the actual record and what the check established.</p>
+  <p class="limit">The January 2022 publication concerns security and privacy controls. The guide draws a procedural analogy. The fictional register has undergone no NIST control assessment.</p>
+  <p class="uses"><a href="/scarlett/publications/acr/#acr-citation-scope">ACR’s comparison with a control assessment</a></p>
+  <p class="on-paper">Source entry <b>#nist-assessment</b></p>
+</article><article id="acrobat-watermarks" aria-labelledby="acrobat-watermarks-title">
+  <h3 id="acrobat-watermarks-title">Adobe Acrobat watermarks</h3>
+  <p class="locator"><a href="https://helpx.adobe.com/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html">Add watermarks, Add Watermark dialog and appearance settings</a></p>
+  <p>Acrobat exposes placement, opacity and page range. A mark can be limited to selected pages and previewed before application.</p>
+  <p>Where a design uses a mark, keep it clear of evidence and the publication name. Inspect the actual exported pages before choosing its coverage.</p>
+  <p class="limit">An embedded graphic gives no approval or review status. The documented controls describe Acrobat’s capabilities and do not identify how these particular PDFs were produced.</p>
+  <p class="uses"><a href="/scarlett/publications/acr/#AC-07.4">ACR’s watermark guidance</a> · <a href="/scarlett/design-system/#covers">Design system cover treatments</a></p>
+  <p class="on-paper">Source entry <b>#acrobat-watermarks</b></p>
+</article><article id="faa-publications" aria-labelledby="faa-publications-title">
+  <h3 id="faa-publications-title">FAA maintenance human factors</h3>
+  <p class="locator"><a href="https://www.faa.gov/about/initiatives/maintenance_hf/FFP_Operator_Manual.pdf#page=23">Procedural Compliance in Aviation Maintenance, Technical Documentation, printed page 18 (PDF page 23)</a></p>
+  <p>The handbook describes documentation that can be confusing or incomplete, then recommends clear wording, usability checks in context and a route for technicians to report problems.</p>
+  <p>Give evidence rows concrete field labels and a visible corrections route. Test whether a reader can locate the relevant item in the conditions in which the guide will be used.</p>
+  <p class="limit">This is human-factors guidance. For an actual maintenance task, use the applicable current technical data and the organisation’s procedures. These publications provide editorial examples.</p>
+  <p class="uses"><a href="/scarlett/design-system/#access">Design system reading conditions</a></p>
+  <p class="on-paper">Source entry <b>#faa-publications</b></p>
+</article><article id="crossmark" aria-labelledby="crossmark-title">
+  <h3 id="crossmark-title">Crossref Crossmark</h3>
+  <p class="locator"><a href="https://www.crossref.org/services/crossmark/#how-crossmark-works">How Crossmark works</a></p>
+  <p>Participating publishers link the item to update information and keep that information current. Crossref notes that the presence of the service alone gives no guarantee.</p>
+  <p>Print a route to a maintained publication record so someone holding a saved copy can find a later correction.</p>
+  <p class="limit">The guides use their own records. No Crossmark deposit, registration or independent confirmation of a recipient’s replacement is claimed.</p>
+  <p class="uses"><a href="/scarlett/publications/scarlett/#SC-08.2">Scarlett’s source and update references</a> · <a href="/scarlett/design-system/#saved-copies">Checking saved publications</a></p>
+  <p class="on-paper">Source entry <b>#crossmark</b></p>
+</article><article id="acrobat-size" aria-labelledby="acrobat-size-title">
+  <h3 id="acrobat-size-title">Adobe Acrobat print scaling</h3>
+  <p class="locator"><a href="https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html">Adjust page size for printing, Page Sizing &amp; Handling</a></p>
+  <p>Fit scales to the printable area. Actual size preserves dimensions and can crop content outside the available area.</p>
+  <p>Write down the chosen setting and paper size before interpreting clipped type or missing edge detail.</p>
+  <p class="limit">The selected option cannot predict a particular device’s margins or toner response. Inspect the physical sheet.</p>
+  <p class="uses"><a href="/scarlett/design-system/print-proof/#settings">Record your printer and scale</a></p>
+  <p class="on-paper">Source entry <b>#acrobat-size</b></p>
+</article><article id="reader-print" aria-labelledby="reader-print-title">
+  <h3 id="reader-print-title">Adobe Reader print options</h3>
+  <p class="locator"><a href="https://helpx.adobe.com/reader/desktop/print-pdfs.html">Print PDFs, Print in black and white and Print at a different size</a></p>
+  <p>Reader provides a grayscale setting and separate controls for print scaling.</p>
+  <p>Record grayscale and scale as distinct settings. When checking neutral feather detail, note the tonal differences that survived on the paper.</p>
+  <p class="limit">A grayscale option cannot reproduce the stock, toner condition or viewing light of another printer.</p>
+  <p class="uses"><a href="/scarlett/design-system/print-proof/#observations">Office proof observations</a></p>
+  <p class="on-paper">Source entry <b>#reader-print</b></p>
+</article><article id="print-access" aria-labelledby="print-access-title">
+  <h3 id="print-access-title">UK Government accessible formats</h3>
+  <p class="locator"><a href="https://www.gov.uk/government/publications/inclusive-communication/accessible-communication-formats#maximising-accessibility-of-standard-formats">Accessible communication formats, §1.1, Maximising accessibility of standard formats</a></p>
+  <p>The guidance discusses clear print and a minimum type size of 12 points for standard publications. It also directs publishers to consider other formats.</p>
+  <p>Use a sheet in the intended lighting and record whether the smallest identifying text can be read. Offer the browser reader when enlargement or reflow helps.</p>
+  <p class="limit">A point size or one observation on paper cannot establish readability for every person.</p>
+  <p class="uses"><a href="/scarlett/design-system/print-proof/#observations">Record reading conditions and limitations</a></p>
+  <p class="on-paper">Source entry <b>#print-access</b></p>
+</article><article id="form-controls" aria-labelledby="form-controls-title">
+  <h3 id="form-controls-title">W3C WAI form labels</h3>
+  <p class="locator"><a href="https://www.w3.org/WAI/tutorials/forms/labels/#associating-labels-explicitly">Labeling Controls, Associating labels explicitly</a></p>
+  <p>The explicit labelling example associates a label’s for attribute with a control carrying the same id.</p>
+  <p>Give each proof-record input a persistent label so keyboard and screen-reader users can identify the field while entering a result.</p>
+  <p class="limit">An association identifies the control. Instructions, errors and keyboard operation still need separate checks.</p>
+  <p class="uses"><a href="/scarlett/design-system/print-proof/#file">Office proof record</a></p>
+  <p class="on-paper">Source entry <b>#form-controls</b></p>
+</article><article id="reflow" aria-labelledby="reflow-title">
+  <h3 id="reflow-title">W3C WAI reflow guidance</h3>
+  <p class="locator"><a href="https://www.w3.org/WAI/WCAG22/Understanding/reflow.html">Understanding WCAG 2.2, success criterion 1.4.10, Reflow</a></p>
+  <p>The explanation uses 320 CSS pixels for vertically scrolling content and describes exceptions for material that needs two dimensions to retain meaning.</p>
+  <p>Check ordinary prose at that width. If a table needs horizontal movement, contain it within the table so adjacent text still reflows.</p>
+  <p class="limit">A single viewport check addresses one aspect of reflow. It cannot establish full WCAG conformance.</p>
+  <p class="uses"><a href="/scarlett/design-system/#access">Design system accessibility</a></p>
+  <p class="on-paper">Source entry <b>#reflow</b></p>
+</article><article id="file-digest" aria-labelledby="file-digest-title">
+  <h3 id="file-digest-title">W3C Web Cryptography API</h3>
+  <p class="locator"><a href="https://www.w3.org/TR/2017/REC-WebCryptoAPI-20170126/#SubtleCrypto-method-digest">Recommendation of 26 January 2017, §14.3.5, digest</a></p>
+  <p>The method computes a digest from supplied bytes with the selected algorithm.</p>
+  <p>Compare the SHA-256 value of a local file with the value for a registered publication, irrespective of its filename.</p>
+  <p class="limit">The digest alone identifies neither a signer nor the reason for an unrecognised result. Trust in the published register is a separate question.</p>
+  <p class="uses"><a href="/scarlett/design-system/#saved-copies">Design system file identification</a></p>
+  <p class="on-paper">Source entry <b>#file-digest</b></p>
+</article><article id="signature-check" aria-labelledby="signature-check-title">
+  <h3 id="signature-check-title">Adobe Acrobat signature validation</h3>
+  <p class="locator"><a href="https://helpx.adobe.com/acrobat/desktop/e-sign-documents/manage-digital-signatures/validate-digital-sign.html">Validate digital signatures, Validate signatures</a></p>
+  <p>Acrobat lets a reader inspect the signature status, details of the signer’s certificate and the trust used during validation.</p>
+  <p>When a signature matters, inspect its validation details. A match against the guides’ file register answers only the question about file bytes.</p>
+  <p class="limit">The source describes a signed PDF. It supplies no certificate, signature or endorsement for these guides.</p>
+  <p class="uses"><a href="/scarlett/design-system/#saved-copies">Design system file identification</a></p>
+  <p class="on-paper">Source entry <b>#signature-check</b></p>
+</article><article id="credit-roles" aria-labelledby="credit-roles-title">
+  <h3 id="credit-roles-title">NISO CRediT implementation</h3>
+  <p class="locator"><a href="https://credit.niso.org/implementing-credit/">How to implement CRediT, role assignment</a></p>
+  <p>One contributor may hold more than one role, and a role may be shared. CRediT describes contributions and leaves authorship decisions separate.</p>
+  <p>State the actual work in a credit line. Give other contributors their own roles when the evidence supports them.</p>
+  <p class="limit">A research contribution vocabulary cannot establish permission for image use or who approved publication.</p>
+  <p class="uses"><a href="/scarlett/design-system/templates/#credit">Contributor credit template</a></p>
+  <p class="on-paper">Source entry <b>#credit-roles</b></p>
+</article><article id="crossref-roles" aria-labelledby="crossref-roles-title">
+  <h3 id="crossref-roles-title">Crossref contributor metadata</h3>
+  <p class="locator"><a href="https://www.crossref.org/documentation/schema-library/markup-guide-metadata-segments/contributors/#contributor-roles">Contributors, Contributor roles</a></p>
+  <p>The deposit schema distinguishes contributor roles such as author and editor and maps them to specific metadata values.</p>
+  <p>Preserve the distinction between the named person and their work when transferring credits from a brief to the publication.</p>
+  <p class="limit">Writing a role in an editorial brief creates no metadata deposit and does not prove the attribution is correct.</p>
+  <p class="uses"><a href="/scarlett/design-system/templates/#credit">Contributor credit template</a></p>
+  <p class="on-paper">Source entry <b>#crossref-roles</b></p>
+</article><article id="sqlite-count" aria-labelledby="sqlite-count-title">
+  <h3 id="sqlite-count-title">SQLite aggregate functions</h3>
+  <p class="locator"><a href="https://www.sqlite.org/lang_aggfunc.html#count">Built-in Aggregate Functions, count(X) and count(*)</a></p>
+  <p>The star form counts rows. The argument form excludes nulls, and DISTINCT removes repeated argument values before aggregation.</p>
+  <p>Filter the workshop export to check-ins, then count the distinct account identifiers. Two check-in rows for A17 contribute one account.</p>
+  <p class="limit">The query answers only the question supported by the supplied fields. The fictional export records attendance and gives no completion or approval evidence.</p>
+  <p class="uses"><a href="/scarlett/design-system/workshop/#count">Reproduce the workshop count</a></p>
+  <p class="on-paper">Source entry <b>#sqlite-count</b></p>
+</article></section>
+<footer><p>Checked on <time datetime="2026-12-03">3 December 2026</time>. The two corporate first pages and the FAA handbook page were visually inspected. Section names identify the passages read online. For a PDF, a printed page number may differ from the viewer’s page count.</p>
+<p><a href="/scarlett/corrections/">Find publication corrections</a> · <a href="#content">Return to source categories</a></p></footer></main></body></html>

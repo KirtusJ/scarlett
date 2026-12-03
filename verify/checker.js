@@ -28,6 +28,7 @@
     if (!raw || !Array.isArray(raw.files) || raw.files.length === 0) throw new Error('Invalid register')
     const legacy = typeof raw.edition === 'string' && editionId.test(raw.edition) && !('currentPublication' in raw)
     if (!legacy && raw.currentPublication !== 'Scarlett and Adversarial Claim Review') throw new Error('Invalid publication register')
+    const identities = new Set()
     const files = raw.files.map(file => {
       if (!file || !['Scarlett','ACR'].includes(file.family) ||
           !Number.isSafeInteger(file.bytes) || file.bytes < 1 ||
@@ -72,6 +73,9 @@
       if (deposit) allowed.push('/scarlett/records/deposit/'+file.sha256.toLowerCase()+'/')
       const record = allowed.find(url => file.record===url || file.record==='https://kirtusj.github.io'+url)
       if (!record) throw new Error('Invalid publication record')
+      const identity = deposit ? record : file.issue+'|'+file.treatment
+      if (identities.has(identity)) throw new Error('Duplicate publication record')
+      identities.add(identity)
       const name = file.productVersion ? 'ACR Protocol '+file.productVersion : file.family
       return {name, current, treatment:file.treatment, bytes:file.bytes, sha256:file.sha256.toLowerCase(), record}
     })
