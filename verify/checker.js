@@ -287,7 +287,7 @@
     item.append(notices)
   }
 
-  function showMatches(matches) {
+  function showMatches(matches, citation) {
     const plural = matches.length > 1
     const list = document.createElement('ul')
     for (const entry of matches) {
@@ -305,7 +305,11 @@
       appendNotices(li,entry.sha256)
       list.append(li)
     }
-    result.replaceChildren(element('h3',plural ? 'Exact match to several register entries' : 'Exact byte match'),list,
+    const target = citation ? document.getElementById('citation-result') : result
+    const heading = citation ? 'Publication record for the cited digest' : plural ? 'Exact match to several register entries' : 'Exact byte match'
+    target.replaceChildren(element('h3',heading))
+    if (citation) target.append(element('p','The recorded digest identifies the entries below. No PDF was examined in this lookup.'))
+    target.append(list,
       element('p','This status comes from the loaded register. Check the linked record for later notices.'))
   }
 
@@ -344,10 +348,6 @@
   }
 
   async function start() {
-    if (!window.isSecureContext || !window.crypto?.subtle || typeof Blob.prototype.arrayBuffer !== 'function') {
-      loadState.textContent = 'This browser cannot compute SHA-256 here. Use the printed copy lookup below.'
-      return
-    }
     loadState.textContent = 'Loading the public PDF register…'
     try {
       const response = await fetch('register.json', {
@@ -356,6 +356,32 @@
       if (!response.ok) throw new Error('Register unavailable')
       register = validate(await response.json())
       loadState.textContent = 'The public register is ready.'
+      const form = document.getElementById('citation-form')
+      const field = document.getElementById('citation-digest')
+      const answer = document.getElementById('citation-result')
+      form.addEventListener('submit',event => {
+        event.preventDefault()
+        const hash = field.value.trim().toLowerCase()
+        if (!/^[0-9a-f]{64}$/.test(hash)) {
+          field.setAttribute('aria-invalid','true')
+          answer.replaceChildren(element('p','Enter exactly 64 characters using digits 0–9 and letters A–F.'))
+          field.focus()
+          return
+        }
+        field.removeAttribute('aria-invalid')
+        const matches = register.files.filter(file => file.sha256 === hash)
+        if (matches.length) showMatches(matches,hash)
+        else answer.replaceChildren(element('p','The loaded register contains no entry for this digest. Check the complete value against the citation.'),link(historyUrl,'Browse publication records and notices'))
+      })
+      field.addEventListener('input',() => {
+        field.removeAttribute('aria-invalid')
+        answer.replaceChildren()
+      })
+      form.hidden = false
+      if (!window.isSecureContext || !window.crypto?.subtle || typeof Blob.prototype.arrayBuffer !== 'function') {
+        loadState.textContent = 'The register is ready. This browser can look up a recorded digest. File comparison requires local SHA-256 support.'
+        return
+      }
       input.addEventListener('change',checkSelection)
       clearButton.addEventListener('click',() => {
         input.value = ''

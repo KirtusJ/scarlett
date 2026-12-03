@@ -6,7 +6,7 @@
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
   <link rel="icon" href="data:,">
-  <title>Identify a saved PDF · Scarlett and ACR</title>
+  <title>Publication file and checksum lookup · Scarlett and ACR</title>
   <style>
     :root { color-scheme: light; font: 100%/1.55 "Segoe UI", Arial, sans-serif; color: #191b1b; background: white; }
     * { box-sizing: border-box; }
@@ -62,7 +62,7 @@
   <main class="wrap">
     <header>
       <p class="series">Scarlett and ACR publications<span> An exact match also identifies any indexed notices for the file or its catalogue record.</span></p>
-      <h1>Identify a saved PDF</h1>
+      <h1>Identify a publication from its PDF or checksum</h1>
       <p>Personal, Commercial and Enterprise each have a Scarlett Core overview and specification. All audiences use the same specialist publications and ACR protocol. <a href="/scarlett/publications/scarlett/tiers/">Scarlett Core publication directory</a></p><p class="intro">Select a Scarlett or ACR publication. The checker reads the file on this device and matches its contents with a publication record, including when the file has been renamed.</p></header>
     <section class="check" aria-labelledby="check">
       <h2 id="check" tabindex="-1">Check a file on this device</h2>
@@ -82,7 +82,7 @@
         <code id="digest"></code>
       </details>
     </section>
-    <section class="manual" aria-labelledby="printed">
+    <section class="check" aria-labelledby="citation"><h2 id="citation" tabindex="-1">Identify a PDF from a recorded checksum</h2><p id="citation-help">A citation or transfer record may include the SHA-256 digest of a PDF. Enter all 64 hexadecimal characters to find its publication record and notices. To test a file in your possession, use the file comparison above.</p><form id="citation-form" hidden><label for="citation-digest">Recorded SHA-256 digest</label><div class="file-tools"><input id="citation-digest" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="citation-help" style="min-width:0;max-width:100%;box-sizing:border-box;font-family:monospace"><button type="submit">Find publication record</button></div></form><div id="citation-result" class="result" role="status" aria-live="polite" aria-atomic="true"></div><noscript><p>Search for the complete digest in the <a href="/scarlett/verify/register.json">public register (JSON)</a>.</p></noscript></section><section class="manual" aria-labelledby="printed">
       <h2 id="printed">Look up a printed copy</h2>
       <p>Read the title, print treatment and any date on the cover or identification strip. Start with the <a href="/scarlett/corrections/">publication history and corrections</a>. Open the matching record to check its status and notices.</p>
       <p>If several records share a title and date, compare the printed passage or figure with the PDFs linked from those records. If several still fit, leave the copy unidentified. To confirm which record applies, <a href="#check">check the PDF used for printing</a> or ask the issuing office for its source record.</p>
