@@ -6,12 +6,12 @@
     "supplied_ae_image_sha256": "0651ec04f564fe91c17186f865b43c5172bac653984b37413f888c837070f0c3",
     "primary": "https://www.michaelrigley.com/work/ae-splash-screen/",
     "separations": "https://helpx.adobe.com/illustrator/desktop/manage-colors/learn-color-basics/preview-color-separations.html",
-    "observed": "The supplied After Effects splash places the live title on a quiet surface and concentrates detail toward the right. These original paths use that separation of attention; Adobe\u2019s separation-preview guidance informs the independent colour-space check."
+    "observed": "The supplied After Effects splash places the live title on a quiet surface and concentrates detail toward the right. These original paths use that separation of attention; Adobe’s separation-preview guidance informs the independent colour-space check."
   },
   "review_history": [
     "The issue 08 cover contained a single transverse crossing of similar width on all three rails. The archival input was separately sampled on its original rail centrelines.",
     "The rejected fine-timing trial placed three narrow cuts on each rounded track. All nine survived at 320 pixels, but the third track lost a mark at 160 pixels in the standard copy test and the groups merged in the darker test.",
-    "The selected study uses one progressively wider cut per track. The input contained all three registered shapes. A keyboard edit in the PCP guest applied the timing surface and the guest exported the changed editable source, PDF and PNG.",
+    "The selected study uses one progressively wider cut per track. The input contained all three registered shapes. A keyboard edit in the guest applied the timing surface and the guest exported the changed editable source, PDF and PNG.",
     "Both variants leave the bottom 18 mm and masthead field white. The relief reproduces the stepped pauses as breaks in three shallow neutral ribs."
   ],
   "guest_runs": {
@@ -973,5 +973,6 @@
     "All copier findings refer to the specified digital simulation. No physical photocopier, press or embossing sample was tested.",
     "The neutral relief disappears under the binary copy simulation. Its normal RGB/grayscale display and the separate high-contrast colour artwork serve different output conditions.",
     "Final document typography, trimming, printing and the physical spot-ink mixture are outside this art receipt."
-  ]
+  ],
+  "original_record": "https://github.com/KirtusJ/scarlett/blob/12ea590740f6fa9c3076c7f970d0cef3754a2e08/design-system/09/graphic-review/acr-art-verification.json"
 }

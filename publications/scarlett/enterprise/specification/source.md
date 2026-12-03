@@ -1,4 +1,4 @@
-# Scarlett Enterprise Core specification
+# Scarlett Core specification · Enterprise tier
 
 An organizational publication may pass through several offices before it reaches the people who use it. Each office records the object it examined, its authority and the time its decision took effect. This specification gives the five common Core requirements and the acceptance case for Enterprise.
 

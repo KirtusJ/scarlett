@@ -6,7 +6,7 @@
   "references": [
     {
       "url": "https://www.behance.net/gallery/20305379/Adobe-Photoshop-CC-Splash-Screen-Image",
-      "basis": "Borsi identifies her IR\u00c9EL artwork as a Photoshop CC 2014.2 splash."
+      "basis": "Borsi identifies her IRÉEL artwork as a Photoshop CC 2014.2 splash."
     },
     {
       "url": "https://www.floraborsi.com/series/animeyed",
@@ -19,7 +19,7 @@
     }
   ],
   "review_scales": "Native page preview at 770 by 1080 and 195-pixel-wide library thumbnail, with larger detail checks at the eye and bill.",
-  "plate_build": "Host-authored editable vector geometry and colour studies. The unmodified PCP Native Studio SVGProof executable parsed, rasterized and exported the final PNGs. The neutral delivery repacks the guest's identical RGB channels to one channel. Full-resolution native pixels are preserved.",
+  "plate_build": "Host-authored editable vector geometry and colour studies. The unmodified Native Studio SVGProof executable parsed, rasterized and exported the final PNGs. The neutral delivery repacks the guest's identical RGB channels to one channel. Full-resolution native pixels are preserved.",
   "negative_controls": [
     {
       "test": "Change one blue-channel hex digit without changing the colour SVG's byte length, then present it to the original guest receipt.",
@@ -27,7 +27,7 @@
       "control_sha256": "31303577b795a9feb9a421242dc4d514664339ee6fa068537651ba296a31edf0"
     },
     {
-      "test": "Tint one pixel of a separate 10\u00d710 relief crop by one RGB code value.",
+      "test": "Tint one pixel of a separate 10×10 relief crop by one RGB code value.",
       "result": "Neutral-channel equality failed. The complete delivered image passed."
     }
   ],
@@ -128,5 +128,6 @@
       "corrective_change": "Offset the silhouette shadow, paired highlights and troughs on the mantle and neck, and preserved the illuminated eye against white stock.",
       "residual": "The relief is optical. Shape visibility on physical ink and stock needs a printer's proof. The PDF should retain live type for the title."
     }
-  }
+  },
+  "original_record": "https://github.com/KirtusJ/scarlett/blob/12ea590740f6fa9c3076c7f970d0cef3754a2e08/design-system/08/graphic-review/scarlett-art-review.json"
 }

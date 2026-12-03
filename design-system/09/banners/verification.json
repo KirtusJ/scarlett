@@ -19,7 +19,7 @@
     "guidance": "Devices may crop width or height. Keep essential details central, limit text and allow room at the lower right."
   },
   "usage": "Use an upload PNG or one of the four PNGs in the ZIP. The 756 by 128 preview files are for review.",
-  "native_production": "Four independent measured PCP OS x86-64 UEFI sessions ran SVGProof. Each produced 1512 by 256 guest pixels from a dedicated panoramic SVG, including the outlined type. A separate comparison matched each complete 1920 by 1080 framebuffer to its guest PNG.",
+  "native_production": "Four independent measured x86-64 UEFI sessions ran SVGProof. Each produced 1512 by 256 guest pixels from a dedicated panoramic SVG, including the outlined type. A separate comparison matched each complete 1920 by 1080 framebuffer to its guest PNG.",
   "png_encoding": "Scarlett colour and both neutral uploads retain the exact RGB triplets returned by the guests. The neutral PNGs encode those values in one grayscale channel. The ACR colour PNG maps antialiased edge pixels to the nearest of the two brand colours. Half-scale proofs use Lanczos resizing of native RGB, followed by the same respective colour treatment.",
   "checks": {
     "registered_identity": "Each Scarlett portrait subtree is byte-identical under canonical XML to the corresponding approved release 09 group. Both use one uniform scale and translation. The glyphs come from Libre Bodoni Regular or Segoe UI Semibold as identified below.",
@@ -664,5 +664,6 @@
     "bytes": 175988,
     "sha256": "6bffe139cf1a659934ca408902817827ff00a33616d7abac37c1fd795ee45b42",
     "contents": "Four full-size uploads."
-  }
+  },
+  "original_record": "https://github.com/KirtusJ/scarlett/blob/12ea590740f6fa9c3076c7f970d0cef3754a2e08/design-system/09/banners/verification.json"
 }

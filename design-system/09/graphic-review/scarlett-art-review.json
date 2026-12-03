@@ -5,7 +5,7 @@
   "references": [
     {
       "url": "https://www.behance.net/gallery/20305379/Adobe-Photoshop-CC-Splash-Screen-Image",
-      "use": "Fl\u00f3ra Borsi identifies her IR\u00c9EL artwork as the Adobe Photoshop CC 2014.2 splash."
+      "use": "Flóra Borsi identifies her IRÉEL artwork as the Adobe Photoshop CC 2014.2 splash."
     },
     {
       "url": "https://www.floraborsi.com/series/animeyed",
@@ -25,7 +25,7 @@
       "use": "Registered source for pose and local colour. The existing full-body illustration remains available alongside the new portrait."
     }
   ],
-  "native_workflow": "Host-authored layered SVGs. The unchanged PCP Native Studio SVGProof executable parsed and rendered all four assets in their own UEFI boots. The supplementary square portraits use their own viewBox and were exported separately. Relief delivery uses a lossless single-channel repack.",
+  "native_workflow": "Host-authored layered SVGs. The unchanged Native Studio SVGProof executable parsed and rendered all four assets in their own UEFI boots. The supplementary square portraits use their own viewBox and were exported separately. Relief delivery uses a lossless single-channel repack.",
   "rejected_native_studies": {
     "colour": {
       "source_sha256": "91436d303f159e038c1d6f7b5d6b6e6ed4c5a4948d542ed4a2d7c7712e8c91bc",
@@ -240,5 +240,6 @@
       "case": "Tint a single neutral control pixel by one code level.",
       "outcome": "Channel check failed."
     }
-  ]
+  ],
+  "original_record": "https://github.com/KirtusJ/scarlett/blob/12ea590740f6fa9c3076c7f970d0cef3754a2e08/design-system/09/graphic-review/scarlett-art-review.json"
 }

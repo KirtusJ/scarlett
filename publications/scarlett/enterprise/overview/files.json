@@ -1,16 +1,18 @@
 {
-  "publication": "Scarlett Enterprise Core overview",
+  "publication": "Scarlett Core overview · Enterprise tier",
   "audience": "Enterprise",
   "files": [
     {
       "path": "colour.pdf",
-      "bytes": 16263370,
-      "sha256": "3fe4dcdaec701168d4b9e07bf81acf443e1b3312c6015ecdcbf1b40285ab67f0"
+      "bytes": 16265580,
+      "sha256": "ff861142fb52a31ea05f2bb067a2be7be7f6b972dc0b16f7e0d9e1821713fd6b"
     },
     {
       "path": "bas-relief.pdf",
-      "bytes": 7669904,
-      "sha256": "137d1a37ee14efd15597c9e8820e8c94f7122c827fb54ae478437427c0448dc4"
+      "bytes": 7672123,
+      "sha256": "29c8aaa2af75ede267531cb928ca4e93f526c5297c25b0160d3db2c656466b5c"
     }
-  ]
+  ],
+  "module": "Core",
+  "tier": "Enterprise"
 }

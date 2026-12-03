@@ -97,12 +97,30 @@
             !['Colour','Bas-relief'].includes(row.treatment) || row.current!==true) throw new Error('Invalid Scarlett Core identity')
         const record='/scarlett/publications/scarlett/'+row.tier.toLowerCase()+'/'+row.role+'/'
         const pdf=record+row.treatment.toLowerCase()+'.pdf'
-        if (row.title!=='Scarlett '+row.tier+' Core '+row.role || row.pdf!==pdf || row.record!==record || paths.has(pdf) ||
+        if (row.module!=='Core' || row.title!=='Scarlett Core '+row.role+' · '+row.tier+' tier' || row.pdf!==pdf || row.record!==record || paths.has(pdf) ||
             !Number.isSafeInteger(row.bytes) || row.bytes<1 || !/^[0-9a-f]{64}$/.test(row.sha256) || hashes.has(row.sha256))
           throw new Error('Invalid Scarlett Core publication')
         paths.add(pdf)
         hashes.add(row.sha256)
         files.push({...row,name:row.title})
+      }
+    }
+    if ('coreDeposits' in raw) {
+      if (!Array.isArray(raw.coreDeposits) || !Array.isArray(raw.coreTiers)) throw new Error('Invalid Core deposits')
+      const hashes = new Set(files.map(row => row.sha256))
+      for (const row of raw.coreDeposits) {
+        if (!row || !['Personal', 'Commercial', 'Enterprise'].includes(row.tier) ||
+            !['overview', 'specification'].includes(row.role) || row.current !== false ||
+            !['Colour', 'Bas-relief'].includes(row.treatment) || !Number.isSafeInteger(row.bytes) || row.bytes < 1 ||
+            !/^[0-9a-f]{40}$/.test(row.sourceCommit) || !/^[0-9a-f]{64}$/.test(row.sha256) || hashes.has(row.sha256)) {
+          throw new Error('Invalid deposited Core publication')
+        }
+        const path = 'publications/scarlett/' + row.tier.toLowerCase() + '/' + row.role + '/' + row.treatment.toLowerCase() + '.pdf'
+        if (row.title !== 'Scarlett ' + row.tier + ' Core ' + row.role ||
+            row.pdf !== 'https://github.com/KirtusJ/scarlett/blob/' + row.sourceCommit + '/' + path ||
+            row.record !== '/scarlett/records/deposit/' + row.sha256 + '/') throw new Error('Invalid Core deposit address')
+        hashes.add(row.sha256)
+        files.push({...row, name: row.title})
       }
     }
     return {files}

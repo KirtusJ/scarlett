@@ -16,6 +16,6 @@ The first neutral treatments gave the feather groups little depth at library siz
 
 ## Scope and evidence
 
-The host prepared editable vector paths from the roster reference and newly authored marks. PCP Native Studio's unmodified SVGProof rasterized both final drawings in separate measured guests, then exported the full-size PNGs. Each independent 1920 × 1080 capture matched the exported preview across 2,073,600 screen pixels. Both masters provide 2552 × 3579 original rendered pixels across a 216 × 303 mm full-bleed placement.
+The host prepared editable vector paths from the roster reference and newly authored marks. Native Studio's unmodified SVGProof rasterized both final drawings in separate measured guests, then exported the full-size PNGs. Each independent 1920 × 1080 capture matched the exported preview across 2,073,600 screen pixels. Both masters provide 2552 × 3579 original rendered pixels across a 216 × 303 mm full-bleed placement.
 
 Changing one colour digit in the SVG caused the original receipt check to fail. Tinting a single control pixel by one code value failed the neutral-channel test. These checks establish identity, rendering and reproduction at the stated size. The commissioning owner assesses the finished covers in context and authorizes publication. [Nested review and measurements](scarlett-art-review.json) · [Study comparison, editable source and native proof records](scarlett-native-evidence.zip)

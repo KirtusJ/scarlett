@@ -862,8 +862,8 @@
       ],
       "preserved_external_pdf_links": [
         "https://csrc.nist.gov/Pubs/sp/800/53/a/r5/final",
-        "https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md",
-        "https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md#52-scoped-findings",
+        "https://github.com/KirtusJ/acr-protocol/blob/97691cff28014112f87688a5930ac4965c3222ab/method/MODULES/01_Core/SOURCE/Specification.md",
+        "https://github.com/KirtusJ/acr-protocol/blob/97691cff28014112f87688a5930ac4965c3222ab/method/MODULES/01_Core/SOURCE/Specification.md#52-scoped-findings",
         "https://helpx.adobe.com/ca/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html",
         "https://kirtusj.github.io/scarlett/records/acr-ov-07/",
         "https://www.faa.gov/about/initiatives/maintenance_hf/FFP_Operator_Manual.pdf#page=23",
@@ -2269,8 +2269,8 @@
       ],
       "preserved_external_pdf_links": [
         "https://csrc.nist.gov/Pubs/sp/800/53/a/r5/final",
-        "https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md",
-        "https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md#52-scoped-findings",
+        "https://github.com/KirtusJ/acr-protocol/blob/97691cff28014112f87688a5930ac4965c3222ab/method/MODULES/01_Core/SOURCE/Specification.md",
+        "https://github.com/KirtusJ/acr-protocol/blob/97691cff28014112f87688a5930ac4965c3222ab/method/MODULES/01_Core/SOURCE/Specification.md#52-scoped-findings",
         "https://helpx.adobe.com/ca/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html",
         "https://kirtusj.github.io/scarlett/records/acr-ov-07/",
         "https://www.faa.gov/about/initiatives/maintenance_hf/FFP_Operator_Manual.pdf#page=23",
@@ -3035,5 +3035,7 @@
       810
     ],
     "hex": "#A41E11"
-  }
+  },
+  "original_record": "https://github.com/KirtusJ/scarlett/blob/12ea590740f6fa9c3076c7f970d0cef3754a2e08/editions/07/acr-verification.json",
+  "source_locator_note": "The on-screen source address points to the identical governing text in the protocol repository. The original observation and its recorded locators are retained in the linked deposit."
 }

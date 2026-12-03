@@ -37,8 +37,8 @@
     "composition": "Complete portrait group on a full-bleed square teal field. Independently placed background strokes at the lower right allow space around the bill. The square crop moves the face inward compared with the edition 09 roster plate."
   },
   "native_rendering": {
-    "application": "PCP Native Studio SVGProof",
-    "guest": "PCP OS x86-64 UEFI, measured 1920 × 1080",
+    "application": "Native Studio SVGProof",
+    "guest": "x86-64 UEFI, measured 1920 × 1080",
     "runs": {
       "400": {
         "source_sha256": "46ecd4c9a40ca1a780426193e0c4ce80d9f62bd95ee679cf4c2d77bcdabe82c6",
@@ -178,5 +178,6 @@
         }
       }
     ]
-  }
+  },
+  "original_record": "https://github.com/KirtusJ/scarlett/blob/12ea590740f6fa9c3076c7f970d0cef3754a2e08/design-system/10/identity/logo-verification.json"
 }

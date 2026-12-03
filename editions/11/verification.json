@@ -27,7 +27,7 @@
       "limit": "A label and navigation check does not measure comprehension by a particular audience."
     }
   ],
-  "artwork": "The approved PCP Native Studio plates are carried forward in both families. The edition 10 Scarlett profile logo remains the current logo.",
+  "artwork": "The approved Native Studio plates are carried forward in both families. The edition 10 Scarlett profile logo remains the current logo.",
   "open": "Physical printing, human comprehension tests, and independent protocol and accessibility conformity audits remain outstanding.",
   "pdf_checks": {
     "scarlett": {
@@ -1172,5 +1172,6 @@
       ],
       "remote_requests": 0
     }
-  ]
+  ],
+  "original_record": "https://github.com/KirtusJ/scarlett/blob/12ea590740f6fa9c3076c7f970d0cef3754a2e08/editions/11/verification.json"
 }
