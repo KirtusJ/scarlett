@@ -1,23 +1,23 @@
 # Scarlett
 
-Scarlett is the editorial identity for Debate Club proceedings, contributor briefs and review publications. Its brand overview describes how to present the officers and contributors, reproduce their portrait and issue a correction that a reader can identify after saving or printing a report.
+Scarlett is the editorial identity for Debate Club proceedings, contributor briefs and review publications. Its brand overview describes the officers, publication credits, portrait reproduction and the handling of a correction.
 
-## Current reading copies
+## Current edition
 
-The 3 December 2026 overview is available in two visual editions. Each edition has a dedicated cover, a table of contents on page two and a closing appendix. Download the HTML file and open it locally for the responsive reading copy, or open the PDF for the paginated edition.
+Edition 03 was issued on 3 December 2026. The two visual treatments share the same substantive text and section order. Download the HTML for a responsive reading copy, or open the PDF for the paginated edition.
 
 **Colour edition**  
-[PDF overview](editions/2026-12-03/02/scarlett.pdf) · [HTML reading copy](editions/2026-12-03/02/scarlett.html)
+[PDF overview](editions/2026-12-03/03/scarlett.pdf) · [HTML reading copy](editions/2026-12-03/03/scarlett.html)
 
 **Bas-relief edition**  
-[PDF overview](editions/2026-12-03/02/scarlett-relief.pdf) · [HTML reading copy](editions/2026-12-03/02/scarlett-relief.html)
+[PDF overview](editions/2026-12-03/03/scarlett-relief.pdf) · [HTML reading copy](editions/2026-12-03/03/scarlett-relief.html)
 
-The [artwork directory](editions/2026-12-03/02/artwork/) holds the reproduction assets. The [verification record](editions/2026-12-03/02/verification.json) identifies the checked edition files and the scope of the checks.
+The [public library](https://kirtusj.github.io/scarlett/) provides direct downloads. For a saved or printed copy, match the printed issue identifier against the [corrections index](https://kirtusj.github.io/scarlett/corrections/).
 
 ## Production convention
 
-Each publication cycle supplies both the colour and bas-relief treatments as responsive HTML and paginated PDF. The cover, page-two contents and closing appendix belong to both treatments.
+Each publication cycle includes both visual treatments with a dedicated cover, a linked table of contents on page two and a closing appendix. The colour treatment uses the officers’ portrait and the Scarlett editorial palette. The neutral bas-relief treatment uses shallow relief on white, with dark neutral text and achromatic illustrations throughout.
 
-## Edition history
+The [versioned design system](design-system/03/) holds the shared production guidance, identity assets, design tokens and working example. The [published design system](https://kirtusj.github.io/scarlett/design-system/03/) provides the reading copy.
 
-The [initial enterprise overview](editions/2026-12-03/01/Scarlett-brand-overview.pdf) is preserved for readers citing the first edition.
+The [verification record](editions/2026-12-03/03/verification.json) documents the internal production self-checks and their limits. The [edition archive](https://kirtusj.github.io/scarlett/archive/) preserves earlier reading copies.
