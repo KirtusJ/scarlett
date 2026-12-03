@@ -1,0 +1,38 @@
+{
+  "scope": "Edition 07 digital graphic design QA",
+  "reviewers": "Codex production and review workstreams. The artwork pair reviewer saw anonymous studies before being told the preferred treatment.",
+  "reference": "Michael Rigley, After Effects Splash Screen (2019), https://www.michaelrigley.com/work/ae-splash-screen/",
+  "colourStudiesPerFamily": 3,
+  "evaluated": "Original and optical alternatives, plus a corrective finishing pass; earlier and revised PDF layouts; full pages, 160 px proofs and the actual desktop and narrow library crops.",
+  "oneOpenQuestionPerFamily": {
+    "Scarlett": "At the smallest library size, will an unfamiliar reader associate the joined blue form with the officers before seeing the caption?",
+    "ACR": "Does the interrupted third track suggest a break in evidence to a first-time reader before reading the example?"
+  },
+  "mechanicalChecks": {
+    "scarlett": {
+      "pdfSHA256": "54d88c5b8ee877a7a7e7570faca6eda001d4ec1ebef33928ae11d7f63fe7c84d",
+      "pages": 9,
+      "coverSourceSHA256": "2da6cfb70b10e11e7f9cb9301351382eba6e3b5e3a0d01a5115bb4bf0138e062",
+      "pageOneWebPSHA256": "2d77f06c0ad95a75d97fc3f020b5bf5eb0cb72b0016f3fdade3f54b58171cad2"
+    },
+    "acr": {
+      "pdfSHA256": "6a4070151dc3b69e22153a562c8312d99a04ab0c9a5ff78df3175731e784e9c9",
+      "pages": 8,
+      "coverSourceSHA256": "96250a24afc1134c972967600d95ad809c831bb5a23b281b22904eb895dc863c",
+      "pageOneWebPSHA256": "c470280cb64ced273b9250d678a8d28e600a7a1f8ab1cdcb992c28bbb61e98c4"
+    },
+    "scarlett-relief": {
+      "pdfSHA256": "1f9d86d6086d5eb782908703e6190f803fd7d6071bb015fa60a9db8b844217ef",
+      "pages": 9,
+      "coverSourceSHA256": "117edd629c2eba28e692ce04f52a50eb8674894342466f3a8e3420d227590848",
+      "pageOneWebPSHA256": "1e20796a18ff2afce18c446deaaa3d879d99252b8d4e9df18d73cbeeb9c5f7c8"
+    },
+    "acr-relief": {
+      "pdfSHA256": "8e685373132bff61d074ac0bda79d794af2f6e77a58592b2122f2da098b85c53",
+      "pages": 8,
+      "coverSourceSHA256": "326daa42563f2ccb8b43484405c3f33f5f9783e9015833794c3d2edcd6d79a25",
+      "pageOneWebPSHA256": "011a19c5d3cb3e237de3a5ae04b3839aa9d6292aee9883de66449ddfdfd42f36"
+    }
+  },
+  "limits": "File checks establish identity, rendered pages and digital grayscale. Comparative taste, recognition by readers and physical press behaviour require separate human assessment."
+}

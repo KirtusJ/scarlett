@@ -1,0 +1,3528 @@
+{
+  "schema": "enterprise-reading-copy-verification/5",
+  "document_id": "SC-BR-07",
+  "issue_date": "2026-12-03",
+  "reference_status": "Reference edition",
+  "permanent_release_and_correction_record": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+  "scope": "Local production read-back of the two final PDFs, their HTML print masters and reusable artwork.",
+  "reviewer": "Codex document producer performed automated read-back with separate browser, PDF and raster tools. A second Codex workstream independently inspected the preflight and final case pages, re-performed T3–T6 and V1–V3 from both final PDF treatments, and inspected fresh renders of SC-09 and AC-08. Both participants were part of the same production review.",
+  "bounded_review": {
+    "parent": "Continuous unary release review",
+    "commission": "Produce and verify four edition 07 reading copies. Preserve prior issue files and stable citation locations.",
+    "allocation": "One issue, four print masters, thirty-four printed pages and a bounded peer check of the new worked cases.",
+    "acceptance_checks": "All pages, paired substantive wording and locations, exact case-row jumps, worked and altered-input controls, type, ink, grayscale and artwork.",
+    "local_disposition": "Completed local document checks. Returned to the publisher for integration and public release verification."
+  },
+  "files": [
+    {
+      "path": "scarlett.html",
+      "role": "HTML print master",
+      "bytes": 16627400,
+      "sha256": "34e6625de95fad2c6cce0827e71471fc9812ab624be85bedacad02e83b38b674"
+    },
+    {
+      "path": "scarlett-relief.html",
+      "role": "HTML print master",
+      "bytes": 5549096,
+      "sha256": "c088d2d7e2ac72ef0675b91de630bc8ebc5a98f82393c9ba80393949105e48af"
+    },
+    {
+      "path": "scarlett.pdf",
+      "role": "PDF reading copy",
+      "bytes": 12451643,
+      "sha256": "54d88c5b8ee877a7a7e7570faca6eda001d4ec1ebef33928ae11d7f63fe7c84d"
+    },
+    {
+      "path": "scarlett-relief.pdf",
+      "role": "PDF reading copy",
+      "bytes": 6995196,
+      "sha256": "1f9d86d6086d5eb782908703e6190f803fd7d6071bb015fa60a9db8b844217ef"
+    },
+    {
+      "path": "artwork/officers-bas-relief.png",
+      "role": "Reusable artwork",
+      "bytes": 829198,
+      "sha256": "b6c8e0324c381d3e56dc597be04e05e67c97bda763a9d7aa2339c60e0b443871"
+    },
+    {
+      "path": "artwork/officers-colour.png",
+      "role": "Reusable artwork",
+      "bytes": 2242529,
+      "sha256": "e75d39dd8f8072f7b45e61507d83a3f77608d701668f5ff7c454c4be819c4f04"
+    },
+    {
+      "path": "artwork/roster/kai-colour.png",
+      "role": "Reusable artwork",
+      "bytes": 2601411,
+      "sha256": "79ccdbb04cf86e7e04ec2ac641fdd92bd8edbea9cdca4f14cd4579b50cb1b428"
+    },
+    {
+      "path": "artwork/roster/kai-relief.png",
+      "role": "Reusable artwork",
+      "bytes": 712379,
+      "sha256": "363bd83ff1d3954358d10aadf705ce476bbc901f9ce144c96b61725f50425d40"
+    },
+    {
+      "path": "artwork/roster/rodrick-colour.png",
+      "role": "Reusable artwork",
+      "bytes": 2237371,
+      "sha256": "80984184370603a1438edf809aea7a8b1983feb73d58523a14336242a57761e9"
+    },
+    {
+      "path": "artwork/roster/rodrick-relief.png",
+      "role": "Reusable artwork",
+      "bytes": 677636,
+      "sha256": "897c09a91d3e31f6fe28b247893702afba94296d0aba2bd7f55cba3ef7a3752e"
+    },
+    {
+      "path": "artwork/roster/scarlett-colour.png",
+      "role": "Reusable artwork",
+      "bytes": 1716938,
+      "sha256": "540e80ddf54cec17d6b8cc0afc32ba60659b6196fefee5a35c690844360a94d2"
+    },
+    {
+      "path": "artwork/roster/scarlett-relief.png",
+      "role": "Reusable artwork",
+      "bytes": 588738,
+      "sha256": "f8941ccfe908f9f08299b6e84103398e4ef2173e1437e35b9be12c52d975cc00"
+    },
+    {
+      "path": "artwork/roster/scout-colour.png",
+      "role": "Reusable artwork",
+      "bytes": 1604723,
+      "sha256": "821b6ee9a9a701b5f75b85a6d5a69144a2125ee32fb3803722d3d494eb3fa60e"
+    },
+    {
+      "path": "artwork/roster/scout-relief.png",
+      "role": "Reusable artwork",
+      "bytes": 593163,
+      "sha256": "3f74a0f488331e8b59015fd90a3fa2c7be6d1096193c5a1c8a2239ef031848b2"
+    },
+    {
+      "path": "artwork/roster/taylor-colour.png",
+      "role": "Reusable artwork",
+      "bytes": 1710953,
+      "sha256": "5950b03b6e4a622969d0dec74589e876efcfad24627ee80b58dd270ff7300d65"
+    },
+    {
+      "path": "artwork/roster/taylor-relief.png",
+      "role": "Reusable artwork",
+      "bytes": 501608,
+      "sha256": "a89e29bd078a98d9a9d2cd150d7ce0ab02f3d1c82466767fd1f0267cbd1afe96"
+    },
+    {
+      "path": "artwork/scarlett-cover-relief.png",
+      "role": "Reusable artwork",
+      "bytes": 842523,
+      "sha256": "117edd629c2eba28e692ce04f52a50eb8674894342466f3a8e3420d227590848"
+    },
+    {
+      "path": "artwork/scarlett-splash.png",
+      "role": "Reusable artwork",
+      "bytes": 2225224,
+      "sha256": "2da6cfb70b10e11e7f9cb9301351382eba6e3b5e3a0d01a5115bb4bf0138e062"
+    },
+    {
+      "path": "artwork/scarlett-wordmark.png",
+      "role": "Reusable artwork",
+      "bytes": 12090,
+      "sha256": "1290deb43466c7fef5feab13d96443863aa7b3f2238d1efaf14d1a670b04ab86"
+    },
+    {
+      "path": "typography/LibreBodoni-Regular.ttf",
+      "role": "Libre Bodoni Regular, weight 400",
+      "bytes": 144420,
+      "sha256": "4b38d82140e15d98401f4479d3fb6fc99fc6f44444a57c987f5c8fe2ad6f0b16"
+    },
+    {
+      "path": "typography/OFL.txt",
+      "role": "Redistribution license for Libre Bodoni",
+      "bytes": 4451,
+      "sha256": "ba0f5eb8f16cbf7096e413341a236c2b1b11dbb7a90898ecff865fe3d25c44ec"
+    }
+  ],
+  "reading_copies": [
+    {
+      "document": "scarlett",
+      "pages": 9,
+      "paper": "A4",
+      "page_structure": "Dedicated cover, linked contents on page two, final appendix.",
+      "page_evidence": [
+        {
+          "page": 1,
+          "document_id": "SC-BR-07",
+          "section": "SC-01",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Scarlett",
+          "words_extracted": 54,
+          "production_rgb_proof_sha256": "67ce95391043c176a151f8966fc72d20c8390f042f72d38a77c1547c1b6a8e4a",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 962875,
+            "max_channel_delta": 255,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                250,
+                247,
+                239
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+LibreBodoni-Regular",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI"
+            ],
+            "splash_artwork": {
+              "source_sha256": "2da6cfb70b10e11e7f9cb9301351382eba6e3b5e3a0d01a5115bb4bf0138e062",
+              "source_px": [
+                1354,
+                1161
+              ],
+              "source_alt": "Three translucent blue vanes meet a broad scalloped scarlet curve at a bright seam. Fine filaments follow the red surface beside short gold and long cobalt forms.",
+              "actual_pdf_images": [
+                {
+                  "source_px": [
+                    904,
+                    1161
+                  ],
+                  "width_fraction": 1.002386068384921,
+                  "height_fraction": 0.9086374409655867
+                }
+              ],
+              "dom_page_area_fraction": 0.9100156058410434,
+              "difference_bounds_px": [
+                0,
+                0,
+                827,
+                1063
+              ],
+              "actual_coverage_fraction": 0.9085470085470085,
+              "changed_pixels": 712007,
+              "control": "100 dpi cover raster with only the embedded scene hidden, RGB-channel tolerance 3"
+            }
+          },
+          "grayscale_readback": {
+            "page": 1,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              247
+            ],
+            "grayscale_raster_sha256": "2df5dc5f04c3297c71f05df5b3de14620c7cf6da9a3277d53e7ad9b44da51891"
+          }
+        },
+        {
+          "page": 2,
+          "document_id": "SC-BR-07",
+          "section": "SC-02",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Contents",
+          "words_extracted": 108,
+          "production_rgb_proof_sha256": "b050d66a18d2d1eae3074b79c94a9e3a98ce94c639d277ecd87755223d471bdc",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 957538,
+            "max_channel_delta": 87,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                132,
+                45,
+                55
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+LibreBodoni-Regular",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+SegoeUI-Bold"
+            ],
+            "actual_paper": [
+              250,
+              247,
+              239
+            ]
+          },
+          "grayscale_readback": {
+            "page": 2,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              247
+            ],
+            "grayscale_raster_sha256": "4138242101c9bc76ee6373e6e99d522509ddace0d81df55291b8c40362a1ad51"
+          }
+        },
+        {
+          "page": 3,
+          "document_id": "SC-BR-07",
+          "section": "SC-03",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Attribution on the page",
+          "words_extracted": 254,
+          "production_rgb_proof_sha256": "97d678b2597972b3ffd4ca10311dc8ca04e2bc4d6f223ee0581e4cf9199491ef",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 954498,
+            "max_channel_delta": 87,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                132,
+                45,
+                55
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+LibreBodoni-Regular",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold"
+            ],
+            "actual_paper": [
+              250,
+              247,
+              239
+            ]
+          },
+          "grayscale_readback": {
+            "page": 3,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              247
+            ],
+            "grayscale_raster_sha256": "5ab617cce03b4b93cee5c627225a202078adb5ccc675816dada486d244cccdb6"
+          }
+        },
+        {
+          "page": 4,
+          "document_id": "SC-BR-07",
+          "section": "SC-04",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "The officers in print",
+          "words_extracted": 241,
+          "production_rgb_proof_sha256": "9efa7e20904c01269378c8742fcc26dc0e6cc1364448b2c89099f9ea4a087780",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 956058,
+            "max_channel_delta": 229,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                132,
+                45,
+                55
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+LibreBodoni-Regular",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold"
+            ],
+            "actual_paper": [
+              250,
+              247,
+              239
+            ]
+          },
+          "grayscale_readback": {
+            "page": 4,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              247
+            ],
+            "grayscale_raster_sha256": "aba8f0ec1bcaba0c7b9fb8bed51e72fa7e9719b416b46c74f5634c7e5802fa4d"
+          }
+        },
+        {
+          "page": 5,
+          "document_id": "SC-BR-07",
+          "section": "SC-05",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Correcting a detached quotation",
+          "words_extracted": 377,
+          "production_rgb_proof_sha256": "a47c2d61bc05956f3a24c3d1fb4cbe705ed46ae1a1bbbc8bf18490d8cd39cd00",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 949716,
+            "max_channel_delta": 87,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                132,
+                45,
+                55
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+LibreBodoni-Regular",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold",
+              "FAAAAA+SegoeUI-Bold"
+            ],
+            "actual_paper": [
+              250,
+              247,
+              239
+            ]
+          },
+          "grayscale_readback": {
+            "page": 5,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              247
+            ],
+            "grayscale_raster_sha256": "1f472a8adb47756458be9dac657c2b4565c2f0a564e1816896e56f2adc29257f"
+          }
+        },
+        {
+          "page": 6,
+          "document_id": "SC-BR-07",
+          "section": "SC-06",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Who holds which copy",
+          "words_extracted": 248,
+          "production_rgb_proof_sha256": "8247c03bdfeffc9aae78aa8c56708203c4f9228c83f171879731731fa6c0c64c",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 955889,
+            "max_channel_delta": 87,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                132,
+                45,
+                55
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+LibreBodoni-Regular",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold",
+              "FAAAAA+SegoeUI-Bold"
+            ],
+            "actual_paper": [
+              250,
+              247,
+              239
+            ]
+          },
+          "grayscale_readback": {
+            "page": 6,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              247
+            ],
+            "grayscale_raster_sha256": "b309690cc9b3fed44a9289981b8a767e277b9dc8881784ffbc19a14dc4ff7022"
+          }
+        },
+        {
+          "page": 7,
+          "document_id": "SC-BR-07",
+          "section": "SC-07",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Member portraits",
+          "words_extracted": 217,
+          "production_rgb_proof_sha256": "5a5fdb497b8d15bb1eccefb6189978102a2073668474897ba869ce1a538eef55",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 881926,
+            "max_channel_delta": 252,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                132,
+                45,
+                55
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+LibreBodoni-Regular",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold",
+              "FAAAAA+SegoeUI-Bold"
+            ],
+            "actual_paper": [
+              250,
+              247,
+              239
+            ]
+          },
+          "grayscale_readback": {
+            "page": 7,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              247
+            ],
+            "grayscale_raster_sha256": "4b49c30e530fd2fabd619efe725f0be39264e974366f019e4ed08089bae88831"
+          }
+        },
+        {
+          "page": 8,
+          "document_id": "SC-BR-07",
+          "section": "SC-08",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Appendix. Publication controls",
+          "words_extracted": 269,
+          "production_rgb_proof_sha256": "27d536db048b3def31684941b768f38b1e419c91367e64afda72fdb8f4111734",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 952036,
+            "max_channel_delta": 87,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                132,
+                45,
+                55
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+LibreBodoni-Regular",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold"
+            ],
+            "actual_paper": [
+              250,
+              247,
+              239
+            ]
+          },
+          "grayscale_readback": {
+            "page": 8,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              247
+            ],
+            "grayscale_raster_sha256": "7088d38ec0a4ea1a411d822c8e29043fdc405dc2f70e13696f5ddfab9df0f489"
+          }
+        },
+        {
+          "page": 9,
+          "document_id": "SC-BR-07",
+          "section": "SC-09",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Appendix. Verify a recipient’s working copy",
+          "words_extracted": 274,
+          "production_rgb_proof_sha256": "c6095d4001c6776f6b9e7700540feefd571351c12e168dc1518cc5a79866b508",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 954526,
+            "max_channel_delta": 87,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                132,
+                45,
+                55
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+LibreBodoni-Regular",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold",
+              "FAAAAA+SegoeUI-Bold"
+            ],
+            "actual_paper": [
+              250,
+              247,
+              239
+            ]
+          },
+          "grayscale_readback": {
+            "page": 9,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              247
+            ],
+            "grayscale_raster_sha256": "d329e5684b4a367713dd301c0b26c835ab275b4e8f0e9760e103d929d6c14bef"
+          }
+        }
+      ],
+      "raster_proof_resolution_dpi": 100,
+      "pdf_tagged": true,
+      "outline": [
+        {
+          "code": "SC-01",
+          "level": 1,
+          "title": "Scarlett",
+          "page": 1,
+          "parent": "",
+          "pdf_top": 803.358614,
+          "pdf_left": 34.0078111,
+          "cover_destination_registration": {
+            "raw_browser_xyz_pt": [
+              38.48954,
+              810.99414
+            ],
+            "actual_printed_glyph_xyz_pt": [
+              34.00781108300781,
+              803.3586136287237
+            ],
+            "verified_destination_paths": [
+              "outline",
+              "/p1",
+              "/SC-01"
+            ],
+            "verified_page": 1,
+            "coordinate_system": "PDF points from lower left"
+          },
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-02",
+          "level": 2,
+          "title": "Contents",
+          "page": 2,
+          "parent": "Scarlett",
+          "pdf_top": 751.66412,
+          "pdf_left": 52.449318,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-03",
+          "level": 2,
+          "title": "Attribution on the page",
+          "page": 3,
+          "parent": "Scarlett",
+          "pdf_top": 751.66406,
+          "pdf_left": 50.527477,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-03.1",
+          "level": 3,
+          "title": "Officers and contributors",
+          "page": 3,
+          "parent": "Attribution on the page",
+          "pdf_top": 604.42419,
+          "pdf_left": 90.821083,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-03.2",
+          "level": 3,
+          "title": "Quote and attribution",
+          "page": 3,
+          "parent": "Attribution on the page",
+          "pdf_top": 501.67404,
+          "pdf_left": 90.837067,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-04",
+          "level": 2,
+          "title": "The officers in print",
+          "page": 4,
+          "parent": "Scarlett",
+          "pdf_top": 751.63312,
+          "pdf_left": 51.922363,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-04.1",
+          "level": 3,
+          "title": "Retain the identity of each bird",
+          "page": 4,
+          "parent": "The officers in print",
+          "pdf_top": 509.15811,
+          "pdf_left": 90.325157,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-04.2",
+          "level": 3,
+          "title": "The officers in the proceedings",
+          "page": 4,
+          "parent": "The officers in print",
+          "pdf_top": 389.15811,
+          "pdf_left": 90.581108,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-05",
+          "level": 2,
+          "title": "Correcting a detached quotation",
+          "page": 5,
+          "parent": "Scarlett",
+          "pdf_top": 751.66406,
+          "pdf_left": 52.449318,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-05.1",
+          "level": 3,
+          "title": "Recover the scope of the quotation",
+          "page": 5,
+          "parent": "Correcting a detached quotation",
+          "pdf_top": 621.65808,
+          "pdf_left": 90.325157,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-05.2",
+          "level": 3,
+          "title": "State what the correction changes",
+          "page": 5,
+          "parent": "Correcting a detached quotation",
+          "pdf_top": 399.67404,
+          "pdf_left": 90.981049,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-05.3",
+          "level": 3,
+          "title": "Trace the linked extract",
+          "page": 5,
+          "parent": "Correcting a detached quotation",
+          "pdf_top": 313.23236,
+          "pdf_left": 90.581108,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-06",
+          "level": 2,
+          "title": "Who holds which copy",
+          "page": 6,
+          "parent": "Scarlett",
+          "pdf_top": 751.29187,
+          "pdf_left": 50.217506,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-06.1",
+          "level": 3,
+          "title": "What the log establishes",
+          "page": 6,
+          "parent": "Who holds which copy",
+          "pdf_top": 343.23233,
+          "pdf_left": 89.701248,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-06.2",
+          "level": 3,
+          "title": "Cite the custody decision",
+          "page": 6,
+          "parent": "Who holds which copy",
+          "pdf_top": 239.92407,
+          "pdf_left": 90.853073,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-07",
+          "level": 2,
+          "title": "Member portraits",
+          "page": 7,
+          "parent": "Scarlett",
+          "pdf_top": 751.29187,
+          "pdf_left": 51.395405,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-07.1",
+          "level": 3,
+          "title": "Officers",
+          "page": 7,
+          "parent": "Member portraits",
+          "pdf_top": 638.17407,
+          "pdf_left": 90.821083,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-07.2",
+          "level": 3,
+          "title": "Members",
+          "page": 7,
+          "parent": "Member portraits",
+          "pdf_top": 379.98233,
+          "pdf_left": 90.309151,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-08",
+          "level": 2,
+          "title": "Appendix. Publication controls",
+          "page": 8,
+          "parent": "Scarlett",
+          "pdf_top": 751.66406,
+          "pdf_left": 50.527477,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-08.1",
+          "level": 3,
+          "title": "Graphic identity and reproduction",
+          "page": 8,
+          "parent": "Appendix. Publication controls",
+          "pdf_top": 692.17407,
+          "pdf_left": 90.837067,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-08.2",
+          "level": 3,
+          "title": "Quotations and change notices",
+          "page": 8,
+          "parent": "Appendix. Publication controls",
+          "pdf_top": 539.17407,
+          "pdf_left": 90.837067,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-08.3",
+          "level": 3,
+          "title": "Reading a detached sheet",
+          "page": 8,
+          "parent": "Appendix. Publication controls",
+          "pdf_top": 418.98233,
+          "pdf_left": 90.325157,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-09",
+          "level": 2,
+          "title": "Appendix. Verify a recipient’s working copy",
+          "page": 9,
+          "parent": "Scarlett",
+          "pdf_top": 751.66449,
+          "pdf_left": 50.527477,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-09.1",
+          "level": 3,
+          "title": "Read the circulation and replacement records",
+          "page": 9,
+          "parent": "Appendix. Verify a recipient’s working copy",
+          "pdf_top": 570.4823,
+          "pdf_left": 90.325157,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-09.2",
+          "level": 3,
+          "title": "Assign the next action",
+          "page": 9,
+          "parent": "Appendix. Verify a recipient’s working copy",
+          "pdf_top": 353.92404,
+          "pdf_left": 89.861229,
+          "actual_heading_fonts": [
+            "AAAAAA+LibreBodoni-Regular"
+          ]
+        }
+      ],
+      "contents_link_destinations_on_page_two": {
+        "p1": 1,
+        "p3": 3,
+        "p4": 4,
+        "p5": 5,
+        "p6": 6,
+        "p7": 7,
+        "p8": 8,
+        "p9": 9
+      },
+      "subsection_citation_lookup": {
+        "locator": "SC-06.1",
+        "printed_heading": "What the log establishes",
+        "page": 6
+      },
+      "linked_extract_readback": {
+        "extract": {
+          "id": "EX-12",
+          "brief": "WB-02",
+          "placement": [
+            "B",
+            "Figure 6"
+          ],
+          "quoted_words": "Crop checked.",
+          "section": "SC-05.3",
+          "page": 5
+        },
+        "source": {
+          "register": "IR-7",
+          "frozen_at": "2026-12-03T09:00:00Z",
+          "row": [
+            "C17",
+            "PH-18",
+            "03",
+            "Crop checked."
+          ],
+          "pdf_and_html_link_destination": "C17",
+          "page": 5
+        },
+        "reperformed": {
+          "original": {
+            "transcription": "match",
+            "object_revision": "mismatch"
+          },
+          "test_copy_correct_scope_PH18_rev03": {
+            "transcription": "match",
+            "object_revision": "match"
+          },
+          "test_copy_altered_words": {
+            "transcription": "mismatch",
+            "object_revision": "mismatch"
+          },
+          "test_copy_unavailable_original": {
+            "transcription": "open",
+            "object_revision": "open"
+          }
+        },
+        "retention": "Retain EX-12 with its circulated placement and IR-7/C17 with the frozen original object and revision."
+      },
+      "artwork_readback": {
+        "cover_source": "artwork/scarlett-splash.png",
+        "cover_image_description": "Three translucent blue vanes meet a broad scalloped scarlet curve at a bright seam. Fine filaments follow the red surface beside short gold and long cobalt forms.",
+        "cover_source_dimensions_px": [
+          1354,
+          1161
+        ],
+        "cover_source_sha256": "2da6cfb70b10e11e7f9cb9301351382eba6e3b5e3a0d01a5115bb4bf0138e062",
+        "complete_source_image_embedded_in_HTML": true,
+        "decoded_PDF_cover_image_matches_reusable_RGB_pixels": true,
+        "source_rectangle_embedded_in_PDF_px": [
+          428,
+          0,
+          1332,
+          1161
+        ],
+        "decoded_PDF_image_dimensions_px": [
+          904,
+          1161
+        ],
+        "source_rectangle_RGB_sha256": "1f21b66372a74a93def37c77993f03e8069cd7d6d2802727a0d6c05ed56f2707",
+        "page": 7,
+        "individual_portraits_in_pdf": 5,
+        "all_five_decoded_PDF_images_match_reusable_RGB_pixels": true
+      },
+      "links_to_internal_named_destinations": [
+        "C17",
+        "SC-05",
+        "SC-06",
+        "SC-07",
+        "SC-09",
+        "T5",
+        "T6",
+        "p1",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9"
+      ],
+      "preserved_external_pdf_links": [
+        "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+        "https://support.datacite.org/docs/versioning",
+        "https://www.crossref.org/documentation/crossmark/",
+        "https://www.faa.gov/about/initiatives/maintenance_hf/FFP_Operator_Manual.pdf#page=23",
+        "https://www.ibm.com/annualreport/assets/past-reports/2022-ibm-annual-report.pdf#page=1",
+        "https://www.investor.jnj.com/files/doc_financials/2024/q4/Form-10-K-2024-as-filed-13Feb2025.pdf#page=1",
+        "https://www.w3.org/TR/annotation-model/#text-quote-selector",
+        "https://www.w3.org/TR/prov-o/#wasQuotedFrom"
+      ],
+      "widths_checked_css_px": [
+        320,
+        768,
+        1280
+      ],
+      "detected_html_horizontal_overflow": false,
+      "detected_print_overflow": false,
+      "paint_by_page_and_view": {
+        "screen320": [
+          {
+            "page": 1,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(132, 45, 55)",
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 2,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 3,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 4,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 5,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 6,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 7,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 8,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 9,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          }
+        ],
+        "screen768": [
+          {
+            "page": 1,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(250, 247, 239)",
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 18.57
+          },
+          {
+            "page": 2,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 3,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 4,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 5,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 6,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 7,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 8,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 9,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          }
+        ],
+        "screen1280": [
+          {
+            "page": 1,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(250, 247, 239)",
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 18.57
+          },
+          {
+            "page": 2,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 3,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 4,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 5,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 6,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 7,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 8,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 9,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          }
+        ],
+        "print": [
+          {
+            "page": 1,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(250, 247, 239)",
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 18.57
+          },
+          {
+            "page": 2,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 3,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 4,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 5,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 6,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 7,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 8,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          },
+          {
+            "page": 9,
+            "paper": "rgb(250, 247, 239)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(132, 45, 55)"
+            ],
+            "minimum_text_contrast": 8.134
+          }
+        ]
+      },
+      "embedded_relief_image_measurements": [],
+      "keyboard_contents_by_width": {
+        "320": [
+          {
+            "id": "p1",
+            "label": "Scarlett Page 1",
+            "page": 1,
+            "tabPresses": 5,
+            "activated": true
+          },
+          {
+            "id": "p3",
+            "label": "Attribution on the page Page 3",
+            "page": 3,
+            "tabPresses": 6,
+            "activated": true
+          },
+          {
+            "id": "p4",
+            "label": "The officers in print Page 4",
+            "page": 4,
+            "tabPresses": 7,
+            "activated": true
+          },
+          {
+            "id": "p5",
+            "label": "Correcting a detached quotation Page 5",
+            "page": 5,
+            "tabPresses": 8,
+            "activated": true
+          },
+          {
+            "id": "p6",
+            "label": "Who holds which copy Page 6",
+            "page": 6,
+            "tabPresses": 9,
+            "activated": true
+          },
+          {
+            "id": "p7",
+            "label": "Member portraits Page 7",
+            "page": 7,
+            "tabPresses": 10,
+            "activated": true
+          },
+          {
+            "id": "p8",
+            "label": "Appendix. Publication controls Page 8",
+            "page": 8,
+            "tabPresses": 11,
+            "activated": true
+          },
+          {
+            "id": "p9",
+            "label": "Appendix. Verify a recipient’s working copy Page 9",
+            "page": 9,
+            "tabPresses": 12,
+            "activated": true
+          }
+        ],
+        "768": [
+          {
+            "id": "p1",
+            "label": "Scarlett Page 1",
+            "page": 1,
+            "tabPresses": 5,
+            "activated": true
+          },
+          {
+            "id": "p3",
+            "label": "Attribution on the page Page 3",
+            "page": 3,
+            "tabPresses": 6,
+            "activated": true
+          },
+          {
+            "id": "p4",
+            "label": "The officers in print Page 4",
+            "page": 4,
+            "tabPresses": 7,
+            "activated": true
+          },
+          {
+            "id": "p5",
+            "label": "Correcting a detached quotation Page 5",
+            "page": 5,
+            "tabPresses": 8,
+            "activated": true
+          },
+          {
+            "id": "p6",
+            "label": "Who holds which copy Page 6",
+            "page": 6,
+            "tabPresses": 9,
+            "activated": true
+          },
+          {
+            "id": "p7",
+            "label": "Member portraits Page 7",
+            "page": 7,
+            "tabPresses": 10,
+            "activated": true
+          },
+          {
+            "id": "p8",
+            "label": "Appendix. Publication controls Page 8",
+            "page": 8,
+            "tabPresses": 11,
+            "activated": true
+          },
+          {
+            "id": "p9",
+            "label": "Appendix. Verify a recipient’s working copy Page 9",
+            "page": 9,
+            "tabPresses": 12,
+            "activated": true
+          }
+        ],
+        "1280": [
+          {
+            "id": "p1",
+            "label": "Scarlett Page 1",
+            "page": 1,
+            "tabPresses": 5,
+            "activated": true
+          },
+          {
+            "id": "p3",
+            "label": "Attribution on the page Page 3",
+            "page": 3,
+            "tabPresses": 6,
+            "activated": true
+          },
+          {
+            "id": "p4",
+            "label": "The officers in print Page 4",
+            "page": 4,
+            "tabPresses": 7,
+            "activated": true
+          },
+          {
+            "id": "p5",
+            "label": "Correcting a detached quotation Page 5",
+            "page": 5,
+            "tabPresses": 8,
+            "activated": true
+          },
+          {
+            "id": "p6",
+            "label": "Who holds which copy Page 6",
+            "page": 6,
+            "tabPresses": 9,
+            "activated": true
+          },
+          {
+            "id": "p7",
+            "label": "Member portraits Page 7",
+            "page": 7,
+            "tabPresses": 10,
+            "activated": true
+          },
+          {
+            "id": "p8",
+            "label": "Appendix. Publication controls Page 8",
+            "page": 8,
+            "tabPresses": 11,
+            "activated": true
+          },
+          {
+            "id": "p9",
+            "label": "Appendix. Verify a recipient’s working copy Page 9",
+            "page": 9,
+            "tabPresses": 12,
+            "activated": true
+          }
+        ]
+      },
+      "pdf_source_row_landing": {
+        "id": "C17",
+        "target_folio": 5,
+        "source_cell_text": [
+          "C17",
+          "PH-18",
+          "03",
+          "Crop checked."
+        ],
+        "source_sections": [
+          "SC-05.3"
+        ],
+        "source_folios": [
+          5
+        ],
+        "actual_pdf_left_pt": 51.0,
+        "actual_pdf_top_from_page_top_pt": 736.499997,
+        "printed_row_top_pt": 737.8648269707948,
+        "printed_row_bottom_pt": 765.2804856663138,
+        "actual_annotation_count_per_source_folio": {
+          "5": 1
+        }
+      },
+      "worked_appendix": {
+        "reader_case": {
+          "source": "SC-06 T3–T4 at 10:05 UTC. SC-09 adds fictional follow-up T5–T6, 3 December 2026.",
+          "confirmed_at_UTC": {
+            "10:05": {
+              "Print_received_revision_2": false,
+              "Print_confirmed_local_replacement": false,
+              "Layout_confirmed_local_replacement": false
+            },
+            "10:12": {
+              "Print_received_revision_2": true,
+              "Print_confirmed_local_replacement": false,
+              "Layout_confirmed_local_replacement": false
+            },
+            "10:18": {
+              "Print_received_revision_2": true,
+              "Print_confirmed_local_replacement": true,
+              "Layout_confirmed_local_replacement": false
+            }
+          },
+          "source_statements": [
+            [
+              "T5",
+              "10:12",
+              "Received CN-14 and the corrected WB-02 proof B revision 2 PDF."
+            ],
+            [
+              "T6",
+              "10:18",
+              "Replaced WB-02 proof B revision 1 with revision 2 in our active production folder."
+            ]
+          ],
+          "control": "A confirmation restricted to an archive folder leaves replacement in the active production folder open.",
+          "action": "Ask Layout to identify its active brief revision and confirm removal or replacement of revision 1. The release editor retains publication authority."
+        },
+        "row_destinations": {
+          "T5": {
+            "target_page": 9,
+            "distance_to_first_cell_top_pt": 9.99
+          },
+          "T6": {
+            "target_page": 9,
+            "distance_to_first_cell_top_pt": 9.24
+          }
+        }
+      },
+      "archive_comparison": {
+        "archived_issue": "SC-BR-06",
+        "prior_heading_ids_and_pages_retained": [
+          "p1",
+          "p2",
+          "p3",
+          "SC-03.1",
+          "SC-03.2",
+          "p4",
+          "SC-04.1",
+          "SC-04.2",
+          "p5",
+          "SC-05.1",
+          "SC-05.2",
+          "SC-05.3",
+          "p6",
+          "SC-06.1",
+          "SC-06.2",
+          "p7",
+          "SC-07.1",
+          "SC-07.2",
+          "p8",
+          "SC-08.1",
+          "SC-08.2",
+          "SC-08.3"
+        ],
+        "historical_table_contents_equal": [
+          "custody",
+          "source-row"
+        ],
+        "new_final_page": 9
+      },
+      "page_one_layout": {
+        "textRegions": [
+          {
+            "text": "Scarlett",
+            "bounds": [
+              34.0078125,
+              26.91796875,
+              285.8203125,
+              112.40625
+            ]
+          },
+          {
+            "text": "Brand overview",
+            "bounds": [
+              34.0078125,
+              470.54296875,
+              180.890625,
+              494.73046875
+            ]
+          },
+          {
+            "text": "SC-BR-07   /   Colour edition",
+            "bounds": [
+              34.0078125,
+              527.9765625,
+              232.4296875,
+              540.9609375
+            ]
+          },
+          {
+            "text": "Reference edition · 3 December 2026",
+            "bounds": [
+              34.0078125,
+              545.203125,
+              232.4296875,
+              558.1875
+            ]
+          },
+          {
+            "text": "An editorial guide for people who prepare, circulate and correct publications. Follow a catalogue correction from the original quotation to the PDF a recipient keeps in its active production folder.",
+            "bounds": [
+              34.0078125,
+              595.265625,
+              218.25,
+              710.51953125
+            ]
+          },
+          {
+            "text": "SC-BR-07 · Section SC-01",
+            "bounds": [
+              34.0078125,
+              792.76171875,
+              132.78515625,
+              804.6328125
+            ]
+          },
+          {
+            "text": "1 of 9",
+            "bounds": [
+              539.82421875,
+              792.76171875,
+              561.2578125,
+              804.6328125
+            ]
+          },
+          {
+            "text": "Release and corrections: kirtusj.github.io/scarlett/records/sc-br-07/",
+            "bounds": [
+              34.0078125,
+              806.484375,
+              561.2578125,
+              818.35546875
+            ]
+          }
+        ],
+        "accent": "rgba(0, 0, 0, 0)",
+        "width_mm": 209.996484375,
+        "height_mm": 269.9990234375,
+        "left_mm": 0,
+        "top_mm": 0,
+        "source_sha256": "2da6cfb70b10e11e7f9cb9301351382eba6e3b5e3a0d01a5115bb4bf0138e062",
+        "fit": "cover",
+        "heading": "Scarlett",
+        "headingInk": "rgb(250, 247, 239)",
+        "headingPaper": "rgba(0, 0, 0, 0)",
+        "substrate": "rgb(250, 247, 239)",
+        "boundary": "rgb(0, 0, 0)",
+        "boundaryThickness": 0,
+        "metadata": [
+          "Brand overview",
+          "SC-BR-07   /   Colour edition\n\nReference edition · 3 December 2026",
+          "An editorial guide for people who prepare, circulate and correct publications. Follow a catalogue correction from the original quotation to the PDF a recipient keeps in its active production folder."
+        ],
+        "footer": "SC-BR-07 · Section SC-01\n1 of 9\nRelease and corrections: kirtusj.github.io/scarlett/records/sc-br-07/",
+        "canonical_asset": "scarlett-splash.png"
+      },
+      "cover_heading_displacement_between_editions_pt": 327.947987,
+      "cover_tagged_reading_order_matches_master": true,
+      "cover_text_in_verified_visual_order": "Scarlett Brand overview SC-BR-07 / Colour edition Reference edition · 3 December 2026 An editorial guide for people who\nprepare, circulate and correct\npublications. Follow a catalogue\ncorrection from the original\nquotation to the PDF a recipient\nkeeps in its active production\nfolder. SC-BR-07 · Section SC-01 1 of 9 Release and corrections: kirtusj.github.io/scarlett/records/sc-br-07/",
+      "individually_identified_member_portraits": [
+        {
+          "name": "Scarlett",
+          "office_or_roster_role": "President",
+          "asset": "artwork/roster/scarlett-colour.png",
+          "caption_action": "Scarlett asks which revision the room is looking at.",
+          "sha256": "540e80ddf54cec17d6b8cc0afc32ba60659b6196fefee5a35c690844360a94d2",
+          "changed_from_06": false,
+          "archive_06_sha256": "540e80ddf54cec17d6b8cc0afc32ba60659b6196fefee5a35c690844360a94d2"
+        },
+        {
+          "name": "Rodrick",
+          "office_or_roster_role": "Vice President",
+          "asset": "artwork/roster/rodrick-colour.png",
+          "caption_action": "Rodrick keeps the proof open and waits for the answer.",
+          "sha256": "80984184370603a1438edf809aea7a8b1983feb73d58523a14336242a57761e9",
+          "changed_from_06": false,
+          "archive_06_sha256": "80984184370603a1438edf809aea7a8b1983feb73d58523a14336242a57761e9"
+        },
+        {
+          "name": "Kai",
+          "office_or_roster_role": "Member",
+          "asset": "artwork/roster/kai-colour.png",
+          "caption_action": "Kai surfs waves and the World Wide Web. He follows the extract’s link back to the original record.",
+          "sha256": "79ccdbb04cf86e7e04ec2ac641fdd92bd8edbea9cdca4f14cd4579b50cb1b428",
+          "changed_from_06": false,
+          "archive_06_sha256": "79ccdbb04cf86e7e04ec2ac641fdd92bd8edbea9cdca4f14cd4579b50cb1b428"
+        },
+        {
+          "name": "Scout",
+          "office_or_roster_role": "Member",
+          "asset": "artwork/roster/scout-colour.png",
+          "caption_action": "Scout takes down the exact words, then checks who said them.",
+          "sha256": "821b6ee9a9a701b5f75b85a6d5a69144a2125ee32fb3803722d3d494eb3fa60e",
+          "changed_from_06": false,
+          "archive_06_sha256": "821b6ee9a9a701b5f75b85a6d5a69144a2125ee32fb3803722d3d494eb3fa60e"
+        },
+        {
+          "name": "Taylor",
+          "office_or_roster_role": "Member",
+          "asset": "artwork/roster/taylor-colour.png",
+          "caption_action": "Taylor, wearing her hardhat, checks that caption and image refer to the same revision before signing off the caption.",
+          "sha256": "5950b03b6e4a622969d0dec74589e876efcfad24627ee80b58dd270ff7300d65",
+          "changed_from_06": false,
+          "archive_06_sha256": "5950b03b6e4a622969d0dec74589e876efcfad24627ee80b58dd270ff7300d65"
+        }
+      ],
+      "offline_display_font": {
+        "file": "typography/LibreBodoni-Regular.ttf",
+        "complete_font_embedded_in_html": true,
+        "OS2_weight_class": 400,
+        "sha256": "4b38d82140e15d98401f4479d3fb6fc99fc6f44444a57c987f5c8fe2ad6f0b16"
+      }
+    },
+    {
+      "document": "scarlett-relief",
+      "pages": 9,
+      "paper": "A4",
+      "page_structure": "Dedicated cover, linked contents on page two, final appendix.",
+      "page_evidence": [
+        {
+          "page": 1,
+          "document_id": "SC-BR-07",
+          "section": "SC-01",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Scarlett",
+          "words_extracted": 54,
+          "production_rgb_proof_sha256": "582e3c93ae8f780f3c9c48e3c3cb7e4c979132efc23967a1e577b91fb2135aa7",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Semibold",
+              "BAAAAA+SegoeUI",
+              "CAAAAA+LibreBodoni-Regular"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 1,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "3deeab9d728a5fd1c87bd29868de610958f8feb32b281c1d44c0435710f92efe"
+          }
+        },
+        {
+          "page": 2,
+          "document_id": "SC-BR-07",
+          "section": "SC-02",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Contents",
+          "words_extracted": 108,
+          "production_rgb_proof_sha256": "5b329a304559dc1b2a1844e70752222aca36616293bbcf9ed47355233c755ed6",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Semibold",
+              "BAAAAA+SegoeUI",
+              "CAAAAA+LibreBodoni-Regular",
+              "DAAAAA+SegoeUI-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 2,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "c8bfc999613ff497410c761115e4b5b534d7b244beec04faaf8d0d286c986ccb"
+          }
+        },
+        {
+          "page": 3,
+          "document_id": "SC-BR-07",
+          "section": "SC-03",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Attribution on the page",
+          "words_extracted": 254,
+          "production_rgb_proof_sha256": "39096c732db663ca044b7c20f4114b94b6083164f1626d5c814040950c90a6e8",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Semibold",
+              "BAAAAA+SegoeUI",
+              "CAAAAA+LibreBodoni-Regular",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 3,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "dc55ad616b1f146801f676bf5d6d55a764f6b9e01fe7f288ae657b47a2d286ac"
+          }
+        },
+        {
+          "page": 4,
+          "document_id": "SC-BR-07",
+          "section": "SC-04",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "The officers in print",
+          "words_extracted": 241,
+          "production_rgb_proof_sha256": "70ed4dfe96148dbb070eeb62c6010aaafff8b6af7071a4621b83c2fb7219d0ec",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Semibold",
+              "BAAAAA+SegoeUI",
+              "CAAAAA+LibreBodoni-Regular",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 4,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "27bb302fa9f2921387bb73e740cdbc2a86edfaa55d9d55989d04bdaeb4267b94"
+          }
+        },
+        {
+          "page": 5,
+          "document_id": "SC-BR-07",
+          "section": "SC-05",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Correcting a detached quotation",
+          "words_extracted": 377,
+          "production_rgb_proof_sha256": "5c09d11a84d0c8f9977d8a0bd9b5e85e89ddd7f275566a205d2d536f08847be4",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Semibold",
+              "BAAAAA+SegoeUI",
+              "CAAAAA+LibreBodoni-Regular",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold",
+              "FAAAAA+SegoeUI-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 5,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "c15e575abfd62a5ab7fd25472791e564677d00b1839a5fd4f090dab11db56685"
+          }
+        },
+        {
+          "page": 6,
+          "document_id": "SC-BR-07",
+          "section": "SC-06",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Who holds which copy",
+          "words_extracted": 248,
+          "production_rgb_proof_sha256": "0fa85b8b4b138188284124b27c8a43953e5c049dd713b9b3e9f7ab5773d93ea6",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Semibold",
+              "BAAAAA+SegoeUI",
+              "CAAAAA+LibreBodoni-Regular",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold",
+              "FAAAAA+SegoeUI-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 6,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "fcfbfef4bc20993333a2b7508126b9d2f1d6ffece4e86efc3955ae36903c06ba"
+          }
+        },
+        {
+          "page": 7,
+          "document_id": "SC-BR-07",
+          "section": "SC-07",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Member portraits",
+          "words_extracted": 217,
+          "production_rgb_proof_sha256": "5c9619aa0d14c22b8dc8614c04b93a3204a64774b7fa3240b9109eae8a5787c6",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Semibold",
+              "BAAAAA+SegoeUI",
+              "CAAAAA+LibreBodoni-Regular",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold",
+              "FAAAAA+SegoeUI-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 7,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "c3ff92953436debe27c349c3c29c9313e869c9efa9068fd7e87bdc3deeeb60d6"
+          }
+        },
+        {
+          "page": 8,
+          "document_id": "SC-BR-07",
+          "section": "SC-08",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Appendix. Publication controls",
+          "words_extracted": 269,
+          "production_rgb_proof_sha256": "a81338946eed00bdd0578d4fd826f9a35c1e51e910fb8bb35cc9daee109af2d6",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Semibold",
+              "BAAAAA+SegoeUI",
+              "CAAAAA+LibreBodoni-Regular",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 8,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "b389d31c7992aa1253721e7b17b4ee579e1cbfb74a0f8c2e844946e6bd201ee1"
+          }
+        },
+        {
+          "page": 9,
+          "document_id": "SC-BR-07",
+          "section": "SC-09",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+          "printed_heading": "Appendix. Verify a recipient’s working copy",
+          "words_extracted": 274,
+          "production_rgb_proof_sha256": "68aef9576f77c12be9c42cd42016ddb94939d63781c10b8724282a810a0e7e70",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Semibold",
+              "BAAAAA+SegoeUI",
+              "CAAAAA+LibreBodoni-Regular",
+              "DAAAAA+SegoeUI-Bold",
+              "EAAAAA+Consolas-Bold",
+              "FAAAAA+SegoeUI-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 9,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "66b3c5aa87cb3ce5c5c710d132ed2466c5bbe8a18ef7fc773c031d37c46f45eb"
+          }
+        }
+      ],
+      "raster_proof_resolution_dpi": 100,
+      "pdf_tagged": true,
+      "outline": [
+        {
+          "code": "SC-01",
+          "level": 1,
+          "title": "Scarlett",
+          "page": 1,
+          "parent": "",
+          "pdf_top": 475.410627,
+          "pdf_left": 51.0234354,
+          "cover_destination_registration": {
+            "raw_browser_xyz_pt": [
+              54.047165,
+              480.56216
+            ],
+            "actual_printed_glyph_xyz_pt": [
+              51.023435374023435,
+              475.4106272932237
+            ],
+            "verified_destination_paths": [
+              "outline",
+              "/p1",
+              "/SC-01"
+            ],
+            "verified_page": 1,
+            "coordinate_system": "PDF points from lower left"
+          },
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-02",
+          "level": 2,
+          "title": "Contents",
+          "page": 2,
+          "parent": "Scarlett",
+          "pdf_top": 751.66412,
+          "pdf_left": 52.449318,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-03",
+          "level": 2,
+          "title": "Attribution on the page",
+          "page": 3,
+          "parent": "Scarlett",
+          "pdf_top": 751.66406,
+          "pdf_left": 50.527477,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-03.1",
+          "level": 3,
+          "title": "Officers and contributors",
+          "page": 3,
+          "parent": "Attribution on the page",
+          "pdf_top": 604.42419,
+          "pdf_left": 90.821083,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-03.2",
+          "level": 3,
+          "title": "Quote and attribution",
+          "page": 3,
+          "parent": "Attribution on the page",
+          "pdf_top": 501.67404,
+          "pdf_left": 90.837067,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-04",
+          "level": 2,
+          "title": "The officers in print",
+          "page": 4,
+          "parent": "Scarlett",
+          "pdf_top": 751.63312,
+          "pdf_left": 51.922363,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-04.1",
+          "level": 3,
+          "title": "Retain the identity of each bird",
+          "page": 4,
+          "parent": "The officers in print",
+          "pdf_top": 509.15811,
+          "pdf_left": 90.325157,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-04.2",
+          "level": 3,
+          "title": "The officers in the proceedings",
+          "page": 4,
+          "parent": "The officers in print",
+          "pdf_top": 389.15811,
+          "pdf_left": 90.581108,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-05",
+          "level": 2,
+          "title": "Correcting a detached quotation",
+          "page": 5,
+          "parent": "Scarlett",
+          "pdf_top": 751.66406,
+          "pdf_left": 52.449318,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-05.1",
+          "level": 3,
+          "title": "Recover the scope of the quotation",
+          "page": 5,
+          "parent": "Correcting a detached quotation",
+          "pdf_top": 621.65808,
+          "pdf_left": 90.325157,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-05.2",
+          "level": 3,
+          "title": "State what the correction changes",
+          "page": 5,
+          "parent": "Correcting a detached quotation",
+          "pdf_top": 399.67404,
+          "pdf_left": 90.981049,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-05.3",
+          "level": 3,
+          "title": "Trace the linked extract",
+          "page": 5,
+          "parent": "Correcting a detached quotation",
+          "pdf_top": 313.23236,
+          "pdf_left": 90.581108,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-06",
+          "level": 2,
+          "title": "Who holds which copy",
+          "page": 6,
+          "parent": "Scarlett",
+          "pdf_top": 751.29187,
+          "pdf_left": 50.217506,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-06.1",
+          "level": 3,
+          "title": "What the log establishes",
+          "page": 6,
+          "parent": "Who holds which copy",
+          "pdf_top": 343.23233,
+          "pdf_left": 89.701248,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-06.2",
+          "level": 3,
+          "title": "Cite the custody decision",
+          "page": 6,
+          "parent": "Who holds which copy",
+          "pdf_top": 239.92407,
+          "pdf_left": 90.853073,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-07",
+          "level": 2,
+          "title": "Member portraits",
+          "page": 7,
+          "parent": "Scarlett",
+          "pdf_top": 751.29187,
+          "pdf_left": 51.395405,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-07.1",
+          "level": 3,
+          "title": "Officers",
+          "page": 7,
+          "parent": "Member portraits",
+          "pdf_top": 638.17407,
+          "pdf_left": 90.821083,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-07.2",
+          "level": 3,
+          "title": "Members",
+          "page": 7,
+          "parent": "Member portraits",
+          "pdf_top": 379.98233,
+          "pdf_left": 90.309151,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-08",
+          "level": 2,
+          "title": "Appendix. Publication controls",
+          "page": 8,
+          "parent": "Scarlett",
+          "pdf_top": 751.66406,
+          "pdf_left": 50.527477,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-08.1",
+          "level": 3,
+          "title": "Graphic identity and reproduction",
+          "page": 8,
+          "parent": "Appendix. Publication controls",
+          "pdf_top": 692.17407,
+          "pdf_left": 90.837067,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-08.2",
+          "level": 3,
+          "title": "Quotations and change notices",
+          "page": 8,
+          "parent": "Appendix. Publication controls",
+          "pdf_top": 539.17407,
+          "pdf_left": 90.837067,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-08.3",
+          "level": 3,
+          "title": "Reading a detached sheet",
+          "page": 8,
+          "parent": "Appendix. Publication controls",
+          "pdf_top": 418.98233,
+          "pdf_left": 90.325157,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-09",
+          "level": 2,
+          "title": "Appendix. Verify a recipient’s working copy",
+          "page": 9,
+          "parent": "Scarlett",
+          "pdf_top": 751.66449,
+          "pdf_left": 50.527477,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-09.1",
+          "level": 3,
+          "title": "Read the circulation and replacement records",
+          "page": 9,
+          "parent": "Appendix. Verify a recipient’s working copy",
+          "pdf_top": 570.4823,
+          "pdf_left": 90.325157,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        },
+        {
+          "code": "SC-09.2",
+          "level": 3,
+          "title": "Assign the next action",
+          "page": 9,
+          "parent": "Appendix. Verify a recipient’s working copy",
+          "pdf_top": 353.92404,
+          "pdf_left": 89.861229,
+          "actual_heading_fonts": [
+            "CAAAAA+LibreBodoni-Regular"
+          ]
+        }
+      ],
+      "contents_link_destinations_on_page_two": {
+        "p1": 1,
+        "p3": 3,
+        "p4": 4,
+        "p5": 5,
+        "p6": 6,
+        "p7": 7,
+        "p8": 8,
+        "p9": 9
+      },
+      "subsection_citation_lookup": {
+        "locator": "SC-06.1",
+        "printed_heading": "What the log establishes",
+        "page": 6
+      },
+      "linked_extract_readback": {
+        "extract": {
+          "id": "EX-12",
+          "brief": "WB-02",
+          "placement": [
+            "B",
+            "Figure 6"
+          ],
+          "quoted_words": "Crop checked.",
+          "section": "SC-05.3",
+          "page": 5
+        },
+        "source": {
+          "register": "IR-7",
+          "frozen_at": "2026-12-03T09:00:00Z",
+          "row": [
+            "C17",
+            "PH-18",
+            "03",
+            "Crop checked."
+          ],
+          "pdf_and_html_link_destination": "C17",
+          "page": 5
+        },
+        "reperformed": {
+          "original": {
+            "transcription": "match",
+            "object_revision": "mismatch"
+          },
+          "test_copy_correct_scope_PH18_rev03": {
+            "transcription": "match",
+            "object_revision": "match"
+          },
+          "test_copy_altered_words": {
+            "transcription": "mismatch",
+            "object_revision": "mismatch"
+          },
+          "test_copy_unavailable_original": {
+            "transcription": "open",
+            "object_revision": "open"
+          }
+        },
+        "retention": "Retain EX-12 with its circulated placement and IR-7/C17 with the frozen original object and revision."
+      },
+      "artwork_readback": {
+        "cover_source": "artwork/scarlett-cover-relief.png",
+        "cover_image_description": "White paper relief of Rodrick and Scarlett. Fine feathers on the smaller bird and her feet meet the larger bird’s broad shoulder feathers.",
+        "cover_source_dimensions_px": [
+          1315,
+          1196
+        ],
+        "cover_source_sha256": "117edd629c2eba28e692ce04f52a50eb8674894342466f3a8e3420d227590848",
+        "complete_source_image_embedded_in_HTML": true,
+        "decoded_PDF_cover_image_matches_reusable_RGB_pixels": true,
+        "source_rectangle_embedded_in_PDF_px": [
+          0,
+          0,
+          1315,
+          1196
+        ],
+        "decoded_PDF_image_dimensions_px": [
+          1315,
+          1196
+        ],
+        "source_rectangle_RGB_sha256": "5c6901c4d540982989052e3b0a2fd83ba061bbde25b1b507d0ff692486e99b95",
+        "page": 7,
+        "individual_portraits_in_pdf": 5,
+        "all_five_decoded_PDF_images_match_reusable_RGB_pixels": true
+      },
+      "links_to_internal_named_destinations": [
+        "C17",
+        "SC-05",
+        "SC-06",
+        "SC-07",
+        "SC-09",
+        "T5",
+        "T6",
+        "p1",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9"
+      ],
+      "preserved_external_pdf_links": [
+        "https://kirtusj.github.io/scarlett/records/sc-br-07/",
+        "https://support.datacite.org/docs/versioning",
+        "https://www.crossref.org/documentation/crossmark/",
+        "https://www.faa.gov/about/initiatives/maintenance_hf/FFP_Operator_Manual.pdf#page=23",
+        "https://www.ibm.com/annualreport/assets/past-reports/2022-ibm-annual-report.pdf#page=1",
+        "https://www.investor.jnj.com/files/doc_financials/2024/q4/Form-10-K-2024-as-filed-13Feb2025.pdf#page=1",
+        "https://www.w3.org/TR/annotation-model/#text-quote-selector",
+        "https://www.w3.org/TR/prov-o/#wasQuotedFrom"
+      ],
+      "widths_checked_css_px": [
+        320,
+        768,
+        1280
+      ],
+      "detected_html_horizontal_overflow": false,
+      "detected_print_overflow": false,
+      "paint_by_page_and_view": {
+        "screen320": [
+          {
+            "page": 1,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 2,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 3,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 4,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 5,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 6,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 7,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 8,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 9,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          }
+        ],
+        "screen768": [
+          {
+            "page": 1,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 2,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 3,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 4,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 5,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 6,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 7,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 8,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 9,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          }
+        ],
+        "screen1280": [
+          {
+            "page": 1,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 2,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 3,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 4,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 5,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 6,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 7,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 8,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 9,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          }
+        ],
+        "print": [
+          {
+            "page": 1,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 2,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 3,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 4,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 5,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 6,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 7,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 8,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 9,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          }
+        ]
+      },
+      "embedded_relief_image_measurements": [
+        {
+          "alt": "White paper relief of Rodrick and Scarlett. Fine feathers on the smaller bird and her feet meet the larger bird’s broad shoulder feathers.",
+          "pixel_count": 1572740,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "alt": "Detail of Rodrick’s nape and shoulder",
+          "pixel_count": 71918,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "alt": "Detail of Scarlett’s cheek and breast",
+          "pixel_count": 39216,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "alt": "Individual portrait of Scarlett.",
+          "pixel_count": 1572516,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "alt": "Individual portrait of Rodrick.",
+          "pixel_count": 1572516,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "alt": "Kai the surfbird crouches low on his surfboard in white cardboard 3D glasses with red and cyan lenses. A small wave of individual binary digits curls beneath the board.",
+          "pixel_count": 1572516,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "alt": "Scout the mockingbird in a knit French beret, carrying a knapsack with a notebook and pencil peeking out.",
+          "pixel_count": 1572516,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "alt": "Taylor, a tailorbird wearing her hardhat, checks that a caption and image refer to the same revision in the fictional meeting.",
+          "pixel_count": 1572516,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        }
+      ],
+      "keyboard_contents_by_width": {
+        "320": [
+          {
+            "id": "p1",
+            "label": "Scarlett Page 1",
+            "page": 1,
+            "tabPresses": 5,
+            "activated": true
+          },
+          {
+            "id": "p3",
+            "label": "Attribution on the page Page 3",
+            "page": 3,
+            "tabPresses": 6,
+            "activated": true
+          },
+          {
+            "id": "p4",
+            "label": "The officers in print Page 4",
+            "page": 4,
+            "tabPresses": 7,
+            "activated": true
+          },
+          {
+            "id": "p5",
+            "label": "Correcting a detached quotation Page 5",
+            "page": 5,
+            "tabPresses": 8,
+            "activated": true
+          },
+          {
+            "id": "p6",
+            "label": "Who holds which copy Page 6",
+            "page": 6,
+            "tabPresses": 9,
+            "activated": true
+          },
+          {
+            "id": "p7",
+            "label": "Member portraits Page 7",
+            "page": 7,
+            "tabPresses": 10,
+            "activated": true
+          },
+          {
+            "id": "p8",
+            "label": "Appendix. Publication controls Page 8",
+            "page": 8,
+            "tabPresses": 11,
+            "activated": true
+          },
+          {
+            "id": "p9",
+            "label": "Appendix. Verify a recipient’s working copy Page 9",
+            "page": 9,
+            "tabPresses": 12,
+            "activated": true
+          }
+        ],
+        "768": [
+          {
+            "id": "p1",
+            "label": "Scarlett Page 1",
+            "page": 1,
+            "tabPresses": 5,
+            "activated": true
+          },
+          {
+            "id": "p3",
+            "label": "Attribution on the page Page 3",
+            "page": 3,
+            "tabPresses": 6,
+            "activated": true
+          },
+          {
+            "id": "p4",
+            "label": "The officers in print Page 4",
+            "page": 4,
+            "tabPresses": 7,
+            "activated": true
+          },
+          {
+            "id": "p5",
+            "label": "Correcting a detached quotation Page 5",
+            "page": 5,
+            "tabPresses": 8,
+            "activated": true
+          },
+          {
+            "id": "p6",
+            "label": "Who holds which copy Page 6",
+            "page": 6,
+            "tabPresses": 9,
+            "activated": true
+          },
+          {
+            "id": "p7",
+            "label": "Member portraits Page 7",
+            "page": 7,
+            "tabPresses": 10,
+            "activated": true
+          },
+          {
+            "id": "p8",
+            "label": "Appendix. Publication controls Page 8",
+            "page": 8,
+            "tabPresses": 11,
+            "activated": true
+          },
+          {
+            "id": "p9",
+            "label": "Appendix. Verify a recipient’s working copy Page 9",
+            "page": 9,
+            "tabPresses": 12,
+            "activated": true
+          }
+        ],
+        "1280": [
+          {
+            "id": "p1",
+            "label": "Scarlett Page 1",
+            "page": 1,
+            "tabPresses": 5,
+            "activated": true
+          },
+          {
+            "id": "p3",
+            "label": "Attribution on the page Page 3",
+            "page": 3,
+            "tabPresses": 6,
+            "activated": true
+          },
+          {
+            "id": "p4",
+            "label": "The officers in print Page 4",
+            "page": 4,
+            "tabPresses": 7,
+            "activated": true
+          },
+          {
+            "id": "p5",
+            "label": "Correcting a detached quotation Page 5",
+            "page": 5,
+            "tabPresses": 8,
+            "activated": true
+          },
+          {
+            "id": "p6",
+            "label": "Who holds which copy Page 6",
+            "page": 6,
+            "tabPresses": 9,
+            "activated": true
+          },
+          {
+            "id": "p7",
+            "label": "Member portraits Page 7",
+            "page": 7,
+            "tabPresses": 10,
+            "activated": true
+          },
+          {
+            "id": "p8",
+            "label": "Appendix. Publication controls Page 8",
+            "page": 8,
+            "tabPresses": 11,
+            "activated": true
+          },
+          {
+            "id": "p9",
+            "label": "Appendix. Verify a recipient’s working copy Page 9",
+            "page": 9,
+            "tabPresses": 12,
+            "activated": true
+          }
+        ]
+      },
+      "pdf_source_row_landing": {
+        "id": "C17",
+        "target_folio": 5,
+        "source_cell_text": [
+          "C17",
+          "PH-18",
+          "03",
+          "Crop checked."
+        ],
+        "source_sections": [
+          "SC-05.3"
+        ],
+        "source_folios": [
+          5
+        ],
+        "actual_pdf_left_pt": 51.0,
+        "actual_pdf_top_from_page_top_pt": 736.499997,
+        "printed_row_top_pt": 737.8648269707948,
+        "printed_row_bottom_pt": 765.2804856663138,
+        "actual_annotation_count_per_source_folio": {
+          "5": 1
+        }
+      },
+      "worked_appendix": {
+        "reader_case": {
+          "source": "SC-06 T3–T4 at 10:05 UTC. SC-09 adds fictional follow-up T5–T6, 3 December 2026.",
+          "confirmed_at_UTC": {
+            "10:05": {
+              "Print_received_revision_2": false,
+              "Print_confirmed_local_replacement": false,
+              "Layout_confirmed_local_replacement": false
+            },
+            "10:12": {
+              "Print_received_revision_2": true,
+              "Print_confirmed_local_replacement": false,
+              "Layout_confirmed_local_replacement": false
+            },
+            "10:18": {
+              "Print_received_revision_2": true,
+              "Print_confirmed_local_replacement": true,
+              "Layout_confirmed_local_replacement": false
+            }
+          },
+          "source_statements": [
+            [
+              "T5",
+              "10:12",
+              "Received CN-14 and the corrected WB-02 proof B revision 2 PDF."
+            ],
+            [
+              "T6",
+              "10:18",
+              "Replaced WB-02 proof B revision 1 with revision 2 in our active production folder."
+            ]
+          ],
+          "control": "A confirmation restricted to an archive folder leaves replacement in the active production folder open.",
+          "action": "Ask Layout to identify its active brief revision and confirm removal or replacement of revision 1. The release editor retains publication authority."
+        },
+        "row_destinations": {
+          "T5": {
+            "target_page": 9,
+            "distance_to_first_cell_top_pt": 9.99
+          },
+          "T6": {
+            "target_page": 9,
+            "distance_to_first_cell_top_pt": 9.24
+          }
+        }
+      },
+      "archive_comparison": {
+        "archived_issue": "SC-BR-06",
+        "prior_heading_ids_and_pages_retained": [
+          "p1",
+          "p2",
+          "p3",
+          "SC-03.1",
+          "SC-03.2",
+          "p4",
+          "SC-04.1",
+          "SC-04.2",
+          "p5",
+          "SC-05.1",
+          "SC-05.2",
+          "SC-05.3",
+          "p6",
+          "SC-06.1",
+          "SC-06.2",
+          "p7",
+          "SC-07.1",
+          "SC-07.2",
+          "p8",
+          "SC-08.1",
+          "SC-08.2",
+          "SC-08.3"
+        ],
+        "historical_table_contents_equal": [
+          "custody",
+          "source-row"
+        ],
+        "new_final_page": 9
+      },
+      "page_one_layout": {
+        "textRegions": [
+          {
+            "text": "Scarlett",
+            "bounds": [
+              51.0234375,
+              359.9765625,
+              223.16015625,
+              414.85546875
+            ]
+          },
+          {
+            "text": "Brand overview",
+            "bounds": [
+              51.0234375,
+              418.25390625,
+              544.2421875,
+              435.75
+            ]
+          },
+          {
+            "text": "SC-BR-07   /   Bas-relief edition",
+            "bounds": [
+              51.0234375,
+              453.4921875,
+              191.73046875,
+              466.4765625
+            ]
+          },
+          {
+            "text": "Reference edition · 3 December 2026",
+            "bounds": [
+              377.14453125,
+              453.4921875,
+              544.2421875,
+              466.4765625
+            ]
+          },
+          {
+            "text": "An editorial guide for people who prepare, circulate and correct publications. Follow a catalogue correction from the original quotation to the PDF a recipient keeps in its active production folder.",
+            "bounds": [
+              51.0234375,
+              475.546875,
+              462.046875,
+              524.484375
+            ]
+          },
+          {
+            "text": "SC-BR-07 · Section SC-01",
+            "bounds": [
+              51.0234375,
+              784.453125,
+              149.80078125,
+              797.6484375
+            ]
+          },
+          {
+            "text": "1 of 9",
+            "bounds": [
+              522.80859375,
+              784.453125,
+              544.2421875,
+              797.6484375
+            ]
+          },
+          {
+            "text": "Release and corrections: kirtusj.github.io/scarlett/records/sc-br-07/",
+            "bounds": [
+              51.0234375,
+              799.5,
+              544.2421875,
+              812.6953125
+            ]
+          }
+        ],
+        "accent": "rgba(0, 0, 0, 0)",
+        "width_mm": 173.99661458333333,
+        "height_mm": 104.9982421875,
+        "left_mm": 17.999934895833334,
+        "top_mm": 12.99765625,
+        "source_sha256": "117edd629c2eba28e692ce04f52a50eb8674894342466f3a8e3420d227590848",
+        "fit": "contain",
+        "heading": "Scarlett",
+        "headingInk": "rgb(0, 0, 0)",
+        "headingPaper": "rgba(0, 0, 0, 0)",
+        "substrate": "rgb(255, 255, 255)",
+        "boundary": "rgb(0, 0, 0)",
+        "boundaryThickness": 0,
+        "metadata": [
+          "Brand overview",
+          "SC-BR-07   /   Bas-relief edition\n\nReference edition · 3 December 2026",
+          "An editorial guide for people who prepare, circulate and correct publications. Follow a catalogue correction from the original quotation to the PDF a recipient keeps in its active production folder."
+        ],
+        "footer": "SC-BR-07 · Section SC-01\n1 of 9\nRelease and corrections: kirtusj.github.io/scarlett/records/sc-br-07/",
+        "canonical_asset": "scarlett-cover-relief.png"
+      },
+      "cover_heading_displacement_between_editions_pt": 327.947987,
+      "cover_tagged_reading_order_matches_master": true,
+      "cover_text_in_verified_visual_order": "Scarlett Brand overview SC-BR-07 / Bas-relief edition Reference edition · 3 December 2026 An editorial guide for people who prepare, circulate and correct publications.\nFollow a catalogue correction from the original quotation to the PDF a\nrecipient keeps in its active production folder. SC-BR-07 · Section SC-01 1 of 9 Release and corrections: kirtusj.github.io/scarlett/records/sc-br-07/",
+      "individually_identified_member_portraits": [
+        {
+          "name": "Scarlett",
+          "office_or_roster_role": "President",
+          "asset": "artwork/roster/scarlett-relief.png",
+          "caption_action": "Scarlett asks which revision the room is looking at.",
+          "sha256": "f8941ccfe908f9f08299b6e84103398e4ef2173e1437e35b9be12c52d975cc00",
+          "changed_from_06": false,
+          "archive_06_sha256": "f8941ccfe908f9f08299b6e84103398e4ef2173e1437e35b9be12c52d975cc00"
+        },
+        {
+          "name": "Rodrick",
+          "office_or_roster_role": "Vice President",
+          "asset": "artwork/roster/rodrick-relief.png",
+          "caption_action": "Rodrick keeps the proof open and waits for the answer.",
+          "sha256": "897c09a91d3e31f6fe28b247893702afba94296d0aba2bd7f55cba3ef7a3752e",
+          "changed_from_06": false,
+          "archive_06_sha256": "897c09a91d3e31f6fe28b247893702afba94296d0aba2bd7f55cba3ef7a3752e"
+        },
+        {
+          "name": "Kai",
+          "office_or_roster_role": "Member",
+          "asset": "artwork/roster/kai-relief.png",
+          "caption_action": "Kai surfs waves and the World Wide Web. He follows the extract’s link back to the original record.",
+          "sha256": "363bd83ff1d3954358d10aadf705ce476bbc901f9ce144c96b61725f50425d40",
+          "changed_from_06": false,
+          "archive_06_sha256": "363bd83ff1d3954358d10aadf705ce476bbc901f9ce144c96b61725f50425d40"
+        },
+        {
+          "name": "Scout",
+          "office_or_roster_role": "Member",
+          "asset": "artwork/roster/scout-relief.png",
+          "caption_action": "Scout takes down the exact words, then checks who said them.",
+          "sha256": "3f74a0f488331e8b59015fd90a3fa2c7be6d1096193c5a1c8a2239ef031848b2",
+          "changed_from_06": false,
+          "archive_06_sha256": "3f74a0f488331e8b59015fd90a3fa2c7be6d1096193c5a1c8a2239ef031848b2"
+        },
+        {
+          "name": "Taylor",
+          "office_or_roster_role": "Member",
+          "asset": "artwork/roster/taylor-relief.png",
+          "caption_action": "Taylor, wearing her hardhat, checks that caption and image refer to the same revision before signing off the caption.",
+          "sha256": "a89e29bd078a98d9a9d2cd150d7ce0ab02f3d1c82466767fd1f0267cbd1afe96",
+          "changed_from_06": false,
+          "archive_06_sha256": "a89e29bd078a98d9a9d2cd150d7ce0ab02f3d1c82466767fd1f0267cbd1afe96"
+        }
+      ],
+      "offline_display_font": {
+        "file": "typography/LibreBodoni-Regular.ttf",
+        "complete_font_embedded_in_html": true,
+        "OS2_weight_class": 400,
+        "sha256": "4b38d82140e15d98401f4479d3fb6fc99fc6f44444a57c987f5c8fe2ad6f0b16"
+      }
+    }
+  ],
+  "worked_example_check": {
+    "source": "SC-05 notice CN-14 and SC-06 custody log T1–T4 for brief WB-02.",
+    "cutoff": "2026-12-03T10:05:00Z",
+    "source_custody_rows": [
+      [
+        "T1 · 09:10",
+        "Scout",
+        "Retained EX-12 and transcribed the original IR-7/C17 after Kai followed its link. Filed map M1 from proof A."
+      ],
+      [
+        "T2 · 09:24",
+        "Taylor",
+        "Retained IR-7 and proof B, then matched M2 and M3 to C17 and C19."
+      ],
+      [
+        "T3 · 09:48",
+        "Editor",
+        "Issued CN-14 for brief WB-02 and sent it to Layout and Print."
+      ],
+      [
+        "T4 · 10:02",
+        "Layout",
+        "Acknowledged CN-14 against WB-02."
+      ]
+    ],
+    "confirmed": [
+      "Layout"
+    ],
+    "open": [
+      "Print"
+    ],
+    "fault_treat_dispatch_as_acknowledgement": [
+      "Layout",
+      "Print"
+    ],
+    "test_copy_add_proof_B_only_acknowledgement": [
+      "Layout"
+    ],
+    "test_copy_add_exact_notice_and_brief_acknowledgement": [
+      "Layout",
+      "Print"
+    ],
+    "authority": "The editor issued the notice. The two recipients have separate disposition records."
+  },
+  "edition_comparison": {
+    "method": "Compared visible HTML and extracted PDF text across editions after normalizing spacing and edition labels. The PDF comparison also normalized Unicode. Compared all heading names, locators, hierarchy and pages. The illustrated colour and white relief covers use separate compositions. All interior heading positions were compared across editions.",
+    "html_normalized_text_sha256": {
+      "text": "0f822bdf282f4f5f4d11be2ed355d02fa1c573f98cb4c8be7d5da4ef330ac5cb",
+      "printText": "0f822bdf282f4f5f4d11be2ed355d02fa1c573f98cb4c8be7d5da4ef330ac5cb"
+    },
+    "pdf_normalized_text_sha256": "dae7eab75d9753dba5ddafb86c84cff0cab1da1772ed2865b66511cd2ea9c8b7",
+    "compared_interior_print_heading_coordinates": 24,
+    "largest_paired_interior_heading_offset_pt": 0.0
+  },
+  "reader_rehearsal": "Opened the saved PDF, retrieved the issue record from each printed page, resolved the contents links and the explicitly numbered subsection, traced its worked evidence and distinguished the finding from the authority to act.",
+  "visual_review": "The production operator inspected all folios and both full-size cover proofs, including the integration of the live title with the artwork. The Scarlett gallery was inspected for both Kai treatments and thumbnail legibility of the other member portraits. The raster and grayscale measurements describe the digital output.",
+  "superseded_proof_observations": [
+    {
+      "observed": "The first full-width study separated the title from the artwork. The narrower optical crop in the first asymmetric trial cut off the blue crest.",
+      "resolution": "The selected contact study keeps all three translucent vanes in the crop and places the ivory Bodoni title on the dark part of the image. The editorial panel shares its left alignment. Compared actual print proofs at page size and 160 pixels wide."
+    },
+    {
+      "observed": "On the first appendix proof, equal-width columns left little room for the recipient statement.",
+      "resolution": "Assigned the two short identifiers narrow columns and gave the statement the remaining width. Checked the final table and its individual PDF row links."
+    },
+    {
+      "observed": "A preflight browser bookmark joined two words at a soft line break in the last appendix title.",
+      "resolution": "Preserved the written heading in the accessible name and checked each final bookmark against the full printed title and its destination."
+    }
+  ],
+  "limits": [
+    "The worked registers and campaign notice are fictional teaching examples.",
+    "No independent assessor, enterprise-reader study, assistive-technology assessment, physical press proof or embossed sample was used.",
+    "Digital grayscale evidence measures the rendering path and tonal separation. Copier and embossing outcomes require physical samples.",
+    "This local receipt records external URI preservation. The public deployment is checked in its own release record."
+  ]
+}
