@@ -57,6 +57,8 @@ The [office-printer proof record](https://kirtusj.github.io/scarlett/design-syst
 
 ## Publication records and reference materials
 
+A permanent record identifies the deposited PDF and lists notices that apply to its digest. This [example from the Science overview](https://kirtusj.github.io/scarlett/records/deposit/68d8ee4991ae2297edd212a4a14ece50a6d0b8007553fbe1763e3f999ad8d4b5/#file-68d8ee4991ae2297edd212a4a14ece50a6d0b8007553fbe1763e3f999ad8d4b5) links directly to the affected file’s reading advisory.
+
 Use a printed section reference to recover its passage, or identify a complete saved PDF by its contents. Publication notices describe the affected material and the scope of a correction. [Printed reference index](https://kirtusj.github.io/scarlett/publications/documents/requirements/) · [Identify a saved PDF](https://kirtusj.github.io/scarlett/verify/) · [Publication notices](https://kirtusj.github.io/scarlett/corrections/) · [Design system](https://kirtusj.github.io/scarlett/design-system/)
 
 The Scarlett printed references can be recovered from a loose sheet or from the index included in either complete PDF collection. [Find a printed passage](https://kirtusj.github.io/scarlett/design-system/section-finder/) · [Download the indexed collections](https://kirtusj.github.io/scarlett/publications/documents/#collections)
