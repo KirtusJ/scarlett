@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="The seven Scarlett editorial modules, their approved names and the subjects they cover.">
+  <title>Scarlett editorial modules · Design system 12</title>
+  <style>
+    @font-face{font-family:"Libre Bodoni";src:url("./type/LibreBodoni-Regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+    :root{color-scheme:light;font-family:"Segoe UI",Arial,sans-serif;font-size:100%;font-synthesis:none;line-height:1.55;background:#fff;color:#000}
+    *{box-sizing:border-box}body{margin:0}main{width:min(100%,71rem);padding:0 clamp(1.15rem,5vw,4.5rem) 3.3rem;margin:auto}
+    a{color:#000;text-decoration-thickness:.08em;text-underline-offset:.2em}
+    a:hover{text-decoration-thickness:.14em}a:focus-visible,[tabindex="-1"]:focus-visible{outline:3px solid #000;outline-offset:4px}
+    .skip{position:absolute;left:1rem;top:.5rem;padding:.5rem .75rem;background:white;transform:translateY(-230%)}.skip:focus{transform:none}
+    header{padding:clamp(1.9rem,5.5vw,4.5rem) 0 1.8rem}
+    header>a{font-size:.94rem}h1{margin:.9rem 0 .65rem;font-family:"Libre Bodoni",Georgia,serif;font-size:clamp(2.5rem,5.9vw,4.25rem);line-height:1.03;letter-spacing:-.025em;font-weight:400}
+    p{margin:0}header p{max-width:65ch;font-size:1.12rem}
+    nav{padding:0 0 1.25rem}nav ul{display:flex;flex-wrap:wrap;list-style:none;gap:.15rem 1.25rem;margin:0;padding:0}
+    nav a{display:inline-block;padding:.34rem 0;font-size:.97rem}
+    .directory{border-top:2px solid #000}
+    .entry{border-bottom:1px solid #b9b9b9;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:1.8rem;align-items:center;padding:1.28rem 0}
+    .entry h2{display:flex;align-items:baseline;column-gap:.64rem;margin:0;color:#000;font-weight:400;line-height:1.2;scroll-margin-top:.9rem}
+    .wordmark{text-transform:uppercase;font-family:"Libre Bodoni",Georgia,serif;font-size:clamp(1.7rem,3.2vw,2.54rem);font-style:normal;font-weight:400;letter-spacing:-.025em}
+    .module{font-size:clamp(1.01rem,1.5vw,1.25rem);font-weight:600;white-space:nowrap}
+    .entry p{max-width:49ch;font-size:1rem}
+    footer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;padding:1.8rem 0 0}
+    footer h2{font-size:1.08rem;margin:0 0 .35rem;line-height:1.3}footer p{font-size:.98rem;max-width:54ch}
+    footer ul{margin:0;padding:0;list-style:none}footer li+li{margin-top:.3rem}
+    .paper-url{display:none}
+    @media(max-width:46rem){
+      .entry{grid-template-columns:1fr;gap:.35rem;padding:1.1rem 0}
+      footer{grid-template-columns:1fr;gap:1.45rem}
+    }
+    @media(max-width:21rem){.entry h2{column-gap:.45rem}.wordmark{font-size:1.56rem}.module{font-size:1rem}}
+    @media(max-width:17rem){.entry h2{flex-wrap:wrap}nav ul{gap:.15rem .85rem}}
+    @media print{
+      @page{size:A4 portrait;margin:16mm 17mm}
+      :root{font-size:10.5pt;line-height:1.37}
+      main{width:100%;padding:0}header{padding:0 0 1rem}header>a{font-size:9pt}h1{font-size:27pt;margin:.5rem 0}
+      header p{font-size:11pt;max-width:76ch}nav,.skip{display:none}
+      .entry{grid-template-columns:1fr 1.1fr;gap:1.15rem;padding:.78rem 0;break-inside:avoid}
+      .entry h2{gap:.45rem}.wordmark{font-size:18pt}.module{font-size:10pt}.entry p{font-size:10pt}
+      footer{grid-template-columns:1fr 1.1fr;gap:1.15rem;padding:1rem 0 0}footer h2{font-size:11pt}footer p,footer li{font-size:9.5pt}
+      .paper-url{display:block;margin-top:1rem;font-size:9pt;white-space:nowrap}a:focus-visible,[tabindex="-1"]:focus-visible{outline:none}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#core">Skip to the module directory</a>
+  <main>
+    <header>
+      <a href="https://kirtusj.github.io/scarlett/design-system/12/">Scarlett design system · Edition 12</a>
+      <h1>Scarlett editorial modules</h1>
+      <p>Use the full module name when identifying the subject of a Scarlett brief. The byline names the contributors, and the issue record gives the publication status.</p>
+    </header>
+    <nav aria-label="Find a module">
+      <ul>
+        <li><a href="#core">Core</a></li>
+        <li><a href="#science">Science</a></li>
+        <li><a href="#mathematics">Mathematics</a></li>
+        <li><a href="#engineering">Engineering</a></li>
+        <li><a href="#cryptography">Cryptography</a></li>
+        <li><a href="#statistics">Statistics</a></li>
+        <li><a href="#quality-assurance">Quality Assurance</a></li>
+      </ul>
+    </nav>
+    <div class="directory">
+      <section class="entry" aria-labelledby="core">
+        <h2 id="core" tabindex="-1"><span class="wordmark">Scarlett</span> <span class="module">Core</span></h2>
+        <p>Publication identity, edition records, contributor credits and corrections.</p>
+      </section>
+      <section class="entry" aria-labelledby="science">
+        <h2 id="science" tabindex="-1"><span class="wordmark">Scarlett</span> <span class="module">Science</span></h2>
+        <p>Research questions, observations, methods and the limits of an interpretation.</p>
+      </section>
+      <section class="entry" aria-labelledby="mathematics">
+        <h2 id="mathematics" tabindex="-1"><span class="wordmark">Scarlett</span> <span class="module">Mathematics</span></h2>
+        <p>Definitions, assumptions, derivations and counterexamples that bear on a result.</p>
+      </section>
+      <section class="entry" aria-labelledby="engineering">
+        <h2 id="engineering" tabindex="-1"><span class="wordmark">Scarlett</span> <span class="module">Engineering</span></h2>
+        <p>Requirements, design decisions, verification evidence and the configuration examined.</p>
+      </section>
+      <section class="entry" aria-labelledby="cryptography">
+        <h2 id="cryptography" tabindex="-1"><span class="wordmark">Scarlett</span> <span class="module">Cryptography</span></h2>
+        <p>Security properties, stated assumptions and the evidence cited for a cryptographic claim.</p>
+      </section>
+      <section class="entry" aria-labelledby="statistics">
+        <h2 id="statistics" tabindex="-1"><span class="wordmark">Scarlett</span> <span class="module">Statistics</span></h2>
+        <p>Populations, units of observation, estimates and the uncertainty attached to a result.</p>
+      </section>
+      <section class="entry" aria-labelledby="quality-assurance">
+        <h2 id="quality-assurance" tabindex="-1"><span class="wordmark">Scarlett</span> <span class="module">Quality Assurance</span></h2>
+        <p>Acceptance criteria, inspection records, exceptions and the disposition of findings.</p>
+      </section>
+    </div>
+    <footer>
+      <div>
+        <h2>Scarlett overview</h2>
+        <ul>
+          <li><a href="https://kirtusj.github.io/scarlett/editions/12/read/scarlett/#SC-11">Read the module appendix online, SC-11</a></li>
+          <li><a href="https://kirtusj.github.io/scarlett/editions/12/scarlett.pdf#page=11">Colour PDF, page 11</a></li>
+          <li><a href="https://kirtusj.github.io/scarlett/editions/12/scarlett-relief.pdf#page=11">Bas-relief PDF, page 11</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>How the names are set</h2>
+        <p>Set the Scarlett wordmark in Libre Bodoni Regular and follow it with the full module name in black. Red Hat’s product guidelines also place the parent identity first. Scarlett uses that ordering for editorial subjects.</p>
+        <p><a href="https://www.redhat.com/en/about/brand/standards/product-logos">Red Hat product logo guidelines</a></p>
+      </div>
+    </footer>
+    <p class="paper-url">Edition 12 · kirtusj.github.io/scarlett/design-system/12/modules/</p>
+  </main>
+</body>
+</html>

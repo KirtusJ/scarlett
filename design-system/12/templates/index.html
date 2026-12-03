@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Publication credits and review commissions · Working templates</title>
+  <style>
+    :root{color-scheme:light;font:100%/1.6 "Segoe UI",system-ui,sans-serif;color:#202d31;background:#fff}
+    *{box-sizing:border-box}body{margin:0}main{width:min(100%,59rem);margin:auto;padding:0 clamp(1.1rem,5vw,4rem) 3rem}
+    h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.12;letter-spacing:-.025em;text-wrap:balance}
+    h1{font-size:clamp(2.35rem,5.8vw,4rem);max-width:18ch;margin:0}h2{font-size:clamp(1.8rem,3.9vw,2.55rem);margin:0}
+    h3{font-size:1.12rem;line-height:1.35;margin:1.15rem 0 .3rem}p{max-width:70ch;margin:.55rem 0 0}
+    header{padding:clamp(2.35rem,7vw,5.3rem) 0 1.65rem}.context{font-size:.9rem;font-weight:650;color:#77382e;margin:0 0 .8rem}
+    header>p:last-child{font-size:1.1rem;max-width:59ch;margin-top:1rem}
+    nav{display:flex;gap:.4rem 1.6rem;flex-wrap:wrap;padding-bottom:1.4rem}
+    a{color:#164f60;text-decoration-thickness:.09em;text-underline-offset:.15em}
+    a:focus-visible{outline:3px solid #8d3326;outline-offset:4px}a:hover{color:#7c3326}
+    nav a,.download{display:inline-block;padding:.45rem 0}
+    section{padding:1.5rem 0 1.65rem;border-top:1px solid #b5c0c0}
+    pre{max-width:100%;overflow-wrap:anywhere;white-space:pre-wrap;border-inline-start:3px solid #8ca9a5;background:#f1f5f3;color:#182c32;padding:1rem 1.15rem;margin:.55rem 0 .15rem;font: .95rem/1.55 "Segoe UI",system-ui,sans-serif}
+    .sample p{margin-top:.45rem}.sources{font-size:.92rem;margin-top:.8rem}.sources a{display:inline-block;margin:.1rem 1rem .25rem 0}
+    .skip{position:absolute;top:.6rem;left:.6rem;background:white;padding:.5rem;transform:translateY(-230%)}.skip:focus{transform:none}
+    .paper-route{display:none}
+    @media print{
+      @page{size:A4;margin:17mm 19mm} :root{font-size:10pt;line-height:1.4;color:black}main{width:auto;padding:0}
+      header{padding:0 0 1rem}h1{font-size:26pt;max-width:none}header>p:last-child{font-size:10.7pt}
+      nav,.download,.skip{display:none}section{border:0;padding:.4rem 0 0}#commission{break-before:page}
+      .context{margin-bottom:.3rem}h2{font-size:19pt}h3{font-size:12pt;margin-top:.8rem}
+      p,.sample p{margin-top:.25rem}pre{padding:.6rem .9rem;font-size:9.5pt;line-height:1.38;break-inside:avoid}
+      .context,a{color:black}.sources{font-size:9pt}.sources a{margin-right:.8rem}a:focus-visible{outline:none}
+      .paper-route{display:block;max-width:none;margin-top:1.3rem;padding-top:.4rem;border-top:1px solid #b5c0c0;font-size:9pt;white-space:nowrap}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#credit">Skip to the templates</a>
+  <main>
+    <header>
+      <p class="context">Shared design system · Edition 12</p>
+      <h1>Publication credits and review commissions</h1>
+      <p>Use a credit line to tell readers who did the work. Use a commission to agree what a reviewer may examine and what the evidence would have to show. Both templates work offline and can be copied into an existing brief.</p>
+    </header>
+    <nav aria-label="Templates"><a href="#credit">Scarlett publication credit</a><a href="#commission">ACR review commission</a></nav>
+    <section id="credit" tabindex="-1" aria-labelledby="credit-title">
+      <h2 id="credit-title">Scarlett publication credit</h2>
+      <p>Credit each contributor for an identifiable action on a particular version. If the reader also needs to know whether the piece can circulate, give the release decision its own line and source.</p>
+      <h3>Reusable credit line</h3>
+      <pre id="credit-text">[Publication or brief title] · [revision or dated issue]
+[Name or credited group] [performed action] on [specific part].
+[Name or credited group] checked [part] against [source and revision].
+Release decision — [responsible editor, current status and decision reference when issued].</pre>
+      <a class="download" id="credit-download" href="data:text/plain;charset=utf-8,%5BPublication%20or%20brief%20title%5D%20%C2%B7%20%5Brevision%20or%20dated%20issue%5D%0A%5BName%20or%20credited%20group%5D%20%5Bperformed%20action%5D%20on%20%5Bspecific%20part%5D.%0A%5BName%20or%20credited%20group%5D%20checked%20%5Bpart%5D%20against%20%5Bsource%20and%20revision%5D.%0ARelease%20decision%20%E2%80%94%20%5Bresponsible%20editor%2C%20current%20status%20and%20decision%20reference%20when%20issued%5D.%0A" download="publication-credit-template.txt">Download the credit template as text</a>
+      <div class="sample">
+        <h3>Fictional example · Harbour collection brief</h3>
+        <p><strong>Harbour collection brief, revision 2.</strong> Mira Chen drafted the text. Sam Adeyemi checked the captions against proof B. The release editor’s publication decision is pending.</p>
+        <p>Sam’s credit covers the caption check on that proof. A broader claim such as “Sam approved the brief” would require an approval record for revision 2. The Scarlett masthead identifies the publication brand.</p>
+      </div>
+      <h3>Basis for the credit</h3>
+      <p>NISO’s CRediT guidance describes contributions to research publications and encourages contributors to confirm their roles. Crossref likewise records contributor names and roles separately. Here, ordinary verbs describe the actual work on an editorial brief.</p>
+      <p class="sources"><a href="https://credit.niso.org/implementing-credit/">NISO CRediT implementation guidance</a><a href="https://www.crossref.org/documentation/schema-library/markup-guide-metadata-segments/contributors/#contributor-roles">Crossref contributor roles</a></p>
+      <p class="paper-route">Working templates · Edition 12 · kirtusj.github.io/scarlett/design-system/12/templates/</p>
+    </section>
+    <section id="commission" tabindex="-1" aria-labelledby="commission-title">
+      <h2 id="commission-title">Adversarial Claim Review commission</h2>
+      <p>Use the versioned task record to capture the Director’s actual instruction. Identify one target and distinguish the claim’s source, the acceptance test and any expected outcome. Resolve authority, access and other material prerequisites before activating the review.</p>
+      <h3>Reusable opening record</h3>
+      <pre id="commission-text">Mandate — [commission source, Director, review/session references, applicable Core version and policies]
+Question — [one target and version, reference whole, selected part, exclusions, exact claim and who supplied it]
+Decision rule — [evidence that would support or defeat the claim, essential assumptions and unresolved inputs, expectation if any]
+Plan — [profile and ordered gates, participants and overlaps, access and protections, contrary checks, resource ceiling and stop rule]
+Delivery — [requested artifact, permitted recipient and delivery route, owner of any later action]
+At close — [actual checks, examined extent, finding and limits, participation, resources used, deviations, effects and open work]</pre>
+      <a class="download" id="commission-download" href="data:text/plain;charset=utf-8,Mandate%20%E2%80%94%20%5Bcommission%20source%2C%20Director%2C%20review%2Fsession%20references%2C%20applicable%20Core%20version%20and%20policies%5D%0AQuestion%20%E2%80%94%20%5Bone%20target%20and%20version%2C%20reference%20whole%2C%20selected%20part%2C%20exclusions%2C%20exact%20claim%20and%20who%20supplied%20it%5D%0ADecision%20rule%20%E2%80%94%20%5Bevidence%20that%20would%20support%20or%20defeat%20the%20claim%2C%20essential%20assumptions%20and%20unresolved%20inputs%2C%20expectation%20if%20any%5D%0APlan%20%E2%80%94%20%5Bprofile%20and%20ordered%20gates%2C%20participants%20and%20overlaps%2C%20access%20and%20protections%2C%20contrary%20checks%2C%20resource%20ceiling%20and%20stop%20rule%5D%0ADelivery%20%E2%80%94%20%5Brequested%20artifact%2C%20permitted%20recipient%20and%20delivery%20route%2C%20owner%20of%20any%20later%20action%5D%0AAt%20close%20%E2%80%94%20%5Bactual%20checks%2C%20examined%20extent%2C%20finding%20and%20limits%2C%20participation%2C%20resources%20used%2C%20deviations%2C%20effects%20and%20open%20work%5D%0A" download="review-commission-template.txt">Download the commission template as text</a>
+      <div class="sample">
+        <h3>Fictional opening · Figure 6 in proof B</h3>
+        <p><strong>Mandate.</strong> In this example the release editor directs a single focused review under the pinned ACR Core 1.0. The editor supplies the claim, “IR-7 contains a crop check for the image revision placed as Figure 6 in proof B.” The target is the frozen IR-7 register for brief WB-02. Use placement map PM-2 to identify the figure. The cutoff for both tables is 09:00 UTC on 3 December 2026. The selected question concerns the register entry. The final proof’s pixels and activity outside the register are out of scope.</p>
+        <p><strong>Test.</strong> Read the complete placement map and register once, with no directional expectation. A qualifying IR-7 row must identify the mapped image object, its exact revision and a crop check on that same row. Test the other proof’s Figure 6, an earlier revision and a caption-only entry as possible false matches. A complete register with no qualifying row defeats this bounded claim. If a required record is unavailable, stop, report the gap and leave the dependent conclusion unresolved.</p>
+        <p><strong>Responsibilities.</strong> The assessor may read the supplied copies and carries out the challenge as a self-check. The focused sequence is G1 grounding, G5 checking and judgment, then G6 findings and release of the review result. Return a short finding with row citations, actual coverage, omissions and limits to the editor in the existing brief. The editor owns the publication decision. This opening records the planned check. The finding and publication decision are both pending.</p>
+      </div>
+      <p class="sources"><a href="https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md#13-one-compact-working-record">ACR Core §§1.3–2.5, task record and commission</a><a href="https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md#51-criterion-to-check-mapping">ACR Core §§5.1–6.1, checks, findings and gates</a><a href="https://kirtusj.github.io/scarlett/editions/10/acr.pdf#page=4">Published fictional tables, AC-04 on page 4</a></p>
+      <p class="paper-route">Working templates · Edition 12 · kirtusj.github.io/scarlett/design-system/12/templates/</p>
+    </section>
+  </main>
+</body>
+</html>
