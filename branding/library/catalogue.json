@@ -1119,22 +1119,22 @@
       "category": "Mascot portraits",
       "high": {
         "file": "scarlett-roster-colour/high.png",
-        "bytes": 930080,
-        "sha256": "3327b2c80c84bc5481fe3ae9accd1d466b8d1763f32c7ad74205e919eb7b0f37",
+        "bytes": 931513,
+        "sha256": "bd08d7d59fe4955af6126b1b5782c3db99e14e25c1c7d81b936c96f311d8d2d6",
         "width": 1024,
         "height": 1024
       },
       "low": {
         "file": "scarlett-roster-colour/preview.webp",
-        "bytes": 169656,
-        "sha256": "3e65053cf44981ff3296cea9fc6f68bfd60a511d762adfe55e59c14c8877e817",
+        "bytes": 169948,
+        "sha256": "9c0042805a893f34c0809f57dd118b6d2eb4419905f70ae5425c0f9d0c36b583",
         "width": 440,
         "height": 440
       },
       "master": {
         "file": "scarlett-roster-colour/master.svg",
-        "bytes": 128524,
-        "sha256": "71ecf76e82700501d194974ec6ff4bbd2ce696cce15d7b0d2dc8cdf41fd69e31"
+        "bytes": 129036,
+        "sha256": "fae916158d718c3cdd4ef7877e0ac48fa8de3a6d9a291953f1a9464e79d3036d"
       }
     },
     {
@@ -1143,22 +1143,22 @@
       "category": "Mascot portraits",
       "high": {
         "file": "scarlett-roster-relief/high.png",
-        "bytes": 362911,
-        "sha256": "223878a08f436841709deac125186caabffcaec2f2490f22f1b9c079ae763820",
+        "bytes": 364479,
+        "sha256": "d5173f5eff7a7fa931ea16a6bd9699441941fcf092a4470012f50291753024a1",
         "width": 1024,
         "height": 1024
       },
       "low": {
         "file": "scarlett-roster-relief/preview.webp",
-        "bytes": 36980,
-        "sha256": "bf4940173c70d3c3144e85a31c780f9335299920cbf062eab5f964575bab0ffa",
+        "bytes": 37088,
+        "sha256": "4c25548dffb96e9cc76222c7be06b32643c72dad8e204f75fb0f3f796d8da347",
         "width": 440,
         "height": 440
       },
       "master": {
         "file": "scarlett-roster-relief/master.svg",
-        "bytes": 78265,
-        "sha256": "5b75a0b2cd5bf5028d943609c110ffa582c657fb14473a84e90fa4c9e794c920"
+        "bytes": 78777,
+        "sha256": "b1336e1756697222cf57c2c1ec6f0746c5bf45562cdb85441dc73133a282fe6a"
       }
     },
     {
