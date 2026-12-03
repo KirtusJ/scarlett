@@ -1,0 +1,147 @@
+{
+  "edition": "2026-12-03/02",
+  "document_family": "scarlett",
+  "verification": "Production self-check of the published files",
+  "layout": [
+    {
+      "document": "scarlett",
+      "widths": [
+        320,
+        768,
+        1280
+      ],
+      "internal_links_at_desktop": 5,
+      "pdf_internal_destinations": [
+        "p1",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "pdf_external_links": [
+        "https://academy.allaboutbirds.org/feathers-article/",
+        "https://altitudeiq.ai/",
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f8ad010cdd9143dbb0e9308c093aff24-Abstract.html",
+        "https://www.crossref.org/documentation/crossmark/",
+        "https://www.ibm.com/design/language/typography/type-basics/",
+        "https://www.sap.com/design-system/fiori-design-ios/v26-1/page-types/object-details",
+        "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html"
+      ],
+      "pdf_tagged": true,
+      "pdf_outline_entries": 2,
+      "pages": [
+        {
+          "page": 1,
+          "words": 50,
+          "heading": "Scarlett"
+        },
+        {
+          "page": 2,
+          "words": 116,
+          "heading": "Contents"
+        },
+        {
+          "page": 3,
+          "words": 275,
+          "heading": "Names on a publication"
+        },
+        {
+          "page": 4,
+          "words": 264,
+          "heading": "Portrait and feathering"
+        },
+        {
+          "page": 5,
+          "words": 235,
+          "heading": "Publishing a correction"
+        },
+        {
+          "page": 6,
+          "words": 244,
+          "heading": "Appendix. Production references"
+        }
+      ],
+      "computed_palette": {},
+      "paired_edition_normalized_text_sha256": {
+        "text": "6e1b61aabcf3e3db2bc756eb607e851426ce8415b2834977a0eeefbcab99dd2f",
+        "printText": "6e1b61aabcf3e3db2bc756eb607e851426ce8415b2834977a0eeefbcab99dd2f"
+      },
+      "paired_pdf_text_sha256": "f78a61e0417a8243689a32b4ea41f65e38c7d2f8b794061be3c3e677d157ced0"
+    },
+    {
+      "document": "scarlett-relief",
+      "widths": [
+        320,
+        768,
+        1280
+      ],
+      "internal_links_at_desktop": 5,
+      "pdf_internal_destinations": [
+        "p1",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "pdf_external_links": [
+        "https://academy.allaboutbirds.org/feathers-article/",
+        "https://altitudeiq.ai/",
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f8ad010cdd9143dbb0e9308c093aff24-Abstract.html",
+        "https://www.crossref.org/documentation/crossmark/",
+        "https://www.ibm.com/design/language/typography/type-basics/",
+        "https://www.sap.com/design-system/fiori-design-ios/v26-1/page-types/object-details",
+        "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html"
+      ],
+      "pdf_tagged": true,
+      "pdf_outline_entries": 2,
+      "pages": [
+        {
+          "page": 1,
+          "words": 50,
+          "heading": "Scarlett"
+        },
+        {
+          "page": 2,
+          "words": 116,
+          "heading": "Contents"
+        },
+        {
+          "page": 3,
+          "words": 275,
+          "heading": "Names on a publication"
+        },
+        {
+          "page": 4,
+          "words": 264,
+          "heading": "Portrait and feathering"
+        },
+        {
+          "page": 5,
+          "words": 235,
+          "heading": "Publishing a correction"
+        },
+        {
+          "page": 6,
+          "words": 244,
+          "heading": "Appendix. Production references"
+        }
+      ],
+      "computed_palette": {},
+      "paired_edition_normalized_text_sha256": {
+        "text": "6e1b61aabcf3e3db2bc756eb607e851426ce8415b2834977a0eeefbcab99dd2f",
+        "printText": "6e1b61aabcf3e3db2bc756eb607e851426ce8415b2834977a0eeefbcab99dd2f"
+      },
+      "paired_pdf_text_sha256": "f78a61e0417a8243689a32b4ea41f65e38c7d2f8b794061be3c3e677d157ced0"
+    }
+  ],
+  "files": {
+    "scarlett-relief.html": "855a41504256f35504f640cdaff8d9e6ad1dd1953a24dc782f8489f11971f9a6",
+    "scarlett-relief.pdf": "ca52d4cb61cab70a5a51b5d2bfe93a5a41a36f46d16d3471b8c84725b4a6a1f2",
+    "scarlett.html": "eaeb291f7ab9571049afcabcd534e81e0bb2c7252c0af644d1871b1f5c60e864",
+    "scarlett.pdf": "77de329e98afeb00b028b80f5025631b742a82191376d7aea0f7709cc42c1865",
+    "artwork/officers-bas-relief.png": "8a4e0d02b40cc0a7833314fe7c99842dd0157c2417ad1d347083ec21183f6015",
+    "artwork/officers-colour.png": "e75d39dd8f8072f7b45e61507d83a3f77608d701668f5ff7c454c4be819c4f04"
+  },
+  "artwork": "Digital illustrations generated with OpenAI ImageGen from the supplied subject references. The cropped details on page 4 reproduce their respective portrait. Both six-page readings carry the same substantive wording.",
+  "scope": "Digital print and responsive layout checks. Physical embossing and enterprise reader testing remain open."
+}
