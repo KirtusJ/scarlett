@@ -1,0 +1,16 @@
+{
+  "publication": "Scarlett Personal Core specification",
+  "audience": "Personal",
+  "files": [
+    {
+      "path": "colour.pdf",
+      "bytes": 2445983,
+      "sha256": "eca0f35c10ae8222f8b3a141a22ed7e9da2e15c59973112bea04406732d8f725"
+    },
+    {
+      "path": "bas-relief.pdf",
+      "bytes": 824567,
+      "sha256": "bf3eaec8184db8e2487c1742f081b15c5589eafadc8079f04660e58ceb425b63"
+    }
+  ]
+}

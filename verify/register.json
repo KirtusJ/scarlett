@@ -743,9 +743,10 @@
       "treatment": "Colour",
       "bytes": 16246111,
       "sha256": "c42693ae3fd384ade1153ca3b69c3ec2b1884ec238595a8c48806286ac05fea7",
-      "pdf": "/scarlett/publications/scarlett/colour.pdf",
-      "record": "/scarlett/records/scarlett/",
-      "current": true
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/6d4edc6fb47626d7f93b23fa6702d14287f44c07/publications/scarlett/colour.pdf",
+      "record": "/scarlett/records/deposit/c42693ae3fd384ade1153ca3b69c3ec2b1884ec238595a8c48806286ac05fea7/",
+      "current": false,
+      "sourceCommit": "6d4edc6fb47626d7f93b23fa6702d14287f44c07"
     },
     {
       "issue": "Scarlett",
@@ -753,9 +754,10 @@
       "treatment": "Bas-relief",
       "bytes": 7652616,
       "sha256": "e04a961082ea0907a506785913894b5af49425058e9f53c4f1846f2266749b05",
-      "pdf": "/scarlett/publications/scarlett/bas-relief.pdf",
-      "record": "/scarlett/records/scarlett/",
-      "current": true
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/6d4edc6fb47626d7f93b23fa6702d14287f44c07/publications/scarlett/bas-relief.pdf",
+      "record": "/scarlett/records/deposit/e04a961082ea0907a506785913894b5af49425058e9f53c4f1846f2266749b05/",
+      "current": false,
+      "sourceCommit": "6d4edc6fb47626d7f93b23fa6702d14287f44c07"
     },
     {
       "issue": "ACR",
@@ -981,27 +983,30 @@
     {
       "title": "Scarlett Core specification",
       "treatment": "Colour",
-      "current": true,
+      "current": false,
       "bytes": 2392118,
       "sha256": "a720546e0aec9d1216587215eb4486b7021d46cc0328793a7008727ff9d967e6",
-      "record": "/scarlett/publications/scarlett/modules/core/specification/",
+      "record": "/scarlett/records/deposit/a720546e0aec9d1216587215eb4486b7021d46cc0328793a7008727ff9d967e6/",
       "document": "/scarlett/publications/scarlett/modules/core/specification/",
-      "pdf": "/scarlett/publications/scarlett/modules/core/specification/colour.pdf",
-      "notices": "/scarlett/corrections/#companions"
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/6d4edc6fb47626d7f93b23fa6702d14287f44c07/publications/scarlett/modules/core/specification/colour.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "6d4edc6fb47626d7f93b23fa6702d14287f44c07",
+      "source": "https://github.com/KirtusJ/scarlett/blob/6d4edc6fb47626d7f93b23fa6702d14287f44c07/publications/scarlett/modules/core/specification/source.md",
+      "sourceSha256": "dea6fdc143569364708b928265e26f12658a9105a950df31064dea7c3520bb98"
     },
     {
       "title": "Scarlett Core specification",
       "treatment": "Bas-relief",
-      "current": true,
+      "current": false,
       "bytes": 770618,
       "sha256": "218e4b63c9f1a4d01d2358e77b07149d7e775cf0033368524092ca67517b2ae8",
-      "record": "/scarlett/publications/scarlett/modules/core/specification/",
+      "record": "/scarlett/records/deposit/218e4b63c9f1a4d01d2358e77b07149d7e775cf0033368524092ca67517b2ae8/",
       "document": "/scarlett/publications/scarlett/modules/core/specification/",
-      "pdf": "/scarlett/publications/scarlett/modules/core/specification/bas-relief.pdf",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/6d4edc6fb47626d7f93b23fa6702d14287f44c07/publications/scarlett/modules/core/specification/bas-relief.pdf",
       "notices": "/scarlett/corrections/#companions",
-      "aliases": [
-        "/scarlett/publications/scarlett/modules/core/specification/document.pdf"
-      ]
+      "sourceCommit": "6d4edc6fb47626d7f93b23fa6702d14287f44c07",
+      "source": "https://github.com/KirtusJ/scarlett/blob/6d4edc6fb47626d7f93b23fa6702d14287f44c07/publications/scarlett/modules/core/specification/source.md",
+      "sourceSha256": "dea6fdc143569364708b928265e26f12658a9105a950df31064dea7c3520bb98"
     },
     {
       "title": "Scarlett Science overview",
@@ -1663,6 +1668,140 @@
       "source": "https://github.com/KirtusJ/scarlett/blob/6cb9bd9e85461234c3897ee37594d3ab8b73d7c5/publications/scarlett/modules/cryptography/specification/source.md",
       "sourceCommit": "6cb9bd9e85461234c3897ee37594d3ab8b73d7c5",
       "sourceSha256": "2d449e74761a04565c46a891df9c3caba6f550c7a8c4543265d1dc92b50a6dd8"
+    }
+  ],
+  "coreTiers": [
+    {
+      "tier": "Personal",
+      "role": "overview",
+      "title": "Scarlett Personal Core overview",
+      "current": true,
+      "treatment": "Colour",
+      "bytes": 16262459,
+      "sha256": "60f9fc03f58b87a7e0016c8b9790e7ce7e465967b3bed4009c1a4fbfc56ff289",
+      "record": "/scarlett/publications/scarlett/personal/overview/",
+      "pdf": "/scarlett/publications/scarlett/personal/overview/colour.pdf"
+    },
+    {
+      "tier": "Personal",
+      "role": "overview",
+      "title": "Scarlett Personal Core overview",
+      "current": true,
+      "treatment": "Bas-relief",
+      "bytes": 7669000,
+      "sha256": "79703230cc0708d87c625891a2227cbc17f9599834e544047639570d1c11f9a6",
+      "record": "/scarlett/publications/scarlett/personal/overview/",
+      "pdf": "/scarlett/publications/scarlett/personal/overview/bas-relief.pdf"
+    },
+    {
+      "tier": "Personal",
+      "role": "specification",
+      "title": "Scarlett Personal Core specification",
+      "current": true,
+      "treatment": "Colour",
+      "bytes": 2445983,
+      "sha256": "eca0f35c10ae8222f8b3a141a22ed7e9da2e15c59973112bea04406732d8f725",
+      "record": "/scarlett/publications/scarlett/personal/specification/",
+      "pdf": "/scarlett/publications/scarlett/personal/specification/colour.pdf"
+    },
+    {
+      "tier": "Personal",
+      "role": "specification",
+      "title": "Scarlett Personal Core specification",
+      "current": true,
+      "treatment": "Bas-relief",
+      "bytes": 824567,
+      "sha256": "bf3eaec8184db8e2487c1742f081b15c5589eafadc8079f04660e58ceb425b63",
+      "record": "/scarlett/publications/scarlett/personal/specification/",
+      "pdf": "/scarlett/publications/scarlett/personal/specification/bas-relief.pdf"
+    },
+    {
+      "tier": "Commercial",
+      "role": "overview",
+      "title": "Scarlett Commercial Core overview",
+      "current": true,
+      "treatment": "Colour",
+      "bytes": 16262628,
+      "sha256": "d900ff9e2d2a26ec9a463113589eba0f462ac2d65794bf1ad6877889a4f3a9c3",
+      "record": "/scarlett/publications/scarlett/commercial/overview/",
+      "pdf": "/scarlett/publications/scarlett/commercial/overview/colour.pdf"
+    },
+    {
+      "tier": "Commercial",
+      "role": "overview",
+      "title": "Scarlett Commercial Core overview",
+      "current": true,
+      "treatment": "Bas-relief",
+      "bytes": 7669186,
+      "sha256": "a5ca3bf6172a93f60371964c25071e7bba44dbbda772a5ea1c438bda1b924292",
+      "record": "/scarlett/publications/scarlett/commercial/overview/",
+      "pdf": "/scarlett/publications/scarlett/commercial/overview/bas-relief.pdf"
+    },
+    {
+      "tier": "Commercial",
+      "role": "specification",
+      "title": "Scarlett Commercial Core specification",
+      "current": true,
+      "treatment": "Colour",
+      "bytes": 2447354,
+      "sha256": "2ecd069dfea2c3bf90442caf0055b3e8a44bad94f389e4550ffd9322bb2d717f",
+      "record": "/scarlett/publications/scarlett/commercial/specification/",
+      "pdf": "/scarlett/publications/scarlett/commercial/specification/colour.pdf"
+    },
+    {
+      "tier": "Commercial",
+      "role": "specification",
+      "title": "Scarlett Commercial Core specification",
+      "current": true,
+      "treatment": "Bas-relief",
+      "bytes": 825933,
+      "sha256": "1e5a7e20a4b551fc046cb0631852c9df7fcbbd73b1738a8af6e1b65ac2a63334",
+      "record": "/scarlett/publications/scarlett/commercial/specification/",
+      "pdf": "/scarlett/publications/scarlett/commercial/specification/bas-relief.pdf"
+    },
+    {
+      "tier": "Enterprise",
+      "role": "overview",
+      "title": "Scarlett Enterprise Core overview",
+      "current": true,
+      "treatment": "Colour",
+      "bytes": 16263370,
+      "sha256": "3fe4dcdaec701168d4b9e07bf81acf443e1b3312c6015ecdcbf1b40285ab67f0",
+      "record": "/scarlett/publications/scarlett/enterprise/overview/",
+      "pdf": "/scarlett/publications/scarlett/enterprise/overview/colour.pdf"
+    },
+    {
+      "tier": "Enterprise",
+      "role": "overview",
+      "title": "Scarlett Enterprise Core overview",
+      "current": true,
+      "treatment": "Bas-relief",
+      "bytes": 7669904,
+      "sha256": "137d1a37ee14efd15597c9e8820e8c94f7122c827fb54ae478437427c0448dc4",
+      "record": "/scarlett/publications/scarlett/enterprise/overview/",
+      "pdf": "/scarlett/publications/scarlett/enterprise/overview/bas-relief.pdf"
+    },
+    {
+      "tier": "Enterprise",
+      "role": "specification",
+      "title": "Scarlett Enterprise Core specification",
+      "current": true,
+      "treatment": "Colour",
+      "bytes": 2449596,
+      "sha256": "d743d2330e2334e9c3479b789536ea1fdfcd590b63b603c2af771f9751f98661",
+      "record": "/scarlett/publications/scarlett/enterprise/specification/",
+      "pdf": "/scarlett/publications/scarlett/enterprise/specification/colour.pdf"
+    },
+    {
+      "tier": "Enterprise",
+      "role": "specification",
+      "title": "Scarlett Enterprise Core specification",
+      "current": true,
+      "treatment": "Bas-relief",
+      "bytes": 828178,
+      "sha256": "eeb0d51e32030c3f6efcf1c0affae00b1ea60828c0e4ab2ed38fdc1c34eb0cf7",
+      "record": "/scarlett/publications/scarlett/enterprise/specification/",
+      "pdf": "/scarlett/publications/scarlett/enterprise/specification/bas-relief.pdf"
     }
   ]
 }

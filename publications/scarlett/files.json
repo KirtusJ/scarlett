@@ -1,18 +1,8 @@
 {
-  "publication": "Scarlett Core overview",
-  "published": "2026-12-03",
-  "files": [
-    {
-      "path": "colour.pdf",
-      "treatment": "Colour",
-      "bytes": 16246111,
-      "sha256": "c42693ae3fd384ade1153ca3b69c3ec2b1884ec238595a8c48806286ac05fea7"
-    },
-    {
-      "path": "bas-relief.pdf",
-      "treatment": "Bas-relief",
-      "bytes": 7652616,
-      "sha256": "e04a961082ea0907a506785913894b5af49425058e9f53c4f1846f2266749b05"
-    }
-  ]
+  "publication": "Scarlett Core overviews",
+  "audiences": {
+    "Personal": "/scarlett/publications/scarlett/personal/overview/files.json",
+    "Commercial": "/scarlett/publications/scarlett/commercial/overview/files.json",
+    "Enterprise": "/scarlett/publications/scarlett/enterprise/overview/files.json"
+  }
 }

@@ -83,14 +83,32 @@
     if ('companions' in raw) {
       if (legacy) throw new Error('Unexpected companion register')
       if ('companionRegister' in raw && raw.companionRegister!=='paired') throw new Error('Unknown companion register')
-      files.push(...validateCompanions(raw.companions,files,raw.companionRegister==='paired'))
+      files.push(...validateCompanions(raw.companions,files,raw.companionRegister==='paired','coreTiers' in raw))
     } else if ('companionRegister' in raw) {
       throw new Error('Missing companion register')
+    }
+    if ('coreTiers' in raw) {
+      if (legacy || raw.companionRegister!=='paired' || !Array.isArray(raw.coreTiers) || raw.coreTiers.length!==12 ||
+          raw.files.some(row=>row.family==='Scarlett' && row.current)) throw new Error('Invalid Core catalogue')
+      const hashes=new Set(files.map(row=>row.sha256))
+      const paths=new Set()
+      for (const row of raw.coreTiers) {
+        if (!row || !['Personal','Commercial','Enterprise'].includes(row.tier) || !['overview','specification'].includes(row.role) ||
+            !['Colour','Bas-relief'].includes(row.treatment) || row.current!==true) throw new Error('Invalid Scarlett Core identity')
+        const record='/scarlett/publications/scarlett/'+row.tier.toLowerCase()+'/'+row.role+'/'
+        const pdf=record+row.treatment.toLowerCase()+'.pdf'
+        if (row.title!=='Scarlett '+row.tier+' Core '+row.role || row.pdf!==pdf || row.record!==record || paths.has(pdf) ||
+            !Number.isSafeInteger(row.bytes) || row.bytes<1 || !/^[0-9a-f]{64}$/.test(row.sha256) || hashes.has(row.sha256))
+          throw new Error('Invalid Scarlett Core publication')
+        paths.add(pdf)
+        hashes.add(row.sha256)
+        files.push({...row,name:row.title})
+      }
     }
     return {files}
   }
 
-  function validateCompanions(entries, guides, paired) {
+  function validateCompanions(entries, guides, paired, tiered) {
     const expected = new Set(['/scarlett/publications/acr/specification/'])
     const modules = ['core','science','mathematics','engineering','cryptography','statistics','quality-assurance']
     for (const unit of modules) {
@@ -99,7 +117,7 @@
       }
     }
     if (!Array.isArray(entries)) throw new Error('Incomplete companion register')
-    if (paired) return pairedCompanions(entries,guides,expected)
+    if (paired) return pairedCompanions(entries,guides,expected,tiered)
     if (entries.length!==expected.size) throw new Error('Incomplete companion register')
     const hashes = new Set(guides.map(guide=>guide.sha256))
     return entries.map(entry=>{
@@ -112,7 +130,7 @@
     })
   }
 
-  function pairedCompanions(entries,guides,documents) {
+  function pairedCompanions(entries,guides,documents,tiered) {
     const hashes=new Set(guides.map(entry=>entry.sha256))
     const current=new Set()
     const archived=new Set()
@@ -130,6 +148,7 @@
       const isBrand=entry.document.startsWith('/scarlett/publications/scarlett/')
       const standard=isBrand?'Colour':'Red and white'
       if (entry.current===true) {
+        if (tiered && entry.document==='/scarlett/publications/scarlett/modules/core/specification/') throw new Error('Generic Core specification marked current')
         const relief=entry.treatment==='Bas-relief'
         const file=relief?'bas-relief.pdf':isBrand?'colour.pdf':'red-and-white.pdf'
         if ((!relief && entry.treatment!==standard) || entry.pdf!==entry.document+file || entry.record!==entry.document ||
@@ -152,7 +171,7 @@
       return {name:entry.title,bytes:entry.bytes,sha256:entry.sha256,record:entry.record,notices:entry.notices,
               treatment:entry.treatment,current:entry.current,document:entry.document}
     })
-    if (current.size!==2*documents.size || archived.size!==documents.size || titles.size!==documents.size) throw new Error('Incomplete companion treatments')
+    if (current.size!==2*(documents.size-(tiered?1:0)) || archived.size!==documents.size || titles.size!==documents.size) throw new Error('Incomplete companion treatments')
     return files
   }
 
