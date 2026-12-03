@@ -292,15 +292,16 @@
     const list = document.createElement('ul')
     for (const entry of matches) {
       const li = document.createElement('li')
+      const record = entry.current === false ? entry.record.split('#')[0]+'#file-'+entry.sha256 : entry.record
       if (entry.notices) {
         const prior=entry.current===false
         li.append(element('strong',entry.treatment ? entry.name+' · '+entry.treatment : entry.name),
           element('p',prior ? 'Archived companion publication' : 'Current companion publication'),
-          link(entry.record,prior ? 'Open the permanent record for this PDF' : 'Read this companion'),
+          link(record,prior ? 'Open the permanent record for this PDF' : 'Read this companion'),
           document.createTextNode(' · '),link(entry.notices,'Check companion notices'))
       } else li.append(element('strong',entry.name + ' · ' + entry.treatment),
         element('p',entry.current ? 'Current publication' : 'Archived publication'),
-        link(entry.record,entry.current ? 'Open the current publication record' : 'Open the historical publication record'))
+        link(record,entry.current ? 'Open the current publication record' : 'Open the historical publication record'))
       appendNotices(li,entry.sha256)
       list.append(li)
     }

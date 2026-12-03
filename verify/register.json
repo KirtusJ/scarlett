@@ -803,8 +803,8 @@
       "issue": "ACR",
       "family": "ACR",
       "treatment": "Red and white",
-      "bytes": 259675,
-      "sha256": "237871328031ad26d8888c6be1098f77518b8e8f374d234487b61251a933ab2c",
+      "bytes": 260586,
+      "sha256": "e3d186aab1223940386c14138f04913449d8c588dffc678b39ef542edbbae2df",
       "pdf": "/scarlett/publications/acr/red-and-white.pdf",
       "record": "/scarlett/records/acr/",
       "current": true,
@@ -814,8 +814,8 @@
       "issue": "ACR",
       "family": "ACR",
       "treatment": "Bas-relief",
-      "bytes": 380066,
-      "sha256": "afbd546b0342be6bce041faa2d443b183e980e9b12edcbbed20d631504e01a84",
+      "bytes": 380975,
+      "sha256": "0db38d04aaca6cec4ec4f95b328ef890690311070c30cfbd7a207eeed7e2106f",
       "pdf": "/scarlett/publications/acr/bas-relief.pdf",
       "record": "/scarlett/records/acr/",
       "current": true,
@@ -1036,6 +1036,30 @@
       "current": false,
       "productVersion": "v1.0.0",
       "sourceCommit": "7386b9747ec95da5916441d0c91f0426df97ad4d"
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 259675,
+      "sha256": "237871328031ad26d8888c6be1098f77518b8e8f374d234487b61251a933ab2c",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/b98098c1ed790b41393b9409f2777bd3a2a3d186/publications/acr/red-and-white.pdf",
+      "record": "/scarlett/records/deposit/237871328031ad26d8888c6be1098f77518b8e8f374d234487b61251a933ab2c/",
+      "current": false,
+      "productVersion": "v1.0.0",
+      "sourceCommit": "b98098c1ed790b41393b9409f2777bd3a2a3d186"
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 380066,
+      "sha256": "afbd546b0342be6bce041faa2d443b183e980e9b12edcbbed20d631504e01a84",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/b98098c1ed790b41393b9409f2777bd3a2a3d186/publications/acr/bas-relief.pdf",
+      "record": "/scarlett/records/deposit/afbd546b0342be6bce041faa2d443b183e980e9b12edcbbed20d631504e01a84/",
+      "current": false,
+      "productVersion": "v1.0.0",
+      "sourceCommit": "b98098c1ed790b41393b9409f2777bd3a2a3d186"
     }
   ],
   "companionRegister": "paired",
@@ -4747,8 +4771,8 @@
       "pdf": "/scarlett/publications/scarlett/brand/colour.pdf",
       "record": "/scarlett/publications/scarlett/brand/",
       "current": true,
-      "sha256": "4062d79dc81db403f619e169ca9da4f8fb73cbdf2d8c89048eaea65e040fc1fc",
-      "bytes": 16122794
+      "sha256": "7fb925f7e5c66a690a1bb2374d30a2385105cca07ff79fd328259b28ad307f55",
+      "bytes": 16123707
     },
     {
       "title": "Scarlett Brand overview",
@@ -4756,8 +4780,8 @@
       "pdf": "/scarlett/publications/scarlett/brand/bas-relief.pdf",
       "record": "/scarlett/publications/scarlett/brand/",
       "current": true,
-      "sha256": "29a5131eeb69a8fdb3fba85d73795c1ec631f0ba120f3fa419cab3d9eace8d4f",
-      "bytes": 7980475
+      "sha256": "57715af3e6fd79c3b18303c30d35a02650e119f168aad493c6114ebf9d2f9659",
+      "bytes": 7981389
     }
   ],
   "brandDeposits": [
@@ -4900,6 +4924,26 @@
       "sha256": "120dcf90d50293e78bda04920a4ce7a6fe5780073c8f8ec1209968a0e98c947e",
       "bytes": 7978663,
       "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
+    },
+    {
+      "title": "Scarlett Brand overview",
+      "treatment": "Colour",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/09b04c7f851dbae18fd6d147804a0782f2cc31dc/publications/scarlett/brand/colour.pdf",
+      "record": "/scarlett/records/deposit/4062d79dc81db403f619e169ca9da4f8fb73cbdf2d8c89048eaea65e040fc1fc/",
+      "current": false,
+      "sha256": "4062d79dc81db403f619e169ca9da4f8fb73cbdf2d8c89048eaea65e040fc1fc",
+      "bytes": 16122794,
+      "sourceCommit": "09b04c7f851dbae18fd6d147804a0782f2cc31dc"
+    },
+    {
+      "title": "Scarlett Brand overview",
+      "treatment": "Bas-relief",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/09b04c7f851dbae18fd6d147804a0782f2cc31dc/publications/scarlett/brand/bas-relief.pdf",
+      "record": "/scarlett/records/deposit/29a5131eeb69a8fdb3fba85d73795c1ec631f0ba120f3fa419cab3d9eace8d4f/",
+      "current": false,
+      "sha256": "29a5131eeb69a8fdb3fba85d73795c1ec631f0ba120f3fa419cab3d9eace8d4f",
+      "bytes": 7980475,
+      "sourceCommit": "09b04c7f851dbae18fd6d147804a0782f2cc31dc"
     }
   ],
   "noticeIndex": {
@@ -5079,8 +5123,8 @@
       "e04a961082ea0907a506785913894b5af49425058e9f53c4f1846f2266749b05": [
         "pdf-inline-emphasis"
       ],
-      "237871328031ad26d8888c6be1098f77518b8e8f374d234487b61251a933ab2c": [],
-      "afbd546b0342be6bce041faa2d443b183e980e9b12edcbbed20d631504e01a84": [],
+      "e3d186aab1223940386c14138f04913449d8c588dffc678b39ef542edbbae2df": [],
+      "0db38d04aaca6cec4ec4f95b328ef890690311070c30cfbd7a207eeed7e2106f": [],
       "07575d45c92ee0b749aea72f8d124f3832feb951d65ad30f29d31c99fbbd9efc": [
         "pdf-inline-emphasis"
       ],
@@ -5135,6 +5179,8 @@
       "633aabe9cd8cfc4b3b181dbfac826eaa6a5e93d5840425181ef6b3c410a53970": [
         "pdf-inline-emphasis"
       ],
+      "237871328031ad26d8888c6be1098f77518b8e8f374d234487b61251a933ab2c": [],
+      "afbd546b0342be6bce041faa2d443b183e980e9b12edcbbed20d631504e01a84": [],
       "6d66a1b65af4ff25c23b366531352175542fcfcd718d123943d02c40eb3ad6b3": [
         "pdf-inline-emphasis"
       ],
@@ -5845,8 +5891,8 @@
       "3fe40bcc5101be09b1c5008137a085dcb9e2b4ba9e74a1464b67445648bf4dd4": [
         "pdf-inline-emphasis"
       ],
-      "4062d79dc81db403f619e169ca9da4f8fb73cbdf2d8c89048eaea65e040fc1fc": [],
-      "29a5131eeb69a8fdb3fba85d73795c1ec631f0ba120f3fa419cab3d9eace8d4f": [],
+      "7fb925f7e5c66a690a1bb2374d30a2385105cca07ff79fd328259b28ad307f55": [],
+      "57715af3e6fd79c3b18303c30d35a02650e119f168aad493c6114ebf9d2f9659": [],
       "896ae680592c0b8489e8575341d822ae6873b71d568206c66c18f6505d3d8693": [
         "pdf-inline-emphasis",
         "pdf-bookmarks"
@@ -5892,7 +5938,9 @@
       ],
       "120dcf90d50293e78bda04920a4ce7a6fe5780073c8f8ec1209968a0e98c947e": [
         "pdf-inline-emphasis"
-      ]
+      ],
+      "4062d79dc81db403f619e169ca9da4f8fb73cbdf2d8c89048eaea65e040fc1fc": [],
+      "29a5131eeb69a8fdb3fba85d73795c1ec631f0ba120f3fa419cab3d9eace8d4f": []
     }
   }
 }
