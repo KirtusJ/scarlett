@@ -48,7 +48,7 @@
       if (archivedId) allowed.push('/scarlett/records/'+file.issue.toLowerCase()+'/')
       const record = allowed.find(url => file.record===url || file.record==='https://kirtusj.github.io'+url)
       if (!record) throw new Error('Invalid publication record')
-      const name = file.productVersion ? file.family+' '+file.productVersion : file.family
+      const name = file.productVersion ? 'ACR Protocol '+file.productVersion : file.family
       return {name, current, treatment:file.treatment, bytes:file.bytes, sha256:file.sha256.toLowerCase(), record}
     })
     return {files}
