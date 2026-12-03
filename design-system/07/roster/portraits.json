@@ -1,0 +1,131 @@
+{
+  "edition": "07",
+  "family": "Scarlett",
+  "portraits": [
+    {
+      "member": "Kai",
+      "office_or_assignment": "Member · Surfbird",
+      "character_in_the_publication": "Kai reads a swell before he sets his feet. He brings the same curiosity to surfing the World Wide Web. A link in the catalogue takes him to the original register, where he checks which image the speaker meant.",
+      "identifying_features": "Kai wears cream cardboard 3D glasses with red and cyan lenses. He crouches low, feet apart and wings spread, on a teal surfboard. Little deep-blue 1s and 0s bend into a wave beneath him. A wave and a linked globe mark his deck.",
+      "refinement_criterion": "Keep both feet in contact with the deck and the breaking crest clear of his wing. In relief, model both lens rims and leave enough space inside the raised zeros to read the digits.",
+      "assets": [
+        {
+          "variant": "colour",
+          "url": "/scarlett/design-system/07/assets/roster/kai-colour.png",
+          "width": 1254,
+          "height": 1254,
+          "mode": "RGB",
+          "sha256": "79ccdbb04cf86e7e04ec2ac641fdd92bd8edbea9cdca4f14cd4579b50cb1b428"
+        },
+        {
+          "variant": "relief",
+          "url": "/scarlett/design-system/07/assets/roster/kai-relief.png",
+          "width": 1254,
+          "height": 1254,
+          "mode": "L",
+          "sha256": "363bd83ff1d3954358d10aadf705ce476bbc901f9ce144c96b61725f50425d40"
+        }
+      ]
+    },
+    {
+      "member": "Rodrick",
+      "office_or_assignment": "Vice President · Scarlet macaw",
+      "character_in_the_publication": "Rodrick waits with the proof open. When Scarlett asks what changed, he can point to the entry itself.",
+      "identifying_features": "Rodrick’s eye looks down and to the right. The broad pale cheek separates the red crown from the two-part hooked bill. The gold wing band sits above the blue flight feathers.",
+      "refinement_criterion": "Preserve the downward gaze, facial patch and overlap of the two mandibles.",
+      "assets": [
+        {
+          "variant": "colour",
+          "url": "/scarlett/design-system/07/assets/roster/rodrick-colour.png",
+          "width": 1254,
+          "height": 1254,
+          "mode": "RGB",
+          "sha256": "80984184370603a1438edf809aea7a8b1983feb73d58523a14336242a57761e9"
+        },
+        {
+          "variant": "relief",
+          "url": "/scarlett/design-system/07/assets/roster/rodrick-relief.png",
+          "width": 1254,
+          "height": 1254,
+          "mode": "L",
+          "sha256": "897c09a91d3e31f6fe28b247893702afba94296d0aba2bd7f55cba3ef7a3752e"
+        }
+      ]
+    },
+    {
+      "member": "Scarlett",
+      "office_or_assignment": "President · Scarlet-chested parrot",
+      "character_in_the_publication": "Scarlett hears a confident sentence and asks which revision the speaker has in front of them. Her question gives the room a precise point to settle.",
+      "identifying_features": "Scarlett looks to the right. A blue forehead meets a turquoise cheek, with a green back, scarlet breast and yellow belly. Her short bill and compact silhouette distinguish her from Rodrick.",
+      "refinement_criterion": "The face stays blue and the breast stays scarlet. Keep the gaze and short hooked bill readable in relief.",
+      "assets": [
+        {
+          "variant": "colour",
+          "url": "/scarlett/design-system/07/assets/roster/scarlett-colour.png",
+          "width": 1254,
+          "height": 1254,
+          "mode": "RGB",
+          "sha256": "540e80ddf54cec17d6b8cc0afc32ba60659b6196fefee5a35c690844360a94d2"
+        },
+        {
+          "variant": "relief",
+          "url": "/scarlett/design-system/07/assets/roster/scarlett-relief.png",
+          "width": 1254,
+          "height": 1254,
+          "mode": "L",
+          "sha256": "f8941ccfe908f9f08299b6e84103398e4ef2173e1437e35b9be12c52d975cc00"
+        }
+      ]
+    },
+    {
+      "member": "Scout",
+      "office_or_assignment": "Member · Mockingbird",
+      "character_in_the_publication": "Scout remembers the turn of a phrase. When the room moves on, she reaches into her knapsack and writes the speaker’s name beside the quotation while the two still belong together.",
+      "identifying_features": "Scout wears a black knit French beret. A bound notebook and a sharpened pencil peek from the same opening in her canvas knapsack. The bag rests against her back, above the folded wing.",
+      "refinement_criterion": "Keep her eye, both wing bars, the notebook binding and the pencil point visible. Model the beret’s knit, flattened crown and small stalk in white relief.",
+      "assets": [
+        {
+          "variant": "colour",
+          "url": "/scarlett/design-system/07/assets/roster/scout-colour.png",
+          "width": 1254,
+          "height": 1254,
+          "mode": "RGB",
+          "sha256": "821b6ee9a9a701b5f75b85a6d5a69144a2125ee32fb3803722d3d494eb3fa60e"
+        },
+        {
+          "variant": "relief",
+          "url": "/scarlett/design-system/07/assets/roster/scout-relief.png",
+          "width": 1254,
+          "height": 1254,
+          "mode": "L",
+          "sha256": "3f74a0f488331e8b59015fd90a3fa2c7be6d1096193c5a1c8a2239ef031848b2"
+        }
+      ]
+    },
+    {
+      "member": "Taylor",
+      "office_or_assignment": "Member · Tailorbird",
+      "character_in_the_publication": "Taylor catches the caption as it goes to press. From beneath her hardhat, she checks that the words and the picture belong to the same revision.",
+      "identifying_features": "Taylor wears a hardhat. Her raised tail balances a fine bill pointing left. The olive back frames a pale throat while the brim leaves the eye and bill visible.",
+      "refinement_criterion": "Keep the ribbed crown and brim visible in relief. Preserve the space between the hat and the raised tail.",
+      "assets": [
+        {
+          "variant": "colour",
+          "url": "/scarlett/design-system/07/assets/roster/taylor-colour.png",
+          "width": 1254,
+          "height": 1254,
+          "mode": "RGB",
+          "sha256": "5950b03b6e4a622969d0dec74589e876efcfad24627ee80b58dd270ff7300d65"
+        },
+        {
+          "variant": "relief",
+          "url": "/scarlett/design-system/07/assets/roster/taylor-relief.png",
+          "width": 1254,
+          "height": 1254,
+          "mode": "L",
+          "sha256": "a89e29bd078a98d9a9d2cd150d7ce0ab02f3d1c82466767fd1f0267cbd1afe96"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "artifact": "Edition 07 standalone reader practice",
+  "verifiedAs": "Downloaded HTML opened from file with Chromium networking disabled",
+  "screens": [
+    320,
+    390,
+    768,
+    1280
+  ],
+  "checkedChoices": [
+    {
+      "family": "acr",
+      "key": "V2",
+      "value": "supported",
+      "correct": false
+    },
+    {
+      "family": "acr",
+      "key": "V2",
+      "value": "refuted",
+      "correct": false
+    },
+    {
+      "family": "acr",
+      "key": "V2",
+      "value": "unknown",
+      "correct": true
+    },
+    {
+      "family": "acr",
+      "key": "V3",
+      "value": "supported",
+      "correct": false
+    },
+    {
+      "family": "acr",
+      "key": "V3",
+      "value": "refuted",
+      "correct": false
+    },
+    {
+      "family": "acr",
+      "key": "V3",
+      "value": "unknown",
+      "correct": true
+    },
+    {
+      "family": "acr",
+      "key": "V1",
+      "value": "supported",
+      "correct": false
+    },
+    {
+      "family": "acr",
+      "key": "V1",
+      "value": "refuted",
+      "correct": true
+    },
+    {
+      "family": "acr",
+      "key": "V1",
+      "value": "unknown",
+      "correct": false
+    },
+    {
+      "family": "scarlett",
+      "key": "T4",
+      "value": "sent",
+      "correct": true
+    },
+    {
+      "family": "scarlett",
+      "key": "T4",
+      "value": "received",
+      "correct": false
+    },
+    {
+      "family": "scarlett",
+      "key": "T4",
+      "value": "replaced",
+      "correct": false
+    },
+    {
+      "family": "scarlett",
+      "key": "T5",
+      "value": "sent",
+      "correct": false
+    },
+    {
+      "family": "scarlett",
+      "key": "T5",
+      "value": "received",
+      "correct": true
+    },
+    {
+      "family": "scarlett",
+      "key": "T5",
+      "value": "replaced",
+      "correct": false
+    },
+    {
+      "family": "scarlett",
+      "key": "T6",
+      "value": "sent",
+      "correct": false
+    },
+    {
+      "family": "scarlett",
+      "key": "T6",
+      "value": "received",
+      "correct": false
+    },
+    {
+      "family": "scarlett",
+      "key": "T6",
+      "value": "replaced",
+      "correct": true
+    }
+  ],
+  "noJavaScriptWorkedAnswers": 6,
+  "requestsToExternalHosts": [],
+  "pageErrors": [],
+  "limit": "The results cover scripted decisions and keyboard operation. Reader comprehension and screen-reader speech have not been tested with participants."
+}

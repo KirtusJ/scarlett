@@ -1,0 +1,291 @@
+{
+  "checkedBy": "Codex using Chromium, 3 December 2026",
+  "entryPages": [
+    "/scarlett/",
+    "/scarlett/scarlett/",
+    "/scarlett/acr/",
+    "/scarlett/design-system/",
+    "/scarlett/design-system/07/",
+    "/scarlett/design-system/07/examples/",
+    "/scarlett/design-system/07/roster/",
+    "/scarlett/design-system/07/reader-practice/",
+    "/scarlett/design-system/07/graphic-review/",
+    "/scarlett/archive/",
+    "/scarlett/corrections/",
+    "/scarlett/editions/01/",
+    "/scarlett/records/sc-br-01/",
+    "/scarlett/records/acr-ov-01/",
+    "/scarlett/editions/02/",
+    "/scarlett/records/sc-br-02/",
+    "/scarlett/records/acr-ov-02/",
+    "/scarlett/editions/03/",
+    "/scarlett/records/sc-br-03/",
+    "/scarlett/records/acr-ov-03/",
+    "/scarlett/editions/04/",
+    "/scarlett/records/sc-br-04/",
+    "/scarlett/records/acr-ov-04/",
+    "/scarlett/editions/05/",
+    "/scarlett/records/sc-br-05/",
+    "/scarlett/records/acr-ov-05/",
+    "/scarlett/editions/06/",
+    "/scarlett/records/sc-br-06/",
+    "/scarlett/records/acr-ov-06/",
+    "/scarlett/editions/07/",
+    "/scarlett/records/sc-br-07/",
+    "/scarlett/records/acr-ov-07/"
+  ],
+  "viewports": [
+    {
+      "width": 320,
+      "height": 568,
+      "downloadBottoms": [
+        324,
+        324,
+        548,
+        548
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "downloadBottoms": [
+        324,
+        324,
+        504,
+        504
+      ]
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "downloadBottoms": [
+        524,
+        524,
+        524,
+        524
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "downloadBottoms": [
+        598,
+        598,
+        598,
+        598
+      ]
+    }
+  ],
+  "keyboardDownloadsAndResources": [
+    "/scarlett/scarlett/",
+    "/scarlett/editions/07/scarlett.pdf",
+    "/scarlett/editions/07/scarlett-relief.pdf",
+    "/scarlett/acr/",
+    "/scarlett/editions/07/acr.pdf",
+    "/scarlett/editions/07/acr-relief.pdf",
+    "/scarlett/design-system/",
+    "/scarlett/corrections/",
+    "/scarlett/archive/"
+  ],
+  "imagesSuppressed": "Identifiers, edition and subject remained visible.",
+  "preservedArchiveFiles": 175,
+  "practiceEntryRoutesChecked": [
+    "design-system/",
+    "design-system/07/",
+    "design-system/07/examples/",
+    "scarlett/",
+    "acr/",
+    "records/acr-ov-07/",
+    "records/sc-br-07/",
+    "editions/07/"
+  ],
+  "practiceFileSHA256": "3fb1b8f301b561012ace6e617061e4c96e7c9216b8cea5bfe7f825fe9b71c762",
+  "practiceChecks": "editions/07/reader-practice-verification.json",
+  "graphicReviewRoute": "/scarlett/design-system/07/graphic-review/",
+  "graphicReviewFiles": {
+    "acr-optical.webp": "091a958c595849412528f9fc8bcc5365f9bbeb5bb1e1402e7f2f39aee2b52988",
+    "acr-page-one.webp": "c470280cb64ced273b9250d678a8d28e600a7a1f8ab1cdcb992c28bbb61e98c4",
+    "acr-registration.webp": "b9e24c0ad86e81d85af6f24bcdbfe5adb7636f641fe07f9b6fdd6420562ff91f",
+    "acr-relief-page-one.webp": "011a19c5d3cb3e237de3a5ae04b3839aa9d6292aee9883de66449ddfdfd42f36",
+    "acr-splash.webp": "7bcd2122fb227bfe9dd29f110f4888a1984aa1ba769630123111d277c5d7938a",
+    "index.html": "21f1100f7723862cf8d13f2a884b1d48bc03a065793ce000ae8a98fb7ed6a088",
+    "layout-one.jpg": "83f684eb70af708a4062493fb0546fb9363395ab33c04595957f64d8ffa2de66",
+    "layout-two.jpg": "ff2628bd24df6d567a83c15d40eaf9e6f0a029a0012cd5c55a2bea44ed1fec7f",
+    "scarlett-contact.webp": "987e3473bd08c813ce89eb8d6e3b41e2833e31d6b029dc290771b4da90384d3f",
+    "scarlett-optical.webp": "8af0604dccc63a91c088440f85389bb752ca9184f5d6fd2a8afc63bedc4e9262",
+    "scarlett-page-one.webp": "2d77f06c0ad95a75d97fc3f020b5bf5eb0cb72b0016f3fdade3f54b58171cad2",
+    "scarlett-relief-page-one.webp": "1e20796a18ff2afce18c446deaaa3d879d99252b8d4e9df18d73cbeeb9c5f7c8",
+    "scarlett-splash.webp": "fee8b1322fc44d67b7d894627e8d7eb86354a71b1db5319581246bab5d61ed38",
+    "verification.json": "562eeb523705b7663f7555b634c8ea131cd8f6412c5a539322cb348aa528ce58"
+  },
+  "libraryCoverFraming": [
+    {
+      "viewport": 320,
+      "source": "/scarlett/design-system/07/assets/scarlett-splash.webp",
+      "position": "52% 23%",
+      "width": 52,
+      "height": 48
+    },
+    {
+      "viewport": 320,
+      "source": "/scarlett/design-system/07/assets/acr-splash.webp",
+      "position": "48% 54%",
+      "width": 52,
+      "height": 48
+    },
+    {
+      "viewport": 1280,
+      "source": "/scarlett/design-system/07/assets/scarlett-splash.webp",
+      "position": "52% 23%",
+      "width": 554,
+      "height": 187.1875
+    },
+    {
+      "viewport": 1280,
+      "source": "/scarlett/design-system/07/assets/acr-splash.webp",
+      "position": "48% 54%",
+      "width": 554,
+      "height": 187.1875
+    }
+  ],
+  "correctionRetrieval": {
+    "printedEntry": "/scarlett/records/sc-br-06/",
+    "noticeURL": "/scarlett/corrections/#sc-cat-06-01",
+    "sourceLinks": [
+      "https://github.com/KirtusJ/scarlett/blob/6ff6b1c7c149db7b6dd76d967e876948e4d7a34a/README.md",
+      "/scarlett/editions/06/scarlett.pdf#page=6",
+      "/scarlett/records/sc-br-06/#corrections"
+    ],
+    "returnedToFamilyRecord": true,
+    "verifiedSource": {
+      "checkedUTC": "2026-12-03T11:31:15+00:00",
+      "notice": "SC-CAT-06-01",
+      "register": "corrections/#sc-cat-06-01",
+      "affectedDocument": "Edition 06 Scarlett repository catalogue, worked brief WB-02",
+      "originalGitCommit": "6ff6b1c7c149db7b6dd76d967e876948e4d7a34a",
+      "originalREADME": "https://raw.githubusercontent.com/KirtusJ/scarlett/6ff6b1c7c149db7b6dd76d967e876948e4d7a34a/README.md",
+      "originalReadmeSHA256": "dd857c3b154fff0904e3c5148f1285c37abf7d8b6a5a6bf987e1479a40d7d8bb",
+      "originalCutoffUTC": "10:06",
+      "issuedPDF": "editions/06/scarlett.pdf#page=6",
+      "issuedPDFSHA256": "a8faeaa1c0a9d493768749472c26a9148f7821b6077aa904323823226866475f",
+      "printedFamilyRecordURL": "https://kirtusj.github.io/scarlett/records/sc-br-06/",
+      "locator": "SC-06.1",
+      "supportedCutoffUTC": "10:05",
+      "recipientStatus": "Layout acknowledged the named notice. Print receipt was open at the cutoff."
+    }
+  },
+  "finalArtworkSHA256": {
+    "acr-cover-relief": "326daa42563f2ccb8b43484405c3f33f5f9783e9015833794c3d2edcd6d79a25",
+    "acr-relief": "30d066c9fc0c8d7e3f498b5ee57c948258d1e7b81c6ca3a235595f579dd6e5af",
+    "acr-splash": "96250a24afc1134c972967600d95ad809c831bb5a23b281b22904eb895dc863c",
+    "acr-wordmark": "4662fb2529d4fdaa2ffc26b45f4d75dc1174482b3d9921aa32fb76bb451282cc",
+    "officers-bas-relief": "b6c8e0324c381d3e56dc597be04e05e67c97bda763a9d7aa2339c60e0b443871",
+    "officers-colour": "e75d39dd8f8072f7b45e61507d83a3f77608d701668f5ff7c454c4be819c4f04",
+    "roster/kai-colour": "79ccdbb04cf86e7e04ec2ac641fdd92bd8edbea9cdca4f14cd4579b50cb1b428",
+    "roster/kai-relief": "363bd83ff1d3954358d10aadf705ce476bbc901f9ce144c96b61725f50425d40",
+    "roster/rodrick-colour": "80984184370603a1438edf809aea7a8b1983feb73d58523a14336242a57761e9",
+    "roster/rodrick-relief": "897c09a91d3e31f6fe28b247893702afba94296d0aba2bd7f55cba3ef7a3752e",
+    "roster/scarlett-colour": "540e80ddf54cec17d6b8cc0afc32ba60659b6196fefee5a35c690844360a94d2",
+    "roster/scarlett-relief": "f8941ccfe908f9f08299b6e84103398e4ef2173e1437e35b9be12c52d975cc00",
+    "roster/scout-colour": "821b6ee9a9a701b5f75b85a6d5a69144a2125ee32fb3803722d3d494eb3fa60e",
+    "roster/scout-relief": "3f74a0f488331e8b59015fd90a3fa2c7be6d1096193c5a1c8a2239ef031848b2",
+    "roster/taylor-colour": "5950b03b6e4a622969d0dec74589e876efcfad24627ee80b58dd270ff7300d65",
+    "roster/taylor-relief": "a89e29bd078a98d9a9d2cd150d7ce0ab02f3d1c82466767fd1f0267cbd1afe96",
+    "scarlett-cover-relief": "117edd629c2eba28e692ce04f52a50eb8674894342466f3a8e3420d227590848",
+    "scarlett-splash": "2da6cfb70b10e11e7f9cb9301351382eba6e3b5e3a0d01a5115bb4bf0138e062",
+    "scarlett-wordmark": "1290deb43466c7fef5feab13d96443863aa7b3f2238d1efaf14d1a670b04ab86"
+  },
+  "revisedCoverSHA256": {
+    "acr-splash": {
+      "previousEdition": "06",
+      "previousSHA256": "77f26041e77c7ad546fbb7a0fb286653fa6e9012603c7e6c978d4775abb21b7e",
+      "currentSHA256": "96250a24afc1134c972967600d95ad809c831bb5a23b281b22904eb895dc863c"
+    },
+    "scarlett-splash": {
+      "previousEdition": "06",
+      "previousSHA256": "09184560f41f11a82ad5b4a2e5af8479758e23c0fc97136f7997d16963d2e97e",
+      "currentSHA256": "2da6cfb70b10e11e7f9cb9301351382eba6e3b5e3a0d01a5115bb4bf0138e062"
+    }
+  },
+  "contrastSamples": [
+    {
+      "element": "p",
+      "ratio": 21
+    },
+    {
+      "element": ".nav a",
+      "ratio": 15.15
+    },
+    {
+      "element": ".button",
+      "ratio": 13.33
+    },
+    {
+      "element": ".kicker",
+      "ratio": 21
+    }
+  ],
+  "localTargets": 211,
+  "broken": [],
+  "familyRecordsChecked": [
+    "sc-br-01",
+    "sc-br-02",
+    "sc-br-03",
+    "sc-br-04",
+    "sc-br-05",
+    "sc-br-06",
+    "sc-br-07",
+    "acr-ov-01",
+    "acr-ov-02",
+    "acr-ov-03",
+    "acr-ov-04",
+    "acr-ov-05",
+    "acr-ov-06",
+    "acr-ov-07"
+  ],
+  "portraitsChecked": [
+    "kai",
+    "rodrick",
+    "scarlett",
+    "scout",
+    "taylor"
+  ],
+  "printTokenChecks": [
+    {
+      "document": "scarlett",
+      "readingPage": 3,
+      "paper": "#FAF7EF",
+      "ink": "#000000",
+      "heading": "#842D37",
+      "link": "#000000"
+    },
+    {
+      "document": "scarlett-relief",
+      "readingPage": 3,
+      "paper": "#FFFFFF",
+      "ink": "#000000",
+      "heading": "#000000",
+      "link": "#000000"
+    },
+    {
+      "document": "acr",
+      "readingPage": 3,
+      "paper": "#FFFFFF",
+      "ink": "#000000",
+      "heading": "#000000",
+      "link": "#000000"
+    },
+    {
+      "document": "acr-relief",
+      "readingPage": 3,
+      "paper": "#FFFFFF",
+      "ink": "#000000",
+      "heading": "#000000",
+      "link": "#000000"
+    }
+  ],
+  "displayFontCheck": "Loaded Libre Bodoni Regular 400 for the roster headings.",
+  "portraitPairReview": "Edition 07 continues the issued colour and neutral pairs for Kai balancing with wide-set feet and spread wings, cardboard 3D glasses and a wave of discrete binary digits and Scout wearing her knit French beret with notebook and pencil peeking from the knapsack. Taylor retains her ribbed hardhat.",
+  "observedAndCorrected": "The catalogue correction can be reached from the saved edition 06 PDF’s family record. Its notice identifies both times and the affected edition. Eight entry routes open the edition 07 reader exercise by keyboard.",
+  "scope": "Local browser and route checks. Public download integrity is verified separately. Independent reader testing and physical press proofing remain open."
+}
