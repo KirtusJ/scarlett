@@ -18,6 +18,10 @@ The module directory introduces Scarlett Core, Science, Mathematics, Engineering
 
 The shared design system supplies the colour and relief artwork, profile banners, the 400 × 400 Scarlett logo and the type and placement rules for using them. Editors can also download the contributor templates used in the overview. [Identity assets and guidance](https://kirtusj.github.io/scarlett/design-system/identity/) · [Shared design system](https://kirtusj.github.io/scarlett/design-system/) · [Contributor templates](https://kirtusj.github.io/scarlett/design-system/templates/)
 
+## Evidence from a printed reading copy
+
+The guide follows Scarlett’s portrait from the cover to the smaller officers’ print on page 8. A proof reader records the legibility of the caption and the visible boundary between the two birds separately. The printable record identifies the PDF, printer, paper, settings and decision. [Office print inspection record](https://kirtusj.github.io/scarlett/design-system/print-proof/) · [Deposited reading copies](https://kirtusj.github.io/scarlett/archive/#publication-deposits)
+
 ## Identifying a saved copy and locating notices
 
 The publication record lists both reading copies and their file digests. A reader can compare a downloaded PDF on their device and consult the record for applicable notices. [Publication record](https://kirtusj.github.io/scarlett/records/scarlett/) · [Identify a saved PDF](https://kirtusj.github.io/scarlett/verify/) · [Publication notices](https://kirtusj.github.io/scarlett/corrections/) · [Production checks](https://kirtusj.github.io/scarlett/publications/verification.json)
