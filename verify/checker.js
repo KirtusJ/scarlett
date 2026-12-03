@@ -168,7 +168,7 @@
         files.push({...row, name:row.title})
       }
     }
-    return {files}
+    return {files, noticeIndex:indexedNotices(raw,files)}
   }
 
   function validateCompanions(entries, guides, paired, tiered) {
@@ -250,6 +250,43 @@
       link(historyUrl,'Open publication history and corrections'))
   }
 
+  function indexedNotices(raw, files) {
+    const index = raw.noticeIndex
+    if (!index || !index.types || !index.byDigest) return null
+    const allowed = ['pdf-bookmarks','sc-cat-06-01','cover-08-paper','paper-record-address']
+    const known = new Set(files.map(file => file.sha256))
+    if (Object.keys(index.types).length !== allowed.length || allowed.some(id =>
+      typeof index.types[id] !== 'string' || !index.types[id].trim())) return null
+    const entries = Object.entries(index.byDigest)
+    if (entries.length !== known.size || entries.some(([hash, ids]) =>
+      !known.has(hash) || !Array.isArray(ids) || ids.some(id => !allowed.includes(id)) ||
+      new Set(ids).size !== ids.length)) return null
+    return index
+  }
+
+  function appendNotices(item, hash) {
+    const index = register.noticeIndex
+    if (!index) {
+      item.append(element('p','The notice index is unavailable. Consult the publication notices for this record.'),
+        link(historyUrl,'Open publication notices'))
+      return
+    }
+    const ids = index.byDigest[hash]
+    if (ids.length === 0) {
+      item.append(element('p','The current register lists no specific notice for this file or its catalogue record.'),
+        link(historyUrl,'Browse publication notices'))
+      return
+    }
+    item.append(element('h4','Applicable publication notices'))
+    const notices = document.createElement('ul')
+    for (const id of ids) {
+      const entry = document.createElement('li')
+      entry.append(link(historyUrl+'#'+id,index.types[id]))
+      notices.append(entry)
+    }
+    item.append(notices)
+  }
+
   function showMatches(matches) {
     const plural = matches.length > 1
     const list = document.createElement('ul')
@@ -264,6 +301,7 @@
       } else li.append(element('strong',entry.name + ' · ' + entry.treatment),
         element('p',entry.current ? 'Current publication' : 'Archived publication'),
         link(entry.record,entry.current ? 'Open the current publication record' : 'Open the historical publication record'))
+      appendNotices(li,entry.sha256)
       list.append(li)
     }
     result.replaceChildren(element('h3',plural ? 'Exact match to several register entries' : 'Exact byte match'),list,
