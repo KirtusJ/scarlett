@@ -4,6 +4,10 @@
 
 Scarlett publishes proceedings and reports for the Debate Club and Scarlett OS. The Core overview shows how an editor credits contributors, traces a disputed caption to its source and records a correction so someone holding a printed page can find it.
 
+## Published print collections and cover artwork
+
+Scarlett’s seven modules each have an overview and a specification. Each pair shares its module artwork. Colour and neutral bas-relief copies preserve the same text, requirement references and printed pages. [Choose a document or download the complete sets](https://kirtusj.github.io/scarlett/publications/documents/#collections) · [Cover artwork and its use](https://kirtusj.github.io/scarlett/design-system/module-covers/)
+
 ## Scarlett Core and specialist publications
 
 The Core specification governs publication identity, credit, sources and corrections. Each specialist overview follows a worked editorial case. Its companion sets the evidence and acceptance criteria for that subject. The online library provides the PDF and source for each document. [Complete document library](https://kirtusj.github.io/scarlett/publications/documents/)
