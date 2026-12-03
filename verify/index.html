@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <link rel="icon" href="data:,">
+  <title>Identify a saved PDF · Scarlett and ACR</title>
+  <style>
+    :root { color-scheme: light; font: 100%/1.55 "Segoe UI", Arial, sans-serif; color: #191b1b; background: white; }
+    * { box-sizing: border-box; }
+    body,h1,h2,h3,p { margin: 0; }
+    .wrap { width: min(100%,58rem); margin-inline: auto; padding-inline: clamp(1rem,4.6vw,3rem); }
+    nav { padding-block: .7rem; border-bottom: 1px solid #b6baba; display: flex; flex-wrap: wrap; gap: .45rem 1.4rem; font-size: .94rem; }
+    nav a:first-child { margin-right: auto; }
+    header { padding-block: clamp(2.1rem,6vw,4rem) 1.6rem; }
+    .series { font-weight: 650; font-size: .95rem; }
+    h1,h2 { font-family: Georgia,"Times New Roman",serif; font-weight: 400; line-height: 1.13; }
+    h1 { font-size: clamp(2.5rem,6vw,4.3rem); letter-spacing: -.035em; margin: .22em 0; }
+    h2 { font-size: clamp(1.65rem,3.7vw,2.3rem); letter-spacing: -.015em; margin-bottom: .52em; }
+    .intro { font-size: 1.14rem; max-width: 59ch; }
+    p { max-width: 70ch; }
+    a { color: #214751; text-underline-offset: .17em; text-decoration: underline; overflow-wrap: anywhere; }
+    a:hover { text-decoration-thickness: .13em; }
+    :focus-visible { outline: 3px solid #285c68; outline-offset: 3px; }
+    [hidden] { display: none !important; }
+    .check { border-block: 1px solid #aeb3b4; border-top: 2px solid #272b2c; padding-block: 1.4rem 1.55rem; }
+    .controls { margin-block: .85rem .1rem; }
+    label { font-weight: 650; display: block; margin-bottom: .4rem; }
+    .file-tools { display: flex; flex-wrap: wrap; gap: .6rem .9rem; align-items: center; }
+    input, button { font: inherit; color: inherit; }
+    input[type=file] { flex: 0 1 28rem; width: 100%; min-width: 0; max-width: 100%; border: 1px solid #7e888b; padding: .4rem; background: #fff; border-radius: .15rem; }
+    input::file-selector-button, button { padding: .34rem .65rem; margin-right: .5rem; border: 1px solid #7a8283; border-radius: .13rem; background: #f4f5f4; }
+    input::file-selector-button, button:enabled, summary { cursor: pointer; }
+    button { background: white; margin: 0; }
+    button:disabled { opacity: .6; }
+    .note { font-size: .94rem; }
+    #load-state { margin-block: .6rem; }
+    .result { border-left: 3px solid #405256; padding-left: 1rem; margin-top: 1.35rem; }
+    .result:empty { margin: 0; padding: 0; border: 0; }
+    h3 { font-size: 1.15rem; line-height: 1.35; }
+    .result p, .result a, details { margin-top: .4rem; }
+    .result a { display: inline-block; }
+    .result ul { list-style: none; padding: 0; margin: .5rem 0; }
+    .result li+li { margin-top: .75rem; }
+    details { margin-top: .85rem; }
+    summary { font-weight: 600; }
+    code { overflow-wrap: anywhere; font: .92em/1.55 Consolas,monospace; }
+    .manual { max-width: 46rem; padding-block: 1.7rem 2.8rem; }
+    .manual p+p { margin-top: .6rem; }
+    @media print { nav,.controls,#load-state { display:none; } .wrap { width:auto; padding:0; } header {padding-top:0;} }
+  </style>
+  <script src="checker.js" defer></script>
+</head>
+<body>
+  <nav class="wrap" aria-label="Publication navigation">
+    <a href="#check">Skip to PDF identification</a>
+    <a href="/scarlett/">Publication library</a>
+    <a href="/scarlett/corrections/">Publication history and corrections</a>
+  </nav>
+  <main class="wrap">
+    <header>
+      <p class="series">Scarlett and ACR publications</p>
+      <h1>Identify a saved PDF</h1>
+      <p class="intro">Compare your copy with the files in the publication register. An exact match identifies the publication and its print treatment, even if someone renamed the file.</p>
+    </header>
+    <section class="check" aria-labelledby="check">
+      <h2 id="check" tabindex="-1">Check a file on this device</h2>
+      <p id="privacy">Your browser downloads the public register and compares the file’s bytes locally. The file, its name and its computed SHA-256 stay on this device.</p>
+      <p id="load-state" class="note" role="status"></p>
+      <noscript><p class="note">File comparison uses JavaScript. Look up the title and print treatment in the <a href="/scarlett/corrections/">publication history and corrections</a>.</p></noscript>
+      <div class="controls" id="controls" hidden>
+        <label for="pdf">Select a saved publication PDF</label>
+        <div class="file-tools">
+          <input id="pdf" type="file" accept=".pdf,application/pdf" aria-describedby="privacy" disabled>
+          <button type="button" id="clear" disabled>Clear selection</button>
+        </div>
+      </div>
+      <div id="result" class="result" role="status" aria-live="polite" aria-atomic="true"></div>
+      <details id="fingerprint" hidden>
+        <summary>View SHA-256 computed on this device</summary>
+        <code id="digest"></code>
+      </details>
+    </section>
+    <section class="manual" aria-labelledby="printed">
+      <h2 id="printed">Look up a printed copy</h2>
+      <p>Use the title and print treatment on the cover. If an older copy gives a date, include it in your lookup. Follow the matching record in the <a href="/scarlett/corrections/">publication history and corrections</a> to check current status and applicable notices.</p>
+      <p>A byte match identifies a registered file. Approval to use a copy for a particular task belongs to the responsible office.</p>
+      <p><a href="register.json">Inspect the public SHA-256 register (JSON)</a></p>
+    </section>
+  </main>
+</body>
+</html>

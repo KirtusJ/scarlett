@@ -1,0 +1,507 @@
+{
+  "currentPublication": "Scarlett and Adversarial Claim Review",
+  "files": [
+    {
+      "issue": "SC-BR-01",
+      "family": "Scarlett",
+      "treatment": "Original",
+      "bytes": 594051,
+      "sha256": "171efdebd95538c04e4ccf22a5b8f093cbb7c0743b616b549828f43fb81fbdb4",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/2a306e90f0f08db5cbfd66602b8aaacfd13d1b9d/editions/2026-12-03/01/Scarlett-brand-overview.pdf",
+      "record": "/scarlett/records/sc-br-01/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-01",
+      "family": "ACR",
+      "treatment": "Original",
+      "bytes": 50960,
+      "sha256": "bd1ee468456966e2077d78d1e6e8271094664e427e3f517069506ca43b768bb1",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/c80a4c033a37f54e4935b02b0abc9775b0247400/editions/2026-12-03/01/ACR-protocol-overview.pdf",
+      "record": "/scarlett/records/acr-ov-01/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-02",
+      "family": "Scarlett",
+      "treatment": "Colour",
+      "bytes": 3268657,
+      "sha256": "77de329e98afeb00b028b80f5025631b742a82191376d7aea0f7709cc42c1865",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/2a306e90f0f08db5cbfd66602b8aaacfd13d1b9d/editions/2026-12-03/02/scarlett.pdf",
+      "record": "/scarlett/records/sc-br-02/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-02",
+      "family": "Scarlett",
+      "treatment": "Bas-relief",
+      "bytes": 3416885,
+      "sha256": "ca52d4cb61cab70a5a51b5d2bfe93a5a41a36f46d16d3471b8c84725b4a6a1f2",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/2a306e90f0f08db5cbfd66602b8aaacfd13d1b9d/editions/2026-12-03/02/scarlett-relief.pdf",
+      "record": "/scarlett/records/sc-br-02/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-02",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 123232,
+      "sha256": "6c764570990db209799280abf716a16df05f5bdb9bf05313fd578a9be5e9f3c0",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/c80a4c033a37f54e4935b02b0abc9775b0247400/editions/2026-12-03/02/acr.pdf",
+      "record": "/scarlett/records/acr-ov-02/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-02",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 124642,
+      "sha256": "eb5cadd8bfc4a2b7ddbedc30d86a89f9ea28bd951186011c2001cde6aa9da2bd",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/c80a4c033a37f54e4935b02b0abc9775b0247400/editions/2026-12-03/02/acr-relief.pdf",
+      "record": "/scarlett/records/acr-ov-02/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-03",
+      "family": "Scarlett",
+      "treatment": "Colour",
+      "bytes": 3287453,
+      "sha256": "dc8e1ae1c52a496aecd3cc60d8a9b4c738c5fa07bbf6002e23256efab4382698",
+      "pdf": "/scarlett/editions/03/scarlett.pdf",
+      "record": "/scarlett/records/sc-br-03/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-03",
+      "family": "Scarlett",
+      "treatment": "Bas-relief",
+      "bytes": 1499047,
+      "sha256": "f0d8e32443e91d99e05570fae76c8f7af2a023d9ced3b730b0b99ffe753a4b9b",
+      "pdf": "/scarlett/editions/03/scarlett-relief.pdf",
+      "record": "/scarlett/records/sc-br-03/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-03",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 168693,
+      "sha256": "63b7b2cbc0c9906eb97a725ef625d3764696d83f34268280e11742c62287d28d",
+      "pdf": "/scarlett/editions/03/acr.pdf",
+      "record": "/scarlett/records/acr-ov-03/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-03",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 212553,
+      "sha256": "5b82b71ad0e528243ed1b9a85b966d1127ecfb859cf413ad9f9cc85fc1157b32",
+      "pdf": "/scarlett/editions/03/acr-relief.pdf",
+      "record": "/scarlett/records/acr-ov-03/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-04",
+      "family": "Scarlett",
+      "treatment": "Colour",
+      "bytes": 12312543,
+      "sha256": "31d126f5cb18424e2a6f1dfecee65ed34d1634fefba6e2830c8e6e10d7ef8692",
+      "pdf": "/scarlett/editions/04/scarlett.pdf",
+      "record": "/scarlett/records/sc-br-04/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-04",
+      "family": "Scarlett",
+      "treatment": "Bas-relief",
+      "bytes": 6533334,
+      "sha256": "15df4a3304b8cbc8184a4ce360ef08c303214ebba769755ab01bdfe65a35b511",
+      "pdf": "/scarlett/editions/04/scarlett-relief.pdf",
+      "record": "/scarlett/records/sc-br-04/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-04",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 186152,
+      "sha256": "3eced4af3ed984a4333b23e8a5c17f9ef9b5ca375c50d4d1b71aad5890148937",
+      "pdf": "/scarlett/editions/04/acr.pdf",
+      "record": "/scarlett/records/acr-ov-04/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-04",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 229984,
+      "sha256": "19db9252240278abd52ce384ff59e53226bb3f450844ad9fcee2f5e034f02979",
+      "pdf": "/scarlett/editions/04/acr-relief.pdf",
+      "record": "/scarlett/records/acr-ov-04/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-05",
+      "family": "Scarlett",
+      "treatment": "Colour",
+      "bytes": 12737584,
+      "sha256": "f408de5d5e44a3010cdd627f7ee3645403782d344acd57139c1e66ef01658b96",
+      "pdf": "/scarlett/editions/05/scarlett.pdf",
+      "record": "/scarlett/records/sc-br-05/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-05",
+      "family": "Scarlett",
+      "treatment": "Bas-relief",
+      "bytes": 6380824,
+      "sha256": "4deb4643a0b9a37c87f7d69b011667cad2cedd2aae70847cc9f7523158a8e5d9",
+      "pdf": "/scarlett/editions/05/scarlett-relief.pdf",
+      "record": "/scarlett/records/sc-br-05/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-05",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 190144,
+      "sha256": "310a5a8d093a292118e1f6baf17400e74ca3a67e0467b87c4d651784fdf2b7cf",
+      "pdf": "/scarlett/editions/05/acr.pdf",
+      "record": "/scarlett/records/acr-ov-05/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-05",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 233982,
+      "sha256": "1d06390a8974b9b16d33ffadab919df06f5d4c4decb93f6a797a3d447bc8da64",
+      "pdf": "/scarlett/editions/05/acr-relief.pdf",
+      "record": "/scarlett/records/acr-ov-05/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-06",
+      "family": "Scarlett",
+      "treatment": "Colour",
+      "bytes": 13553184,
+      "sha256": "a8faeaa1c0a9d493768749472c26a9148f7821b6077aa904323823226866475f",
+      "pdf": "/scarlett/editions/06/scarlett.pdf",
+      "record": "/scarlett/records/sc-br-06/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-06",
+      "family": "Scarlett",
+      "treatment": "Bas-relief",
+      "bytes": 6844433,
+      "sha256": "9657d15430a1ce228058fe8226c905368addd42ce896db819d26f6028bb45f5f",
+      "pdf": "/scarlett/editions/06/scarlett-relief.pdf",
+      "record": "/scarlett/records/sc-br-06/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-06",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 3109669,
+      "sha256": "b8540f939d2d02f31602f1dca45f63034754b580426d577b8d16decd61bdce33",
+      "pdf": "/scarlett/editions/06/acr.pdf",
+      "record": "/scarlett/records/acr-ov-06/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-06",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 233165,
+      "sha256": "73c87a0ff651a8e1092115c5c56686b3decfe44675375a0f31bc89dfdf8acbc9",
+      "pdf": "/scarlett/editions/06/acr-relief.pdf",
+      "record": "/scarlett/records/acr-ov-06/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-07",
+      "family": "Scarlett",
+      "treatment": "Colour",
+      "bytes": 12451643,
+      "sha256": "54d88c5b8ee877a7a7e7570faca6eda001d4ec1ebef33928ae11d7f63fe7c84d",
+      "pdf": "/scarlett/editions/07/scarlett.pdf",
+      "record": "/scarlett/records/sc-br-07/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-07",
+      "family": "Scarlett",
+      "treatment": "Bas-relief",
+      "bytes": 6995196,
+      "sha256": "1f9d86d6086d5eb782908703e6190f803fd7d6071bb015fa60a9db8b844217ef",
+      "pdf": "/scarlett/editions/07/scarlett-relief.pdf",
+      "record": "/scarlett/records/sc-br-07/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-07",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 2306291,
+      "sha256": "6a4070151dc3b69e22153a562c8312d99a04ab0c9a5ff78df3175731e784e9c9",
+      "pdf": "/scarlett/editions/07/acr.pdf",
+      "record": "/scarlett/records/acr-ov-07/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-07",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 597142,
+      "sha256": "8e685373132bff61d074ac0bda79d794af2f6e77a58592b2122f2da098b85c53",
+      "pdf": "/scarlett/editions/07/acr-relief.pdf",
+      "record": "/scarlett/records/acr-ov-07/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-08",
+      "family": "Scarlett",
+      "treatment": "Colour",
+      "bytes": 11848897,
+      "sha256": "b41a6523bed76ab1af445dc8894e91fde79084ab05238208eca0560a810eb056",
+      "pdf": "/scarlett/editions/08/scarlett.pdf",
+      "record": "/scarlett/records/sc-br-08/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-08",
+      "family": "Scarlett",
+      "treatment": "Bas-relief",
+      "bytes": 6038583,
+      "sha256": "fcc18baa38be4a5e2d8b12d160ee151d19dbc38af81b6c33cda9933af6ddbceb",
+      "pdf": "/scarlett/editions/08/scarlett-relief.pdf",
+      "record": "/scarlett/records/sc-br-08/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-08",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 187961,
+      "sha256": "067f14866f9428852ce6a98cb21f482969f29a7872732f0cb7188b79128e8084",
+      "pdf": "/scarlett/editions/08/acr.pdf",
+      "record": "/scarlett/records/acr-ov-08/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-08",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 315798,
+      "sha256": "407a3d92252ca5c3a13368cd62922ed4e41d2df6e3a41c5ab8c21ff3b448338d",
+      "pdf": "/scarlett/editions/08/acr-relief.pdf",
+      "record": "/scarlett/records/acr-ov-08/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-09",
+      "family": "Scarlett",
+      "treatment": "Colour",
+      "bytes": 16177340,
+      "sha256": "323d47c17076da113bed28ce461eadda1aca1f19e517d475f46b6ec268e74911",
+      "pdf": "/scarlett/editions/09/scarlett.pdf",
+      "record": "/scarlett/records/sc-br-09/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-09",
+      "family": "Scarlett",
+      "treatment": "Bas-relief",
+      "bytes": 7583152,
+      "sha256": "43ba7834c878b3017d19f93844d5ea9cf6bec1a0a9036e71b9121a25a3d3d676",
+      "pdf": "/scarlett/editions/09/scarlett-relief.pdf",
+      "record": "/scarlett/records/sc-br-09/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-09",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 217928,
+      "sha256": "88daf21fa3c1f783172e6343d20cf146640937d424db7024c91d76dca6052fbd",
+      "pdf": "/scarlett/editions/09/acr.pdf",
+      "record": "/scarlett/records/acr-ov-09/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-09",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 338320,
+      "sha256": "495e525e171d55c238011eddae33d30b507f164302e8e6712edd86f596cff3f0",
+      "pdf": "/scarlett/editions/09/acr-relief.pdf",
+      "record": "/scarlett/records/acr-ov-09/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-10",
+      "family": "Scarlett",
+      "treatment": "Colour",
+      "bytes": 16181323,
+      "sha256": "0e4087e6dc01f4362536d2d89a62d9233f186a28c073fd9ff29bc4c8aa9eb9d4",
+      "pdf": "/scarlett/editions/10/scarlett.pdf",
+      "record": "/scarlett/records/sc-br-10/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-10",
+      "family": "Scarlett",
+      "treatment": "Bas-relief",
+      "bytes": 7587113,
+      "sha256": "e6917a0625a9c551a39c693eeeb2efd880a37d38ac3b4310f8b7d5cc18776a39",
+      "pdf": "/scarlett/editions/10/scarlett-relief.pdf",
+      "record": "/scarlett/records/sc-br-10/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-10",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 217945,
+      "sha256": "2949ebc0c32d5386079f438200bf6082987b388b9291fca272eaa6d11ac67897",
+      "pdf": "/scarlett/editions/10/acr.pdf",
+      "record": "/scarlett/records/acr-ov-10/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-10",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 338354,
+      "sha256": "60340b066a3374739204cf7bc1799dd748c0cfebec16e22cb1a4264f638700d2",
+      "pdf": "/scarlett/editions/10/acr-relief.pdf",
+      "record": "/scarlett/records/acr-ov-10/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-11",
+      "family": "Scarlett",
+      "treatment": "Colour",
+      "bytes": 16189471,
+      "sha256": "51cdd3372b1a10d0ce9ebf98ceaf9db7bfe2d001895e997db1af0737e40fa3af",
+      "pdf": "/scarlett/editions/11/scarlett.pdf",
+      "record": "/scarlett/records/sc-br-11/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-11",
+      "family": "Scarlett",
+      "treatment": "Bas-relief",
+      "bytes": 7595643,
+      "sha256": "70ad8851e352b9eae050692cd0606c6da7dceb3af864b16a8a3fc88f6ef76877",
+      "pdf": "/scarlett/editions/11/scarlett-relief.pdf",
+      "record": "/scarlett/records/sc-br-11/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-11",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 220507,
+      "sha256": "8c61eb314788ba4930b2ce1497c7517a66f407a31f772434733679d71c0f21a0",
+      "pdf": "/scarlett/editions/11/acr.pdf",
+      "record": "/scarlett/records/acr-ov-11/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-11",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 340920,
+      "sha256": "29e8c80c65a435a46bc13bcb6c641b99bd264e00cd583dc5697209ced1ceb612",
+      "pdf": "/scarlett/editions/11/acr-relief.pdf",
+      "record": "/scarlett/records/acr-ov-11/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-12",
+      "family": "Scarlett",
+      "treatment": "Colour",
+      "bytes": 16212589,
+      "sha256": "b51f7e231b496206d0b6d7239b7e31a76fe9b3ebb6493c0767626641c2ca2db4",
+      "pdf": "/scarlett/editions/12/scarlett.pdf",
+      "record": "/scarlett/records/sc-br-12/",
+      "current": false
+    },
+    {
+      "issue": "SC-BR-12",
+      "family": "Scarlett",
+      "treatment": "Bas-relief",
+      "bytes": 7618770,
+      "sha256": "059ae24ce137b376278656f837ca68bb8c11415a6b3ea4790197b3a02436b819",
+      "pdf": "/scarlett/editions/12/scarlett-relief.pdf",
+      "record": "/scarlett/records/sc-br-12/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-12",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 226746,
+      "sha256": "2c910aeb93c356e2ef27f01bcce421ad1f92bff160b67322ab8366a28fb239d5",
+      "pdf": "/scarlett/editions/12/acr.pdf",
+      "record": "/scarlett/records/acr-ov-12/",
+      "current": false
+    },
+    {
+      "issue": "ACR-OV-12",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 347149,
+      "sha256": "a01ab5c867f04a8f7977f86da83ce7218d4939d2045198603d06bdfcf1fcc314",
+      "pdf": "/scarlett/editions/12/acr-relief.pdf",
+      "record": "/scarlett/records/acr-ov-12/",
+      "current": false
+    },
+    {
+      "issue": "Scarlett",
+      "family": "Scarlett",
+      "treatment": "Colour",
+      "bytes": 16204556,
+      "sha256": "6843c543dd0fefc592b254a9a005143a85fc25fe63051e367b9a9af6979dcb09",
+      "pdf": "/scarlett/publications/scarlett/colour.pdf",
+      "record": "/scarlett/records/scarlett/",
+      "current": true
+    },
+    {
+      "issue": "Scarlett",
+      "family": "Scarlett",
+      "treatment": "Bas-relief",
+      "bytes": 7611032,
+      "sha256": "1da832b73c5df77f16f18de34acdba4013b7fa288ffbc9102e5c67fa0875c0ab",
+      "pdf": "/scarlett/publications/scarlett/bas-relief.pdf",
+      "record": "/scarlett/records/scarlett/",
+      "current": true
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 221325,
+      "sha256": "0d1c8afc18f7b9a401dd547958291613c4177f56f93f5def4990b42f02e93266",
+      "pdf": "/scarlett/publications/acr/red-and-white.pdf",
+      "record": "/scarlett/records/acr/",
+      "current": true,
+      "productVersion": "v1.0.0"
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 341681,
+      "sha256": "417679c7c15b93df3b9100f843fe19a9fb58b42a3f798799a40340bf4687c434",
+      "pdf": "/scarlett/publications/acr/bas-relief.pdf",
+      "record": "/scarlett/records/acr/",
+      "current": true,
+      "productVersion": "v1.0.0"
+    }
+  ]
+}

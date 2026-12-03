@@ -1,0 +1,18 @@
+{
+  "publication": "Scarlett brand overview",
+  "published": "2026-12-03",
+  "files": [
+    {
+      "path": "colour.pdf",
+      "treatment": "Colour",
+      "bytes": 16204556,
+      "sha256": "6843c543dd0fefc592b254a9a005143a85fc25fe63051e367b9a9af6979dcb09"
+    },
+    {
+      "path": "bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "bytes": 7611032,
+      "sha256": "1da832b73c5df77f16f18de34acdba4013b7fa288ffbc9102e5c67fa0875c0ab"
+    }
+  ]
+}
