@@ -1,0 +1,1176 @@
+{
+  "edition": "11",
+  "issued": "2026-12-03",
+  "scope": "First-time readers can cite the same evidence from the browser and print editions.",
+  "reviewer": "Codex production self-check under the standing ACR review. The observed tests below cover edition 11.",
+  "prior_observation": "Edition 10 offered PDF downloads from the public library and family pages. Its downloadable HTML print sources were available from GitHub.",
+  "scarlett_editorial_review": "Both Scarlett treatments use black ink on white pages after the cover. The revised headings name the relevant publication, evidence or decision and carry the same wording in the contents, bookmarks and browser edition.",
+  "reader_tasks": [
+    "Open the publication from its family catalogue, recover the same printed section identifier, and locate the source and any corrections.",
+    "Read the credit in the Harbour example, identify each contribution and determine the recorded release status.",
+    "Trace the Figure 6 commission to the frozen evidence and distinguish the assessed finding from the release editor’s decision."
+  ],
+  "sources": [
+    {
+      "source": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+      "applied": "Reflow narrative text at 320 CSS pixels and bound any necessary horizontal movement to its data table.",
+      "limit": "The tests cover the published components and viewports."
+    },
+    {
+      "source": "https://carbondesignsystem.com/components/data-table/usage/",
+      "applied": "Give columns meaningful titles and preserve row relationships.",
+      "limit": "These are static reference tables, distinct from Carbon’s application components."
+    },
+    {
+      "source": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html",
+      "applied": "Name each section for the subject or decision its evidence supports and test the labels both in context and in the outline.",
+      "limit": "A label and navigation check does not measure comprehension by a particular audience."
+    }
+  ],
+  "artwork": "The approved PCP Native Studio plates are carried forward in both families. The edition 10 Scarlett profile logo remains the current logo.",
+  "open": "Physical printing, human comprehension tests, and independent protocol and accessibility conformity audits remain outstanding.",
+  "pdf_checks": {
+    "scarlett": {
+      "sha256": "51cdd3372b1a10d0ce9ebf98ceaf9db7bfe2d001895e997db1af0737e40fa3af",
+      "pages": 10,
+      "errors": [],
+      "p3_body_footer_gap_pt": 238.0,
+      "approved_source": {
+        "checks_by_element": {
+          "H2": 9,
+          "P": 34,
+          "H3": 19,
+          "Caption": 12,
+          "TH": 13,
+          "TD": 31
+        },
+        "data_and_header_cells_preserved": 44,
+        "errors": []
+      },
+      "reading_page_ink": {
+        "pages": [
+          {
+            "p": 2,
+            "glyphs": 1017,
+            "glyph_inks": {
+              "#000000": 1017
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1129,
+            "footer_clearance_pt": 207.25
+          },
+          {
+            "p": 3,
+            "glyphs": 1420,
+            "glyph_inks": {
+              "#000000": 1420
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1559,
+            "footer_clearance_pt": 238.0
+          },
+          {
+            "p": 4,
+            "glyphs": 1411,
+            "glyph_inks": {
+              "#000000": 1411
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 2,
+            "removed_type_operators": 1578,
+            "footer_clearance_pt": 190.75
+          },
+          {
+            "p": 5,
+            "glyphs": 1908,
+            "glyph_inks": {
+              "#000000": 1908
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 2118,
+            "footer_clearance_pt": 41.73
+          },
+          {
+            "p": 6,
+            "glyphs": 1342,
+            "glyph_inks": {
+              "#000000": 1342
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1486,
+            "footer_clearance_pt": 106.0
+          },
+          {
+            "p": 7,
+            "glyphs": 1406,
+            "glyph_inks": {
+              "#000000": 1406
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 5,
+            "removed_type_operators": 1538,
+            "footer_clearance_pt": 38.12
+          },
+          {
+            "p": 8,
+            "glyphs": 1769,
+            "glyph_inks": {
+              "#000000": 1769
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 1,
+            "removed_type_operators": 1937,
+            "footer_clearance_pt": 100.0
+          },
+          {
+            "p": 9,
+            "glyphs": 1334,
+            "glyph_inks": {
+              "#000000": 1334
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1468,
+            "footer_clearance_pt": 195.25
+          },
+          {
+            "p": 10,
+            "glyphs": 1595,
+            "glyph_inks": {
+              "#000000": 1595
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1747,
+            "footer_clearance_pt": 69.25
+          }
+        ],
+        "errors": []
+      },
+      "structure": {
+        "bookmarks": 29,
+        "toc_rows": 9,
+        "named_links": 44,
+        "all_links": 44,
+        "leaf_images_with_alt": 9,
+        "scoped_headers": 13
+      },
+      "plate": {
+        "archival_file": "scarlett-splash.png",
+        "sha256": "9773a76a842053febcc8ca5634dc6eea58465b6c9b70a859f7fd603bcc5fd577",
+        "native_content_identical": true
+      },
+      "illustrations": {
+        "p4": {
+          "images": 2,
+          "all_match_issued_10": true
+        },
+        "p7": {
+          "images": 5,
+          "all_match_issued_10": true
+        },
+        "p8": {
+          "images": 1,
+          "all_match_issued_10": true
+        }
+      },
+      "evidence": {
+        "whole_rows": [
+          "T6",
+          "P1",
+          "P2"
+        ],
+        "clipped_control_omits": "P2",
+        "example_authority_checked": true,
+        "appendix_rows_and_scope_checked": true
+      },
+      "paper": {
+        "identification_with_art_removed": true,
+        "folio_url_ink_after_5mm_clip": 1.0,
+        "wrong_issue_address_rejected": true,
+        "art_invocations_removed": 1
+      },
+      "treatment_body_parity": true
+    },
+    "scarlett-relief": {
+      "sha256": "70ad8851e352b9eae050692cd0606c6da7dceb3af864b16a8a3fc88f6ef76877",
+      "pages": 10,
+      "errors": [],
+      "p3_body_footer_gap_pt": 238.0,
+      "approved_source": {
+        "checks_by_element": {
+          "H2": 9,
+          "P": 34,
+          "H3": 19,
+          "Caption": 12,
+          "TH": 13,
+          "TD": 31
+        },
+        "data_and_header_cells_preserved": 44,
+        "errors": []
+      },
+      "reading_page_ink": {
+        "pages": [
+          {
+            "p": 2,
+            "glyphs": 1021,
+            "glyph_inks": {
+              "#000000": 1021
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1133,
+            "footer_clearance_pt": 207.25
+          },
+          {
+            "p": 3,
+            "glyphs": 1424,
+            "glyph_inks": {
+              "#000000": 1424
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1563,
+            "footer_clearance_pt": 238.0
+          },
+          {
+            "p": 4,
+            "glyphs": 1415,
+            "glyph_inks": {
+              "#000000": 1415
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 2,
+            "removed_type_operators": 1582,
+            "footer_clearance_pt": 190.75
+          },
+          {
+            "p": 5,
+            "glyphs": 1912,
+            "glyph_inks": {
+              "#000000": 1912
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 2122,
+            "footer_clearance_pt": 41.73
+          },
+          {
+            "p": 6,
+            "glyphs": 1346,
+            "glyph_inks": {
+              "#000000": 1346
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1490,
+            "footer_clearance_pt": 106.0
+          },
+          {
+            "p": 7,
+            "glyphs": 1410,
+            "glyph_inks": {
+              "#000000": 1410
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 5,
+            "removed_type_operators": 1542,
+            "footer_clearance_pt": 38.12
+          },
+          {
+            "p": 8,
+            "glyphs": 1773,
+            "glyph_inks": {
+              "#000000": 1773
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 1,
+            "removed_type_operators": 1941,
+            "footer_clearance_pt": 100.0
+          },
+          {
+            "p": 9,
+            "glyphs": 1338,
+            "glyph_inks": {
+              "#000000": 1338
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1472,
+            "footer_clearance_pt": 195.25
+          },
+          {
+            "p": 10,
+            "glyphs": 1599,
+            "glyph_inks": {
+              "#000000": 1599
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1751,
+            "footer_clearance_pt": 69.25
+          }
+        ],
+        "errors": []
+      },
+      "structure": {
+        "bookmarks": 29,
+        "toc_rows": 9,
+        "named_links": 44,
+        "all_links": 44,
+        "leaf_images_with_alt": 9,
+        "scoped_headers": 13
+      },
+      "plate": {
+        "archival_file": "scarlett-cover-relief.png",
+        "sha256": "80d61501f3fb82f9af1909ffe2f8cb363663a2ff388e95aa161cc908872eb172",
+        "native_content_identical": true
+      },
+      "illustrations": {
+        "p4": {
+          "images": 2,
+          "all_match_issued_10": true
+        },
+        "p7": {
+          "images": 5,
+          "all_match_issued_10": true
+        },
+        "p8": {
+          "images": 1,
+          "all_match_issued_10": true
+        }
+      },
+      "evidence": {
+        "whole_rows": [
+          "T6",
+          "P1",
+          "P2"
+        ],
+        "clipped_control_omits": "P2",
+        "example_authority_checked": true,
+        "appendix_rows_and_scope_checked": true
+      },
+      "paper": {
+        "identification_with_art_removed": true,
+        "folio_url_ink_after_5mm_clip": 1.0,
+        "wrong_issue_address_rejected": true,
+        "art_invocations_removed": 1,
+        "max_neutral_channel_spread": 0
+      },
+      "treatment_body_parity": true
+    },
+    "acr": {
+      "sha256": "8c61eb314788ba4930b2ce1497c7517a66f407a31f772434733679d71c0f21a0",
+      "pages": 9,
+      "errors": [],
+      "p3_body_footer_gap_pt": 31.75,
+      "structure": {
+        "bookmarks": 29,
+        "toc_rows": 8,
+        "named_links": 41,
+        "all_links": 41,
+        "leaf_images_with_alt": 1,
+        "scoped_headers": 19
+      },
+      "plate": {
+        "archival_file": "acr-splash.pdf",
+        "sha256": "242bb5be97cc8a16f137d7fbb3c4492a339a879fc4f6deb2881e18c75e35c501",
+        "native_content_identical": true
+      },
+      "evidence": {
+        "whole_rows": [
+          "R1",
+          "R2",
+          "D1"
+        ],
+        "clipped_control_omits": "D1",
+        "example_authority_checked": true,
+        "appendix_rows_and_scope_checked": true
+      },
+      "paper": {
+        "identification_with_art_removed": true,
+        "folio_url_ink_after_5mm_clip": 1.0,
+        "wrong_issue_address_rejected": true,
+        "art_invocations_removed": 1
+      },
+      "treatment_body_parity": true
+    },
+    "acr-relief": {
+      "sha256": "29e8c80c65a435a46bc13bcb6c641b99bd264e00cd583dc5697209ced1ceb612",
+      "pages": 9,
+      "errors": [],
+      "p3_body_footer_gap_pt": 31.75,
+      "structure": {
+        "bookmarks": 29,
+        "toc_rows": 8,
+        "named_links": 41,
+        "all_links": 41,
+        "leaf_images_with_alt": 1,
+        "scoped_headers": 19
+      },
+      "plate": {
+        "archival_file": "acr-cover-relief.png",
+        "sha256": "454b488a1981479b764145ebf0288d3309d89186a96d343b3ed2762516507d38",
+        "native_content_identical": true
+      },
+      "evidence": {
+        "whole_rows": [
+          "R1",
+          "R2",
+          "D1"
+        ],
+        "clipped_control_omits": "D1",
+        "example_authority_checked": true,
+        "appendix_rows_and_scope_checked": true
+      },
+      "paper": {
+        "identification_with_art_removed": true,
+        "folio_url_ink_after_5mm_clip": 1.0,
+        "wrong_issue_address_rejected": true,
+        "art_invocations_removed": 1,
+        "max_neutral_channel_spread": 0
+      },
+      "treatment_body_parity": true
+    }
+  },
+  "reader-source-checks": {
+    "scarlett": {
+      "print_source_sha256": "9382c7bcdb47476e39616c0ce88d978406a642d75cbe70bd35bdaa1d9dbd260f",
+      "html_sha256": "118bf4eb3a460d01bca4aee7446d8abb7c75acf671574ff8dd5100faacf9215a",
+      "html_bytes": 28059,
+      "print_pages": 10,
+      "substantive_blocks_compared": 68,
+      "original_links_compared": 31,
+      "printed_section_headings_found_in_both_pdfs": 9,
+      "figures_and_captions_matched": 8,
+      "tables_matched": 4,
+      "all_internal_targets_checked": 89,
+      "retained_fragment_ids": 59,
+      "format_specific_adaptations": "Cover condensed into a text identity block. The printed contents' invitation to open the HTML reader now explains its section links."
+    },
+    "acr": {
+      "print_source_sha256": "622216fc19394c86f76ebfdc6654f4d5403f76063c8e34cf9e7d3ca2fd85151e",
+      "html_sha256": "a3b46946622c65478efa4b77daebe1537498002ee8dfe3af56159bc5fa529fa9",
+      "html_bytes": 24062,
+      "print_pages": 9,
+      "substantive_blocks_compared": 64,
+      "original_links_compared": 28,
+      "printed_section_headings_found_in_both_pdfs": 8,
+      "figures_and_captions_matched": 0,
+      "tables_matched": 5,
+      "all_internal_targets_checked": 79,
+      "retained_fragment_ids": 61,
+      "format_specific_adaptations": "Cover condensed into a text identity block. The printed contents' invitation to open the HTML reader now explains its section links."
+    }
+  },
+  "reader-browser-checks": [
+    {
+      "family": "scarlett",
+      "width": 320,
+      "javaScriptEnabled": true,
+      "overflow": 0,
+      "colors": [
+        "rgb(21, 21, 21)",
+        "rgb(55, 55, 55)"
+      ],
+      "linksUnderlined": true,
+      "background": "rgb(255, 255, 255)",
+      "tables": 4,
+      "articleTitle": "Scarlett brand overview",
+      "regularTitle": true,
+      "firstLoad": [
+        {
+          "path": "/scarlett/editions/11/read/scarlett/",
+          "bytes": 28059,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/reader.css",
+          "bytes": 5639,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/design-system/09/assets/type/LibreBodoni-Regular.ttf",
+          "bytes": 144420,
+          "status": 200
+        }
+      ],
+      "firstLoadBytes": 178118,
+      "allFiguresDecoded": 8,
+      "keyboardTableScroll": 40
+    },
+    {
+      "family": "scarlett",
+      "width": 390,
+      "javaScriptEnabled": true,
+      "overflow": 0,
+      "colors": [
+        "rgb(21, 21, 21)",
+        "rgb(55, 55, 55)"
+      ],
+      "linksUnderlined": true,
+      "background": "rgb(255, 255, 255)",
+      "tables": 4,
+      "articleTitle": "Scarlett brand overview",
+      "regularTitle": true,
+      "firstLoad": [
+        {
+          "path": "/scarlett/editions/11/read/scarlett/",
+          "bytes": 28059,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/reader.css",
+          "bytes": 5639,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/design-system/09/assets/type/LibreBodoni-Regular.ttf",
+          "bytes": 144420,
+          "status": 200
+        }
+      ],
+      "firstLoadBytes": 178118,
+      "allFiguresDecoded": 8,
+      "keyboardTableScroll": 40
+    },
+    {
+      "family": "scarlett",
+      "width": 768,
+      "javaScriptEnabled": true,
+      "overflow": 0,
+      "colors": [
+        "rgb(21, 21, 21)",
+        "rgb(55, 55, 55)"
+      ],
+      "linksUnderlined": true,
+      "background": "rgb(255, 255, 255)",
+      "tables": 4,
+      "articleTitle": "Scarlett brand overview",
+      "regularTitle": true,
+      "firstLoad": [
+        {
+          "path": "/scarlett/editions/11/read/scarlett/",
+          "bytes": 28059,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/reader.css",
+          "bytes": 5639,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/design-system/09/assets/type/LibreBodoni-Regular.ttf",
+          "bytes": 144420,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/rodrick-feather-detail.webp",
+          "bytes": 16556,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/scarlett-feather-detail.webp",
+          "bytes": 11552,
+          "status": 200
+        }
+      ],
+      "firstLoadBytes": 206226,
+      "allFiguresDecoded": 8,
+      "keyboardTableScroll": null
+    },
+    {
+      "family": "scarlett",
+      "width": 1280,
+      "javaScriptEnabled": true,
+      "overflow": 0,
+      "colors": [
+        "rgb(21, 21, 21)",
+        "rgb(55, 55, 55)"
+      ],
+      "linksUnderlined": true,
+      "background": "rgb(255, 255, 255)",
+      "tables": 4,
+      "articleTitle": "Scarlett brand overview",
+      "regularTitle": true,
+      "firstLoad": [
+        {
+          "path": "/scarlett/editions/11/read/scarlett/",
+          "bytes": 28059,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/reader.css",
+          "bytes": 5639,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/design-system/09/assets/type/LibreBodoni-Regular.ttf",
+          "bytes": 144420,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/rodrick-feather-detail.webp",
+          "bytes": 16556,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/scarlett-feather-detail.webp",
+          "bytes": 11552,
+          "status": 200
+        }
+      ],
+      "firstLoadBytes": 206226,
+      "allFiguresDecoded": 8,
+      "keyboardTableScroll": null
+    },
+    {
+      "family": "scarlett",
+      "width": 320,
+      "javaScriptEnabled": false,
+      "overflow": 0,
+      "colors": [
+        "rgb(21, 21, 21)",
+        "rgb(55, 55, 55)"
+      ],
+      "linksUnderlined": true,
+      "background": "rgb(255, 255, 255)",
+      "tables": 4,
+      "articleTitle": "Scarlett brand overview",
+      "regularTitle": true,
+      "firstLoad": [
+        {
+          "path": "/scarlett/editions/11/read/scarlett/",
+          "bytes": 28059,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/reader.css",
+          "bytes": 5639,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/rodrick-feather-detail.webp",
+          "bytes": 16556,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/scarlett-feather-detail.webp",
+          "bytes": 11552,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/design-system/09/assets/roster/scarlett-colour.webp",
+          "bytes": 20938,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/design-system/09/assets/roster/rodrick-colour.webp",
+          "bytes": 30482,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/design-system/09/assets/roster/kai-colour.webp",
+          "bytes": 50898,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/design-system/09/assets/roster/scout-colour.webp",
+          "bytes": 14982,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/design-system/09/assets/roster/taylor-colour.webp",
+          "bytes": 17652,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/design-system/09/assets/officers-colour.webp",
+          "bytes": 70314,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/design-system/09/assets/type/LibreBodoni-Regular.ttf",
+          "bytes": 144420,
+          "status": 200
+        }
+      ],
+      "firstLoadBytes": 411492,
+      "allFiguresDecoded": 8,
+      "keyboardTableScroll": 40
+    },
+    {
+      "family": "acr",
+      "width": 320,
+      "javaScriptEnabled": true,
+      "overflow": 0,
+      "colors": [
+        "rgb(20, 77, 100)",
+        "rgb(78, 88, 89)",
+        "rgb(24, 33, 34)"
+      ],
+      "linksUnderlined": true,
+      "background": "rgba(0, 0, 0, 0)",
+      "tables": 5,
+      "articleTitle": "Adversarial Claim Review",
+      "regularTitle": false,
+      "firstLoad": [
+        {
+          "path": "/scarlett/editions/11/read/acr/",
+          "bytes": 24062,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/reader.css",
+          "bytes": 5639,
+          "status": 200
+        }
+      ],
+      "firstLoadBytes": 29701,
+      "allFiguresDecoded": 0,
+      "keyboardTableScroll": 40
+    },
+    {
+      "family": "acr",
+      "width": 390,
+      "javaScriptEnabled": true,
+      "overflow": 0,
+      "colors": [
+        "rgb(20, 77, 100)",
+        "rgb(78, 88, 89)",
+        "rgb(24, 33, 34)"
+      ],
+      "linksUnderlined": true,
+      "background": "rgba(0, 0, 0, 0)",
+      "tables": 5,
+      "articleTitle": "Adversarial Claim Review",
+      "regularTitle": false,
+      "firstLoad": [
+        {
+          "path": "/scarlett/editions/11/read/acr/",
+          "bytes": 24062,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/reader.css",
+          "bytes": 5639,
+          "status": 200
+        }
+      ],
+      "firstLoadBytes": 29701,
+      "allFiguresDecoded": 0,
+      "keyboardTableScroll": 40
+    },
+    {
+      "family": "acr",
+      "width": 768,
+      "javaScriptEnabled": true,
+      "overflow": 0,
+      "colors": [
+        "rgb(20, 77, 100)",
+        "rgb(78, 88, 89)",
+        "rgb(24, 33, 34)"
+      ],
+      "linksUnderlined": true,
+      "background": "rgba(0, 0, 0, 0)",
+      "tables": 5,
+      "articleTitle": "Adversarial Claim Review",
+      "regularTitle": false,
+      "firstLoad": [
+        {
+          "path": "/scarlett/editions/11/read/acr/",
+          "bytes": 24062,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/reader.css",
+          "bytes": 5639,
+          "status": 200
+        }
+      ],
+      "firstLoadBytes": 29701,
+      "allFiguresDecoded": 0,
+      "keyboardTableScroll": null
+    },
+    {
+      "family": "acr",
+      "width": 1280,
+      "javaScriptEnabled": true,
+      "overflow": 0,
+      "colors": [
+        "rgb(20, 77, 100)",
+        "rgb(78, 88, 89)",
+        "rgb(24, 33, 34)"
+      ],
+      "linksUnderlined": true,
+      "background": "rgba(0, 0, 0, 0)",
+      "tables": 5,
+      "articleTitle": "Adversarial Claim Review",
+      "regularTitle": false,
+      "firstLoad": [
+        {
+          "path": "/scarlett/editions/11/read/acr/",
+          "bytes": 24062,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/reader.css",
+          "bytes": 5639,
+          "status": 200
+        }
+      ],
+      "firstLoadBytes": 29701,
+      "allFiguresDecoded": 0,
+      "keyboardTableScroll": null
+    },
+    {
+      "family": "acr",
+      "width": 320,
+      "javaScriptEnabled": false,
+      "overflow": 0,
+      "colors": [
+        "rgb(20, 77, 100)",
+        "rgb(78, 88, 89)",
+        "rgb(24, 33, 34)"
+      ],
+      "linksUnderlined": true,
+      "background": "rgba(0, 0, 0, 0)",
+      "tables": 5,
+      "articleTitle": "Adversarial Claim Review",
+      "regularTitle": false,
+      "firstLoad": [
+        {
+          "path": "/scarlett/editions/11/read/acr/",
+          "bytes": 24062,
+          "status": 200
+        },
+        {
+          "path": "/scarlett/editions/11/read/reader.css",
+          "bytes": 5639,
+          "status": 200
+        }
+      ],
+      "firstLoadBytes": 29701,
+      "allFiguresDecoded": 0,
+      "keyboardTableScroll": 40
+    }
+  ],
+  "reading-local": {
+    "scarlett": {
+      "reader": "https://kirtusj.github.io/scarlett/editions/11/read/scarlett/",
+      "sha256": "118bf4eb3a460d01bca4aee7446d8abb7c75acf671574ff8dd5100faacf9215a",
+      "complete_sections": 9,
+      "headings": 28,
+      "paragraphs": 33,
+      "ordered_table_cells": 44,
+      "tables": 4,
+      "figures": 8,
+      "substantive_link_occurrences": 31,
+      "matched_pdf_page_references": 10,
+      "errors": []
+    },
+    "acr": {
+      "reader": "https://kirtusj.github.io/scarlett/editions/11/read/acr/",
+      "sha256": "a3b46946622c65478efa4b77daebe1537498002ee8dfe3af56159bc5fa529fa9",
+      "complete_sections": 8,
+      "headings": 28,
+      "paragraphs": 30,
+      "ordered_table_cells": 76,
+      "tables": 5,
+      "figures": 0,
+      "substantive_link_occurrences": 28,
+      "matched_pdf_page_references": 9,
+      "errors": []
+    },
+    "passed": true
+  },
+  "layout-local": [
+    {
+      "route": "",
+      "width": 320,
+      "title": "Publication library",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "scarlett/",
+      "width": 320,
+      "title": "Scarlett brand overview",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "acr/",
+      "width": 320,
+      "title": "ACR protocol overview",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "editions/11/",
+      "width": 320,
+      "title": "Edition 11",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "design-system/11/",
+      "width": 320,
+      "title": "Design system",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "editions/11/read/scarlett/",
+      "width": 320,
+      "title": "Scarlett brand overview",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "editions/11/read/acr/",
+      "width": 320,
+      "title": "Adversarial Claim Review",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "design-system/11/templates/",
+      "width": 320,
+      "title": "Publication credits and review commissions",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "records/sc-br-06/",
+      "width": 320,
+      "title": "Scarlett brand overview · 06",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "corrections/",
+      "width": 320,
+      "title": "Corrections",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "",
+      "width": 390,
+      "title": "Publication library",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "scarlett/",
+      "width": 390,
+      "title": "Scarlett brand overview",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "acr/",
+      "width": 390,
+      "title": "ACR protocol overview",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "editions/11/",
+      "width": 390,
+      "title": "Edition 11",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "design-system/11/",
+      "width": 390,
+      "title": "Design system",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "editions/11/read/scarlett/",
+      "width": 390,
+      "title": "Scarlett brand overview",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "editions/11/read/acr/",
+      "width": 390,
+      "title": "Adversarial Claim Review",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "design-system/11/templates/",
+      "width": 390,
+      "title": "Publication credits and review commissions",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "records/sc-br-06/",
+      "width": 390,
+      "title": "Scarlett brand overview · 06",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "corrections/",
+      "width": 390,
+      "title": "Corrections",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "",
+      "width": 1280,
+      "title": "Publication library",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "scarlett/",
+      "width": 1280,
+      "title": "Scarlett brand overview",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "acr/",
+      "width": 1280,
+      "title": "ACR protocol overview",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "editions/11/",
+      "width": 1280,
+      "title": "Edition 11",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "design-system/11/",
+      "width": 1280,
+      "title": "Design system",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "editions/11/read/scarlett/",
+      "width": 1280,
+      "title": "Scarlett brand overview",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "editions/11/read/acr/",
+      "width": 1280,
+      "title": "Adversarial Claim Review",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "design-system/11/templates/",
+      "width": 1280,
+      "title": "Publication credits and review commissions",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "records/sc-br-06/",
+      "width": 1280,
+      "title": "Scarlett brand overview · 06",
+      "over": 0,
+      "incomplete": 0
+    },
+    {
+      "route": "corrections/",
+      "width": 1280,
+      "title": "Corrections",
+      "over": 0,
+      "incomplete": 0
+    }
+  ],
+  "site-local": {
+    "html_pages": 80,
+    "unique_internal_targets": 863,
+    "archived_files_checked": 414
+  },
+  "templates-browser": [
+    {
+      "width": 320,
+      "offline": true,
+      "overflow_px": 0,
+      "keyboard_downloads": [
+        "publication-credit-template.txt",
+        "review-commission-template.txt"
+      ],
+      "remote_requests": 0
+    },
+    {
+      "width": 768,
+      "offline": true,
+      "overflow_px": 0,
+      "keyboard_downloads": [
+        "publication-credit-template.txt",
+        "review-commission-template.txt"
+      ],
+      "remote_requests": 0
+    },
+    {
+      "width": 1280,
+      "offline": true,
+      "overflow_px": 0,
+      "keyboard_downloads": [
+        "publication-credit-template.txt",
+        "review-commission-template.txt"
+      ],
+      "remote_requests": 0
+    }
+  ]
+}

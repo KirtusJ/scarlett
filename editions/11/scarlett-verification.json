@@ -1,0 +1,399 @@
+{
+  "identifier": "SC-BR-11",
+  "issue_record": "https://kirtusj.github.io/scarlett/records/sc-br-11/",
+  "browser_edition": "https://kirtusj.github.io/scarlett/editions/11/read/scarlett/",
+  "browser_sha256": "118bf4eb3a460d01bca4aee7446d8abb7c75acf671574ff8dd5100faacf9215a",
+  "pdfs": {
+    "scarlett": {
+      "sha256": "51cdd3372b1a10d0ce9ebf98ceaf9db7bfe2d001895e997db1af0737e40fa3af",
+      "pages": 10,
+      "errors": [],
+      "p3_body_footer_gap_pt": 238.0,
+      "approved_source": {
+        "checks_by_element": {
+          "H2": 9,
+          "P": 34,
+          "H3": 19,
+          "Caption": 12,
+          "TH": 13,
+          "TD": 31
+        },
+        "data_and_header_cells_preserved": 44,
+        "errors": []
+      },
+      "reading_page_ink": {
+        "pages": [
+          {
+            "p": 2,
+            "glyphs": 1017,
+            "glyph_inks": {
+              "#000000": 1017
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1129,
+            "footer_clearance_pt": 207.25
+          },
+          {
+            "p": 3,
+            "glyphs": 1420,
+            "glyph_inks": {
+              "#000000": 1420
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1559,
+            "footer_clearance_pt": 238.0
+          },
+          {
+            "p": 4,
+            "glyphs": 1411,
+            "glyph_inks": {
+              "#000000": 1411
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 2,
+            "removed_type_operators": 1578,
+            "footer_clearance_pt": 190.75
+          },
+          {
+            "p": 5,
+            "glyphs": 1908,
+            "glyph_inks": {
+              "#000000": 1908
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 2118,
+            "footer_clearance_pt": 41.73
+          },
+          {
+            "p": 6,
+            "glyphs": 1342,
+            "glyph_inks": {
+              "#000000": 1342
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1486,
+            "footer_clearance_pt": 106.0
+          },
+          {
+            "p": 7,
+            "glyphs": 1406,
+            "glyph_inks": {
+              "#000000": 1406
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 5,
+            "removed_type_operators": 1538,
+            "footer_clearance_pt": 38.12
+          },
+          {
+            "p": 8,
+            "glyphs": 1769,
+            "glyph_inks": {
+              "#000000": 1769
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 1,
+            "removed_type_operators": 1937,
+            "footer_clearance_pt": 100.0
+          },
+          {
+            "p": 9,
+            "glyphs": 1334,
+            "glyph_inks": {
+              "#000000": 1334
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1468,
+            "footer_clearance_pt": 195.25
+          },
+          {
+            "p": 10,
+            "glyphs": 1595,
+            "glyph_inks": {
+              "#000000": 1595
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1747,
+            "footer_clearance_pt": 69.25
+          }
+        ],
+        "errors": []
+      },
+      "structure": {
+        "bookmarks": 29,
+        "toc_rows": 9,
+        "named_links": 44,
+        "all_links": 44,
+        "leaf_images_with_alt": 9,
+        "scoped_headers": 13
+      },
+      "plate": {
+        "archival_file": "scarlett-splash.png",
+        "sha256": "9773a76a842053febcc8ca5634dc6eea58465b6c9b70a859f7fd603bcc5fd577",
+        "native_content_identical": true
+      },
+      "illustrations": {
+        "p4": {
+          "images": 2,
+          "all_match_issued_10": true
+        },
+        "p7": {
+          "images": 5,
+          "all_match_issued_10": true
+        },
+        "p8": {
+          "images": 1,
+          "all_match_issued_10": true
+        }
+      },
+      "evidence": {
+        "whole_rows": [
+          "T6",
+          "P1",
+          "P2"
+        ],
+        "clipped_control_omits": "P2",
+        "example_authority_checked": true,
+        "appendix_rows_and_scope_checked": true
+      },
+      "paper": {
+        "identification_with_art_removed": true,
+        "folio_url_ink_after_5mm_clip": 1.0,
+        "wrong_issue_address_rejected": true,
+        "art_invocations_removed": 1
+      },
+      "treatment_body_parity": true
+    },
+    "scarlett-relief": {
+      "sha256": "70ad8851e352b9eae050692cd0606c6da7dceb3af864b16a8a3fc88f6ef76877",
+      "pages": 10,
+      "errors": [],
+      "p3_body_footer_gap_pt": 238.0,
+      "approved_source": {
+        "checks_by_element": {
+          "H2": 9,
+          "P": 34,
+          "H3": 19,
+          "Caption": 12,
+          "TH": 13,
+          "TD": 31
+        },
+        "data_and_header_cells_preserved": 44,
+        "errors": []
+      },
+      "reading_page_ink": {
+        "pages": [
+          {
+            "p": 2,
+            "glyphs": 1021,
+            "glyph_inks": {
+              "#000000": 1021
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1133,
+            "footer_clearance_pt": 207.25
+          },
+          {
+            "p": 3,
+            "glyphs": 1424,
+            "glyph_inks": {
+              "#000000": 1424
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1563,
+            "footer_clearance_pt": 238.0
+          },
+          {
+            "p": 4,
+            "glyphs": 1415,
+            "glyph_inks": {
+              "#000000": 1415
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 2,
+            "removed_type_operators": 1582,
+            "footer_clearance_pt": 190.75
+          },
+          {
+            "p": 5,
+            "glyphs": 1912,
+            "glyph_inks": {
+              "#000000": 1912
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 2122,
+            "footer_clearance_pt": 41.73
+          },
+          {
+            "p": 6,
+            "glyphs": 1346,
+            "glyph_inks": {
+              "#000000": 1346
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1490,
+            "footer_clearance_pt": 106.0
+          },
+          {
+            "p": 7,
+            "glyphs": 1410,
+            "glyph_inks": {
+              "#000000": 1410
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 5,
+            "removed_type_operators": 1542,
+            "footer_clearance_pt": 38.12
+          },
+          {
+            "p": 8,
+            "glyphs": 1773,
+            "glyph_inks": {
+              "#000000": 1773
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 1,
+            "removed_type_operators": 1941,
+            "footer_clearance_pt": 100.0
+          },
+          {
+            "p": 9,
+            "glyphs": 1338,
+            "glyph_inks": {
+              "#000000": 1338
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1472,
+            "footer_clearance_pt": 195.25
+          },
+          {
+            "p": 10,
+            "glyphs": 1599,
+            "glyph_inks": {
+              "#000000": 1599
+            },
+            "solid_nonwhite_pixels_without_glyphs_art": 0,
+            "chromatic_pixels_without_glyphs_art": 0,
+            "paper_corners_white": true,
+            "removed_images": 0,
+            "removed_type_operators": 1751,
+            "footer_clearance_pt": 69.25
+          }
+        ],
+        "errors": []
+      },
+      "structure": {
+        "bookmarks": 29,
+        "toc_rows": 9,
+        "named_links": 44,
+        "all_links": 44,
+        "leaf_images_with_alt": 9,
+        "scoped_headers": 13
+      },
+      "plate": {
+        "archival_file": "scarlett-cover-relief.png",
+        "sha256": "80d61501f3fb82f9af1909ffe2f8cb363663a2ff388e95aa161cc908872eb172",
+        "native_content_identical": true
+      },
+      "illustrations": {
+        "p4": {
+          "images": 2,
+          "all_match_issued_10": true
+        },
+        "p7": {
+          "images": 5,
+          "all_match_issued_10": true
+        },
+        "p8": {
+          "images": 1,
+          "all_match_issued_10": true
+        }
+      },
+      "evidence": {
+        "whole_rows": [
+          "T6",
+          "P1",
+          "P2"
+        ],
+        "clipped_control_omits": "P2",
+        "example_authority_checked": true,
+        "appendix_rows_and_scope_checked": true
+      },
+      "paper": {
+        "identification_with_art_removed": true,
+        "folio_url_ink_after_5mm_clip": 1.0,
+        "wrong_issue_address_rejected": true,
+        "art_invocations_removed": 1,
+        "max_neutral_channel_spread": 0
+      },
+      "treatment_body_parity": true
+    }
+  },
+  "package": [
+    {
+      "path": "scarlett-relief.html",
+      "sha256": "fb05aa1beffc337cf05b77a400b8c55455b7b378b7f479939744b110cf5de4ec",
+      "bytes": 6334250
+    },
+    {
+      "path": "scarlett-relief.pdf",
+      "sha256": "70ad8851e352b9eae050692cd0606c6da7dceb3af864b16a8a3fc88f6ef76877",
+      "bytes": 7595643
+    },
+    {
+      "path": "scarlett.html",
+      "sha256": "9382c7bcdb47476e39616c0ce88d978406a642d75cbe70bd35bdaa1d9dbd260f",
+      "bytes": 21295321
+    },
+    {
+      "path": "scarlett.pdf",
+      "sha256": "51cdd3372b1a10d0ce9ebf98ceaf9db7bfe2d001895e997db1af0737e40fa3af",
+      "bytes": 16189471
+    }
+  ]
+}
