@@ -1,0 +1,293 @@
+{
+  "edition": "10",
+  "issued": "2026-12-03",
+  "method": "ACR Core 1.0. Continuous unary publication review; focused checks on source attribution, issue retrieval, PDF reproduction and logo adaptation.",
+  "reviewer": "Production self-check by Codex using recorded PDF, browser and guest-renderer results.",
+  "baseline": "Edition 09 correctly marked archived issues. None of the 16 archived family records named or linked directly to the current family issue. The existing catalogue erratum was already correctly scoped.",
+  "status_review": {
+    "checked_utc": "2026-12-03T14:58:43.184026+00:00",
+    "origin": "staged",
+    "verified_records": [
+      "sc-br-01",
+      "sc-br-02",
+      "sc-br-03",
+      "sc-br-04",
+      "sc-br-05",
+      "sc-br-06",
+      "sc-br-07",
+      "sc-br-08",
+      "sc-br-09",
+      "sc-br-10",
+      "acr-ov-01",
+      "acr-ov-02",
+      "acr-ov-03",
+      "acr-ov-04",
+      "acr-ov-05",
+      "acr-ov-06",
+      "acr-ov-07",
+      "acr-ov-08",
+      "acr-ov-09",
+      "acr-ov-10"
+    ],
+    "historical_records_with_named_direct_current_link": 18,
+    "historical_records_preserving_previous_issued_copy_links": 18,
+    "sc_br_06_object_distinction": "Catalogue notice, issued-PDF status and notice link identifiable.",
+    "current_families": 2,
+    "verified_first_party_named_records_and_notices": true
+  },
+  "books": {
+    "scarlett": {
+      "sha256": "0e4087e6dc01f4362536d2d89a62d9233f186a28c073fd9ff29bc4c8aa9eb9d4",
+      "pages": 10,
+      "errors": [],
+      "structure": {
+        "bookmarks": 29,
+        "named_links": 46,
+        "actual_links": 46,
+        "leaf_figure_alternatives": 9,
+        "scoped_table_headers": 13,
+        "language": "en"
+      },
+      "profile_logo_reference": {
+        "printed_page": 4,
+        "stated_pixels": [
+          400,
+          400
+        ],
+        "url": "https://kirtusj.github.io/scarlett/design-system/10/identity/",
+        "guidance_and_link": true,
+        "gap_to_footer_pt": 206.5
+      },
+      "appendix": {
+        "new_subheading": "Scope of a publication notice",
+        "withheld_row_control": "P2",
+        "prior_evidence_rows": [
+          "T6",
+          "P1",
+          "P2"
+        ],
+        "printed_notice_and_original_06": true
+      },
+      "officers": {
+        "page": 8,
+        "source_sha256": "e75d39dd8f8072f7b45e61507d83a3f77608d701668f5ff7c454c4be819c4f04",
+        "exact_printed_pixels": true
+      },
+      "cover": {
+        "original_file": "scarlett-splash.png",
+        "original_sha256": "9773a76a842053febcc8ca5634dc6eea58465b6c9b70a859f7fd603bcc5fd577",
+        "exact_native_content": true,
+        "effective_ppi": [
+          300.1,
+          300.02
+        ],
+        "spot": []
+      },
+      "paper": {
+        "paper_issue_visible": true,
+        "paper_family_title_visible": true,
+        "paper_status_visible": true,
+        "paper_date_visible": true,
+        "paper_variant_visible": true,
+        "paper_typed_record_visible": true,
+        "digital_record_link_present": true,
+        "control_wrong_edition_rejected": true,
+        "url_ink_kept_after_5mm_clip": 1.0,
+        "removed_first_page_art_invocations": 1
+      },
+      "treatment_text_parity": true
+    },
+    "scarlett-relief": {
+      "sha256": "e6917a0625a9c551a39c693eeeb2efd880a37d38ac3b4310f8b7d5cc18776a39",
+      "pages": 10,
+      "errors": [],
+      "structure": {
+        "bookmarks": 29,
+        "named_links": 46,
+        "actual_links": 46,
+        "leaf_figure_alternatives": 9,
+        "scoped_table_headers": 13,
+        "language": "en"
+      },
+      "profile_logo_reference": {
+        "printed_page": 4,
+        "stated_pixels": [
+          400,
+          400
+        ],
+        "url": "https://kirtusj.github.io/scarlett/design-system/10/identity/",
+        "guidance_and_link": true,
+        "gap_to_footer_pt": 206.5
+      },
+      "appendix": {
+        "new_subheading": "Scope of a publication notice",
+        "withheld_row_control": "P2",
+        "prior_evidence_rows": [
+          "T6",
+          "P1",
+          "P2"
+        ],
+        "printed_notice_and_original_06": true
+      },
+      "officers": {
+        "page": 8,
+        "source_sha256": "b6c8e0324c381d3e56dc597be04e05e67c97bda763a9d7aa2339c60e0b443871",
+        "exact_printed_pixels": true
+      },
+      "cover": {
+        "original_file": "scarlett-cover-relief.png",
+        "original_sha256": "80d61501f3fb82f9af1909ffe2f8cb363663a2ff388e95aa161cc908872eb172",
+        "exact_native_content": true,
+        "effective_ppi": [
+          300.1,
+          300.02
+        ],
+        "spot": [],
+        "maximum_relief_channel_difference": 0
+      },
+      "paper": {
+        "paper_issue_visible": true,
+        "paper_family_title_visible": true,
+        "paper_status_visible": true,
+        "paper_date_visible": true,
+        "paper_variant_visible": true,
+        "paper_typed_record_visible": true,
+        "digital_record_link_present": true,
+        "control_wrong_edition_rejected": true,
+        "url_ink_kept_after_5mm_clip": 1.0,
+        "removed_first_page_art_invocations": 1
+      },
+      "treatment_text_parity": true
+    },
+    "acr": {
+      "sha256": "2949ebc0c32d5386079f438200bf6082987b388b9291fca272eaa6d11ac67897",
+      "pages": 9,
+      "errors": [],
+      "structure": {
+        "bookmarks": 29,
+        "named_links": 39,
+        "actual_links": 39,
+        "leaf_figure_alternatives": 1,
+        "scoped_table_headers": 19,
+        "language": "en"
+      },
+      "appendix": {
+        "new_subheading": "Applicability to a later proof",
+        "withheld_row_control": "D1",
+        "prior_evidence_rows": [
+          "R1",
+          "R2",
+          "D1"
+        ],
+        "proof_b_findings_not_transferred_to_c": true
+      },
+      "cover": {
+        "original_file": "acr-splash.pdf",
+        "original_sha256": "242bb5be97cc8a16f137d7fbb3c4492a339a879fc4f6deb2881e18c75e35c501",
+        "exact_native_content": true,
+        "effective_ppi": null,
+        "spot": [
+          [
+            "/RodrickRed",
+            0.0
+          ],
+          [
+            "/RodrickRed",
+            1.0
+          ]
+        ]
+      },
+      "paper": {
+        "paper_issue_visible": true,
+        "paper_family_title_visible": true,
+        "paper_status_visible": true,
+        "paper_date_visible": true,
+        "paper_variant_visible": true,
+        "paper_typed_record_visible": true,
+        "digital_record_link_present": true,
+        "control_wrong_edition_rejected": true,
+        "url_ink_kept_after_5mm_clip": 1.0,
+        "removed_first_page_art_invocations": 1
+      },
+      "treatment_text_parity": true
+    },
+    "acr-relief": {
+      "sha256": "60340b066a3374739204cf7bc1799dd748c0cfebec16e22cb1a4264f638700d2",
+      "pages": 9,
+      "errors": [],
+      "structure": {
+        "bookmarks": 29,
+        "named_links": 39,
+        "actual_links": 39,
+        "leaf_figure_alternatives": 1,
+        "scoped_table_headers": 19,
+        "language": "en"
+      },
+      "appendix": {
+        "new_subheading": "Applicability to a later proof",
+        "withheld_row_control": "D1",
+        "prior_evidence_rows": [
+          "R1",
+          "R2",
+          "D1"
+        ],
+        "proof_b_findings_not_transferred_to_c": true
+      },
+      "cover": {
+        "original_file": "acr-cover-relief.png",
+        "original_sha256": "454b488a1981479b764145ebf0288d3309d89186a96d343b3ed2762516507d38",
+        "exact_native_content": true,
+        "effective_ppi": [
+          301.04,
+          301.03
+        ],
+        "spot": [],
+        "maximum_relief_channel_difference": 0
+      },
+      "paper": {
+        "paper_issue_visible": true,
+        "paper_family_title_visible": true,
+        "paper_status_visible": true,
+        "paper_date_visible": true,
+        "paper_variant_visible": true,
+        "paper_typed_record_visible": true,
+        "digital_record_link_present": true,
+        "control_wrong_edition_rejected": true,
+        "url_ink_kept_after_5mm_clip": 1.0,
+        "removed_first_page_art_invocations": 1
+      },
+      "treatment_text_parity": true
+    }
+  },
+  "logo": {
+    "png_sha256": "fb339f45be21544a7b81893ebaae56cf296723bdac6db6aed2e003a4275ac3c4",
+    "record": "https://kirtusj.github.io/scarlett/design-system/10/identity/logo-verification.json"
+  },
+  "sources": [
+    {
+      "source": "https://www.crossref.org/documentation/crossmark/",
+      "application": "A status record can bridge a saved publication and subsequent notices.",
+      "limit": "The library uses local issue records and does not claim Crossmark registration."
+    },
+    {
+      "source": "https://www.w3.org/TR/annotation-model/",
+      "application": "The publication header offers separate dated and latest version links.",
+      "limit": "The W3C specification process does not govern Scarlett or ACR."
+    }
+  ],
+  "remaining": "Physical office-print testing, testing with human readers, and an independent full protocol conformity audit remain open.",
+  "browser": {
+    "tested_page_and_viewport_combinations": 27,
+    "widths_px": [
+      320,
+      390,
+      1280
+    ],
+    "checks": "Decoded images, keyboard skip navigation, horizontal fit, native PNG dimensions and explicit download links."
+  },
+  "portal": {
+    "html_pages": 70,
+    "unique_internal_targets": 693,
+    "archived_versioned_files_matched_to_09_public_readback": 394
+  }
+}
