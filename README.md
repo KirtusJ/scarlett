@@ -2,11 +2,23 @@
 
 [![Scarlett in profile, with a blue cheek and green feathers curving from her nape to her shoulder](branding/scarlett-colour.png)](https://kirtusj.github.io/scarlett/scarlett/)
 
-Scarlett publishes proceedings and reports for the Debate Club and Scarlett OS. The brand overview shows how an editor credits contributors, traces a disputed caption to its source and records a correction so someone holding a printed page can find it.
+Scarlett publishes proceedings and reports for the Debate Club and Scarlett OS. The Core overview shows how an editor credits contributors, traces a disputed caption to its source and records a correction so someone holding a printed page can find it.
 
-## Reading the published overview
+## Scarlett Core and specialist publications
 
-[Read the overview online](https://kirtusj.github.io/scarlett/publications/scarlett/) · [Colour PDF](https://kirtusj.github.io/scarlett/publications/scarlett/colour.pdf) · [Bas-relief PDF](https://kirtusj.github.io/scarlett/publications/scarlett/bas-relief.pdf)
+The Core specification governs publication identity, credit, sources and corrections. Each specialist overview follows a worked editorial case. Its companion sets the evidence and acceptance criteria for that subject. The online library provides the PDF and source for each document. [Complete document library](https://kirtusj.github.io/scarlett/publications/documents/)
+
+| Scarlett module | Overview | Specification | Requirement source |
+| --- | --- | --- | --- |
+| Core | [Read the Core overview](https://kirtusj.github.io/scarlett/publications/scarlett/) | [Read the Core specification](https://kirtusj.github.io/scarlett/publications/scarlett/modules/core/specification/) | [Markdown](publications/scarlett/modules/core/specification/source.md) |
+| Science | [Read the Science overview](https://kirtusj.github.io/scarlett/publications/scarlett/modules/science/overview/) | [Read the Science specification](https://kirtusj.github.io/scarlett/publications/scarlett/modules/science/specification/) | [Markdown](publications/scarlett/modules/science/specification/source.md) |
+| Mathematics | [Read the Mathematics overview](https://kirtusj.github.io/scarlett/publications/scarlett/modules/mathematics/overview/) | [Read the Mathematics specification](https://kirtusj.github.io/scarlett/publications/scarlett/modules/mathematics/specification/) | [Markdown](publications/scarlett/modules/mathematics/specification/source.md) |
+| Engineering | [Read the Engineering overview](https://kirtusj.github.io/scarlett/publications/scarlett/modules/engineering/overview/) | [Read the Engineering specification](https://kirtusj.github.io/scarlett/publications/scarlett/modules/engineering/specification/) | [Markdown](publications/scarlett/modules/engineering/specification/source.md) |
+| Statistics | [Read the Statistics overview](https://kirtusj.github.io/scarlett/publications/scarlett/modules/statistics/overview/) | [Read the Statistics specification](https://kirtusj.github.io/scarlett/publications/scarlett/modules/statistics/specification/) | [Markdown](publications/scarlett/modules/statistics/specification/source.md) |
+| Quality Assurance | [Read the Quality Assurance overview](https://kirtusj.github.io/scarlett/publications/scarlett/modules/quality-assurance/overview/) | [Read the Quality Assurance specification](https://kirtusj.github.io/scarlett/publications/scarlett/modules/quality-assurance/specification/) | [Markdown](publications/scarlett/modules/quality-assurance/specification/source.md) |
+| Cryptography | [Read the Cryptography overview](https://kirtusj.github.io/scarlett/publications/scarlett/modules/cryptography/overview/) | [Read the Cryptography specification](https://kirtusj.github.io/scarlett/publications/scarlett/modules/cryptography/specification/) | [Markdown](publications/scarlett/modules/cryptography/specification/source.md) |
+
+[Colour overview PDF](https://kirtusj.github.io/scarlett/publications/scarlett/colour.pdf) · [Bas-relief overview PDF](https://kirtusj.github.io/scarlett/publications/scarlett/bas-relief.pdf)
 
 ## Officers, members and the Scarlett modules
 

@@ -1,18 +1,18 @@
 {
-  "publication": "Scarlett brand overview",
+  "publication": "Scarlett Core overview",
   "published": "2026-12-03",
   "files": [
     {
       "path": "colour.pdf",
       "treatment": "Colour",
-      "bytes": 16232900,
-      "sha256": "d56d9cdd03fe1e0ff99b57040f8e50e39df4ab8d7519a23be1e304caebb97f8a"
+      "bytes": 16243256,
+      "sha256": "00dfceb21635bcef4c2f324663a2184b1b2ff31b8fc1da07fce8de1930154b66"
     },
     {
       "path": "bas-relief.pdf",
       "treatment": "Bas-relief",
-      "bytes": 7639398,
-      "sha256": "60b866d7df89c547109123d6efcd98ff56aa862d3b3a48c78e1288bca6b6f6dd"
+      "bytes": 7649759,
+      "sha256": "29beb72efbc0507734c60a8346583227e0e2471d0eeb779e8cfe901eaf7429bc"
     }
   ]
 }
