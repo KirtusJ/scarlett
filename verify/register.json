@@ -803,8 +803,8 @@
       "issue": "ACR",
       "family": "ACR",
       "treatment": "Red and white",
-      "bytes": 258234,
-      "sha256": "58aa2345d4e3dd98c970b81d23e69f8298bb4b242b83023542a14c0a8a65f943",
+      "bytes": 259675,
+      "sha256": "237871328031ad26d8888c6be1098f77518b8e8f374d234487b61251a933ab2c",
       "pdf": "/scarlett/publications/acr/red-and-white.pdf",
       "record": "/scarlett/records/acr/",
       "current": true,
@@ -814,8 +814,8 @@
       "issue": "ACR",
       "family": "ACR",
       "treatment": "Bas-relief",
-      "bytes": 378620,
-      "sha256": "633aabe9cd8cfc4b3b181dbfac826eaa6a5e93d5840425181ef6b3c410a53970",
+      "bytes": 380066,
+      "sha256": "afbd546b0342be6bce041faa2d443b183e980e9b12edcbbed20d631504e01a84",
       "pdf": "/scarlett/publications/acr/bas-relief.pdf",
       "record": "/scarlett/records/acr/",
       "current": true,
@@ -1012,6 +1012,30 @@
       "current": false,
       "productVersion": "v1.0.0",
       "sourceCommit": "c93a955882baa8d302c1024dd8547de5cc653875"
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 258234,
+      "sha256": "58aa2345d4e3dd98c970b81d23e69f8298bb4b242b83023542a14c0a8a65f943",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/7386b9747ec95da5916441d0c91f0426df97ad4d/publications/acr/red-and-white.pdf",
+      "record": "/scarlett/records/deposit/58aa2345d4e3dd98c970b81d23e69f8298bb4b242b83023542a14c0a8a65f943/",
+      "current": false,
+      "productVersion": "v1.0.0",
+      "sourceCommit": "7386b9747ec95da5916441d0c91f0426df97ad4d"
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 378620,
+      "sha256": "633aabe9cd8cfc4b3b181dbfac826eaa6a5e93d5840425181ef6b3c410a53970",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/7386b9747ec95da5916441d0c91f0426df97ad4d/publications/acr/bas-relief.pdf",
+      "record": "/scarlett/records/deposit/633aabe9cd8cfc4b3b181dbfac826eaa6a5e93d5840425181ef6b3c410a53970/",
+      "current": false,
+      "productVersion": "v1.0.0",
+      "sourceCommit": "7386b9747ec95da5916441d0c91f0426df97ad4d"
     }
   ],
   "companionRegister": "paired",
@@ -1244,8 +1268,8 @@
       "title": "Scarlett Science overview",
       "treatment": "Colour",
       "current": true,
-      "bytes": 2198586,
-      "sha256": "68d8ee4991ae2297edd212a4a14ece50a6d0b8007553fbe1763e3f999ad8d4b5",
+      "bytes": 2198356,
+      "sha256": "341c3eca8b142cbf528d87d30bac06327308aaa72f77ff72c3bd5b7b2b561fc1",
       "record": "/scarlett/publications/scarlett/modules/science/overview/",
       "document": "/scarlett/publications/scarlett/modules/science/overview/",
       "pdf": "/scarlett/publications/scarlett/modules/science/overview/colour.pdf",
@@ -1255,8 +1279,8 @@
       "title": "Scarlett Science overview",
       "treatment": "Bas-relief",
       "current": true,
-      "bytes": 1376834,
-      "sha256": "ddfd3940acf7af216534060c5d02860dc367cfddd7fb4f816f55e1d2c5aecc06",
+      "bytes": 1376604,
+      "sha256": "3d7fc646ea6a80b74392a036d966398c04046e26ae7c05180c80c471e2391a26",
       "record": "/scarlett/publications/scarlett/modules/science/overview/",
       "document": "/scarlett/publications/scarlett/modules/science/overview/",
       "pdf": "/scarlett/publications/scarlett/modules/science/overview/bas-relief.pdf",
@@ -1269,8 +1293,8 @@
       "title": "Scarlett Science specification",
       "treatment": "Colour",
       "current": true,
-      "bytes": 2314984,
-      "sha256": "7d8b3e9dbc42afc60a701cd7eaa3b3d66de019331b792f29b7b0ba5be400e517",
+      "bytes": 2314721,
+      "sha256": "fb23fe2674b675a62fb1272458f71822d1b68e249a4cd63afd0b39a28e017220",
       "record": "/scarlett/publications/scarlett/modules/science/specification/",
       "document": "/scarlett/publications/scarlett/modules/science/specification/",
       "pdf": "/scarlett/publications/scarlett/modules/science/specification/colour.pdf",
@@ -1280,8 +1304,8 @@
       "title": "Scarlett Science specification",
       "treatment": "Bas-relief",
       "current": true,
-      "bytes": 1492871,
-      "sha256": "19e5390f7f4be5055266cd789d694637a5171736715dd5ded1422f487c544887",
+      "bytes": 1492608,
+      "sha256": "135747037ce25a4f15e20985ec29d4f58af483667fe9e7f45c0f3f08c8d9810e",
       "record": "/scarlett/publications/scarlett/modules/science/specification/",
       "document": "/scarlett/publications/scarlett/modules/science/specification/",
       "pdf": "/scarlett/publications/scarlett/modules/science/specification/bas-relief.pdf",
@@ -1294,8 +1318,8 @@
       "title": "Scarlett Mathematics overview",
       "treatment": "Colour",
       "current": true,
-      "bytes": 2622874,
-      "sha256": "0943ccd4121adf605715227be1856b8545118883a42f6b400e8565fcf2eef201",
+      "bytes": 2622651,
+      "sha256": "d1f67b17057d29b030909a6447a1a84422ad57790ba0a1e6e06a497fcc51536e",
       "record": "/scarlett/publications/scarlett/modules/mathematics/overview/",
       "document": "/scarlett/publications/scarlett/modules/mathematics/overview/",
       "pdf": "/scarlett/publications/scarlett/modules/mathematics/overview/colour.pdf",
@@ -1305,8 +1329,8 @@
       "title": "Scarlett Mathematics overview",
       "treatment": "Bas-relief",
       "current": true,
-      "bytes": 1458506,
-      "sha256": "bcb66c5c65bb70ff0a9ea36d804bc3e7d761c174f7b064fd0d79881187aeaa1b",
+      "bytes": 1458283,
+      "sha256": "30c770cd07ce926ec3a0fa9b4cfc8ef4a8bf9ae5a25d53fa3f69836983d01069",
       "record": "/scarlett/publications/scarlett/modules/mathematics/overview/",
       "document": "/scarlett/publications/scarlett/modules/mathematics/overview/",
       "pdf": "/scarlett/publications/scarlett/modules/mathematics/overview/bas-relief.pdf",
@@ -1319,8 +1343,8 @@
       "title": "Scarlett Mathematics specification",
       "treatment": "Colour",
       "current": true,
-      "bytes": 2662349,
-      "sha256": "e23bcb2acd2fa07abe56632161b4e7854cd13d0ad974f6654cfef28c6e639161",
+      "bytes": 2662112,
+      "sha256": "6be2cdfc3fb1abe45af6e7eb5e34f78cc68bb8f88c4888fd38408a89947a3434",
       "record": "/scarlett/publications/scarlett/modules/mathematics/specification/",
       "document": "/scarlett/publications/scarlett/modules/mathematics/specification/",
       "pdf": "/scarlett/publications/scarlett/modules/mathematics/specification/colour.pdf",
@@ -1330,8 +1354,8 @@
       "title": "Scarlett Mathematics specification",
       "treatment": "Bas-relief",
       "current": true,
-      "bytes": 1497602,
-      "sha256": "ca7164bbcd3fc26e1c84d03521749a717ab570a45372092bf346d26ea6f9fa5f",
+      "bytes": 1497365,
+      "sha256": "15723d67d6f49a7124af8782624eab1cd5f7142beb9b6b5d56bbc61cb8e02c5c",
       "record": "/scarlett/publications/scarlett/modules/mathematics/specification/",
       "document": "/scarlett/publications/scarlett/modules/mathematics/specification/",
       "pdf": "/scarlett/publications/scarlett/modules/mathematics/specification/bas-relief.pdf",
@@ -1344,8 +1368,8 @@
       "title": "Scarlett Engineering overview",
       "treatment": "Colour",
       "current": true,
-      "bytes": 2250446,
-      "sha256": "46f34854a5ef413ba52a42d62d9fe836f8f92f3ccde11d8e9fc3c30f5c8d546e",
+      "bytes": 2250195,
+      "sha256": "b9d1fdd23c4233a9320cbb92b7fbb75ee988824c758827b1e8daaac5298b070e",
       "record": "/scarlett/publications/scarlett/modules/engineering/overview/",
       "document": "/scarlett/publications/scarlett/modules/engineering/overview/",
       "pdf": "/scarlett/publications/scarlett/modules/engineering/overview/colour.pdf",
@@ -1355,8 +1379,8 @@
       "title": "Scarlett Engineering overview",
       "treatment": "Bas-relief",
       "current": true,
-      "bytes": 1318117,
-      "sha256": "f46b0a651b30baa0f095bbf0c5037bfad3ae9e975d711c7038fbffcd6c3e3fea",
+      "bytes": 1317866,
+      "sha256": "590354f96ea23aae0ac465ff282c79214c2e1ba9173587101eba8028eeeb4e98",
       "record": "/scarlett/publications/scarlett/modules/engineering/overview/",
       "document": "/scarlett/publications/scarlett/modules/engineering/overview/",
       "pdf": "/scarlett/publications/scarlett/modules/engineering/overview/bas-relief.pdf",
@@ -1369,8 +1393,8 @@
       "title": "Scarlett Engineering specification",
       "treatment": "Colour",
       "current": true,
-      "bytes": 2251706,
-      "sha256": "8a93b4ff6d54431ec4bda6cc51a2c7b914b2d00baf3c9bc13b3a1f1e28d3fa39",
+      "bytes": 2251454,
+      "sha256": "7e74ac9542ee2b219b654b7e0d1b4af60b27d1597a5e1616af0e0a1bdadc1a9a",
       "record": "/scarlett/publications/scarlett/modules/engineering/specification/",
       "document": "/scarlett/publications/scarlett/modules/engineering/specification/",
       "pdf": "/scarlett/publications/scarlett/modules/engineering/specification/colour.pdf",
@@ -1380,8 +1404,8 @@
       "title": "Scarlett Engineering specification",
       "treatment": "Bas-relief",
       "current": true,
-      "bytes": 1318957,
-      "sha256": "41f095618b8fbcc0724b3ef09077a9cd541ae2ada658453d37b4a5ff07c37f21",
+      "bytes": 1318705,
+      "sha256": "b38532a6cd28ef73ed6ff2b5cc02c23a0b1402e256707dec4482569b1d5acf2c",
       "record": "/scarlett/publications/scarlett/modules/engineering/specification/",
       "document": "/scarlett/publications/scarlett/modules/engineering/specification/",
       "pdf": "/scarlett/publications/scarlett/modules/engineering/specification/bas-relief.pdf",
@@ -1394,8 +1418,8 @@
       "title": "Scarlett Statistics overview",
       "treatment": "Colour",
       "current": true,
-      "bytes": 2429347,
-      "sha256": "17e18146e58643b1afda1fa5182f245559c2cfe51005bce9cb4d2ef8d388925d",
+      "bytes": 2429116,
+      "sha256": "8fd6025d3c1b3a6573cf42149936e66e366d2d8abc8a0db3467f82b7bfb91387",
       "record": "/scarlett/publications/scarlett/modules/statistics/overview/",
       "document": "/scarlett/publications/scarlett/modules/statistics/overview/",
       "pdf": "/scarlett/publications/scarlett/modules/statistics/overview/colour.pdf",
@@ -1405,8 +1429,8 @@
       "title": "Scarlett Statistics overview",
       "treatment": "Bas-relief",
       "current": true,
-      "bytes": 1758175,
-      "sha256": "d0527a4ea483e93bb4183be67573a1c9f1dbce94205aefedfbf0ba5d5fbfba1d",
+      "bytes": 1757944,
+      "sha256": "36a186249f42c9bee262b2404d8f8a9574f2887309501c99cbf904a7744cb3a7",
       "record": "/scarlett/publications/scarlett/modules/statistics/overview/",
       "document": "/scarlett/publications/scarlett/modules/statistics/overview/",
       "pdf": "/scarlett/publications/scarlett/modules/statistics/overview/bas-relief.pdf",
@@ -1419,8 +1443,8 @@
       "title": "Scarlett Statistics specification",
       "treatment": "Colour",
       "current": true,
-      "bytes": 2496731,
-      "sha256": "2874220c784959d3f39fc8db22e86bf05e3d0a988710f5cae4190db6c82cfc3a",
+      "bytes": 2496488,
+      "sha256": "f46bc964388b086023f31765da97c8d384ff8e08f877883b226531dd68be8123",
       "record": "/scarlett/publications/scarlett/modules/statistics/specification/",
       "document": "/scarlett/publications/scarlett/modules/statistics/specification/",
       "pdf": "/scarlett/publications/scarlett/modules/statistics/specification/colour.pdf",
@@ -1430,8 +1454,8 @@
       "title": "Scarlett Statistics specification",
       "treatment": "Bas-relief",
       "current": true,
-      "bytes": 1825202,
-      "sha256": "112af7103ee9ea3da548c3370d6585b17f6ed12aad7dc6ad94106f7d34305a65",
+      "bytes": 1824959,
+      "sha256": "7866ec9d30ce332c318d7d229be8499882c4346dfbba706948427a4652b3a7b5",
       "record": "/scarlett/publications/scarlett/modules/statistics/specification/",
       "document": "/scarlett/publications/scarlett/modules/statistics/specification/",
       "pdf": "/scarlett/publications/scarlett/modules/statistics/specification/bas-relief.pdf",
@@ -1444,8 +1468,8 @@
       "title": "Scarlett Quality Assurance overview",
       "treatment": "Colour",
       "current": true,
-      "bytes": 1398220,
-      "sha256": "5291ef16ff49c59964c8d1ceb4c46dec7ea44ec55d5f26cf31dfb59c1dbf3bba",
+      "bytes": 1397996,
+      "sha256": "b05fa464bdbfd37439a34489ce058ba197724c7ca2f305d80781d3af2ddffd45",
       "record": "/scarlett/publications/scarlett/modules/quality-assurance/overview/",
       "document": "/scarlett/publications/scarlett/modules/quality-assurance/overview/",
       "pdf": "/scarlett/publications/scarlett/modules/quality-assurance/overview/colour.pdf",
@@ -1455,8 +1479,8 @@
       "title": "Scarlett Quality Assurance overview",
       "treatment": "Bas-relief",
       "current": true,
-      "bytes": 1139154,
-      "sha256": "f0000163cc148ddc6b65bebe4cee1c8c4f0bfdc2a65108c2d238cab8a9222a27",
+      "bytes": 1138930,
+      "sha256": "bd64ce86ea345b2885366cc80f9983f632f7591cfc35ff196a01f27df5524cf9",
       "record": "/scarlett/publications/scarlett/modules/quality-assurance/overview/",
       "document": "/scarlett/publications/scarlett/modules/quality-assurance/overview/",
       "pdf": "/scarlett/publications/scarlett/modules/quality-assurance/overview/bas-relief.pdf",
@@ -1469,8 +1493,8 @@
       "title": "Scarlett Quality Assurance specification",
       "treatment": "Colour",
       "current": true,
-      "bytes": 1455029,
-      "sha256": "081813392e61b4b068544195ee0cf14984ba61fb1deebd6b4776da157bd16e44",
+      "bytes": 1454793,
+      "sha256": "455c6869bd972331ae9f388b4a0da12679ea558b1c2ebde585c2e24961520100",
       "record": "/scarlett/publications/scarlett/modules/quality-assurance/specification/",
       "document": "/scarlett/publications/scarlett/modules/quality-assurance/specification/",
       "pdf": "/scarlett/publications/scarlett/modules/quality-assurance/specification/colour.pdf",
@@ -1480,8 +1504,8 @@
       "title": "Scarlett Quality Assurance specification",
       "treatment": "Bas-relief",
       "current": true,
-      "bytes": 1195630,
-      "sha256": "7b14be66053a483717e524243819171beadfb5528a5048073777fa54672af3ab",
+      "bytes": 1195394,
+      "sha256": "389f8359328270f796c74d355712f21409267546deac4920660f26de775e346a",
       "record": "/scarlett/publications/scarlett/modules/quality-assurance/specification/",
       "document": "/scarlett/publications/scarlett/modules/quality-assurance/specification/",
       "pdf": "/scarlett/publications/scarlett/modules/quality-assurance/specification/bas-relief.pdf",
@@ -1494,8 +1518,8 @@
       "title": "Scarlett Cryptography overview",
       "treatment": "Colour",
       "current": true,
-      "bytes": 1803339,
-      "sha256": "fc39b8722ceaf015e8ac52f55752fcd968da6cdd4fd049ca658c6b78b2b356fe",
+      "bytes": 1803108,
+      "sha256": "820805d860ba92522be63af64e785c11b6fea480abef93b0ee71ce4981a49c94",
       "record": "/scarlett/publications/scarlett/modules/cryptography/overview/",
       "document": "/scarlett/publications/scarlett/modules/cryptography/overview/",
       "pdf": "/scarlett/publications/scarlett/modules/cryptography/overview/colour.pdf",
@@ -1505,8 +1529,8 @@
       "title": "Scarlett Cryptography overview",
       "treatment": "Bas-relief",
       "current": true,
-      "bytes": 1130062,
-      "sha256": "2885c25c9c43b966cd332a65648dcb2e27228c3eb34e83ee06f009a934d48066",
+      "bytes": 1129831,
+      "sha256": "54956bd36aae253ad7c0351957e65e9de6d20ea8bf1f899a996cfc8c64c4d696",
       "record": "/scarlett/publications/scarlett/modules/cryptography/overview/",
       "document": "/scarlett/publications/scarlett/modules/cryptography/overview/",
       "pdf": "/scarlett/publications/scarlett/modules/cryptography/overview/bas-relief.pdf",
@@ -1519,8 +1543,8 @@
       "title": "Scarlett Cryptography specification",
       "treatment": "Colour",
       "current": true,
-      "bytes": 1874306,
-      "sha256": "4cea481296bff0134b30f68c1a2db8063003cc82cf01bad0e2c1a8a8f232813e",
+      "bytes": 1874063,
+      "sha256": "0de2686daa81d2d15ad7ba8febf46398a5366b9e3a53f61946637f1ed7759760",
       "record": "/scarlett/publications/scarlett/modules/cryptography/specification/",
       "document": "/scarlett/publications/scarlett/modules/cryptography/specification/",
       "pdf": "/scarlett/publications/scarlett/modules/cryptography/specification/colour.pdf",
@@ -1530,8 +1554,8 @@
       "title": "Scarlett Cryptography specification",
       "treatment": "Bas-relief",
       "current": true,
-      "bytes": 1200709,
-      "sha256": "44fa8459101dec75f3319cd9d0665b17abd3a4012465066832040faff541470f",
+      "bytes": 1200466,
+      "sha256": "baaccda4fd73a00cec7256d6a91b59670bbc49a45bc01a206b645c61f51e47d4",
       "record": "/scarlett/publications/scarlett/modules/cryptography/specification/",
       "document": "/scarlett/publications/scarlett/modules/cryptography/specification/",
       "pdf": "/scarlett/publications/scarlett/modules/cryptography/specification/bas-relief.pdf",
@@ -1544,8 +1568,8 @@
       "title": "ACR Protocol v1.0.0 implementation specification",
       "treatment": "Red and white",
       "current": true,
-      "bytes": 458354,
-      "sha256": "dd7df109802913a67492ba2105c06d379669cbee239540215550a08ddabbb27b",
+      "bytes": 458383,
+      "sha256": "78259e425e6cf152b4be962636ebd5992f19ed7490490261feb89f53b9b3e79c",
       "record": "/scarlett/publications/acr/specification/",
       "document": "/scarlett/publications/acr/specification/",
       "pdf": "/scarlett/publications/acr/specification/red-and-white.pdf",
@@ -1555,8 +1579,8 @@
       "title": "ACR Protocol v1.0.0 implementation specification",
       "treatment": "Bas-relief",
       "current": true,
-      "bytes": 493160,
-      "sha256": "4aca0d9183d2e13353ec454b19ad3220b2280b60d701e4b62f8c8116d37bcb24",
+      "bytes": 493189,
+      "sha256": "9be78b6a3bb4185f6e5ccb3a09b12ee29ac4e796d42970283e86c83b0c62b289",
       "record": "/scarlett/publications/acr/specification/",
       "document": "/scarlett/publications/acr/specification/",
       "pdf": "/scarlett/publications/acr/specification/bas-relief.pdf",
@@ -2992,6 +3016,370 @@
       "sourceCommit": "362e8d51e329515c8aa204e8c052df55f8f25418",
       "source": "https://github.com/KirtusJ/acr-protocol/blob/362e8d51e329515c8aa204e8c052df55f8f25418/publications/acr/specification/source.md",
       "sourceSha256": "587a526f0b0fd0bc6664eda27e06f31ae20093ec01d6968a14d62040f8dd82b5"
+    },
+    {
+      "title": "Scarlett Science overview",
+      "treatment": "Colour",
+      "current": false,
+      "bytes": 2198586,
+      "sha256": "68d8ee4991ae2297edd212a4a14ece50a6d0b8007553fbe1763e3f999ad8d4b5",
+      "record": "/scarlett/records/deposit/68d8ee4991ae2297edd212a4a14ece50a6d0b8007553fbe1763e3f999ad8d4b5/",
+      "document": "/scarlett/publications/scarlett/modules/science/overview/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/science/overview/colour.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/science/overview/source.md",
+      "sourceSha256": "50e18f66483a39cf27a613f238c1b5ecc9f3312ad30031adc2e62654e61f427e"
+    },
+    {
+      "title": "Scarlett Science overview",
+      "treatment": "Bas-relief",
+      "current": false,
+      "bytes": 1376834,
+      "sha256": "ddfd3940acf7af216534060c5d02860dc367cfddd7fb4f816f55e1d2c5aecc06",
+      "record": "/scarlett/records/deposit/ddfd3940acf7af216534060c5d02860dc367cfddd7fb4f816f55e1d2c5aecc06/",
+      "document": "/scarlett/publications/scarlett/modules/science/overview/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/science/overview/bas-relief.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/science/overview/source.md",
+      "sourceSha256": "50e18f66483a39cf27a613f238c1b5ecc9f3312ad30031adc2e62654e61f427e"
+    },
+    {
+      "title": "Scarlett Science specification",
+      "treatment": "Colour",
+      "current": false,
+      "bytes": 2314984,
+      "sha256": "7d8b3e9dbc42afc60a701cd7eaa3b3d66de019331b792f29b7b0ba5be400e517",
+      "record": "/scarlett/records/deposit/7d8b3e9dbc42afc60a701cd7eaa3b3d66de019331b792f29b7b0ba5be400e517/",
+      "document": "/scarlett/publications/scarlett/modules/science/specification/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/science/specification/colour.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/science/specification/source.md",
+      "sourceSha256": "562ecf7cb1abb4f0a92158a245d1458f4b12c69dba9272854ef800b4561366ec"
+    },
+    {
+      "title": "Scarlett Science specification",
+      "treatment": "Bas-relief",
+      "current": false,
+      "bytes": 1492871,
+      "sha256": "19e5390f7f4be5055266cd789d694637a5171736715dd5ded1422f487c544887",
+      "record": "/scarlett/records/deposit/19e5390f7f4be5055266cd789d694637a5171736715dd5ded1422f487c544887/",
+      "document": "/scarlett/publications/scarlett/modules/science/specification/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/science/specification/bas-relief.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/science/specification/source.md",
+      "sourceSha256": "562ecf7cb1abb4f0a92158a245d1458f4b12c69dba9272854ef800b4561366ec"
+    },
+    {
+      "title": "Scarlett Mathematics overview",
+      "treatment": "Colour",
+      "current": false,
+      "bytes": 2622874,
+      "sha256": "0943ccd4121adf605715227be1856b8545118883a42f6b400e8565fcf2eef201",
+      "record": "/scarlett/records/deposit/0943ccd4121adf605715227be1856b8545118883a42f6b400e8565fcf2eef201/",
+      "document": "/scarlett/publications/scarlett/modules/mathematics/overview/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/mathematics/overview/colour.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/mathematics/overview/source.md",
+      "sourceSha256": "ff51442ce1e5fcc755c1290ca782c24a0f9cbbf29942925278dc3aa680acefe9"
+    },
+    {
+      "title": "Scarlett Mathematics overview",
+      "treatment": "Bas-relief",
+      "current": false,
+      "bytes": 1458506,
+      "sha256": "bcb66c5c65bb70ff0a9ea36d804bc3e7d761c174f7b064fd0d79881187aeaa1b",
+      "record": "/scarlett/records/deposit/bcb66c5c65bb70ff0a9ea36d804bc3e7d761c174f7b064fd0d79881187aeaa1b/",
+      "document": "/scarlett/publications/scarlett/modules/mathematics/overview/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/mathematics/overview/bas-relief.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/mathematics/overview/source.md",
+      "sourceSha256": "ff51442ce1e5fcc755c1290ca782c24a0f9cbbf29942925278dc3aa680acefe9"
+    },
+    {
+      "title": "Scarlett Mathematics specification",
+      "treatment": "Colour",
+      "current": false,
+      "bytes": 2662349,
+      "sha256": "e23bcb2acd2fa07abe56632161b4e7854cd13d0ad974f6654cfef28c6e639161",
+      "record": "/scarlett/records/deposit/e23bcb2acd2fa07abe56632161b4e7854cd13d0ad974f6654cfef28c6e639161/",
+      "document": "/scarlett/publications/scarlett/modules/mathematics/specification/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/mathematics/specification/colour.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/mathematics/specification/source.md",
+      "sourceSha256": "60cd78acf09d94f42ee6fdf53687d1bc49c6fe614f0faab59b0ea08619025712"
+    },
+    {
+      "title": "Scarlett Mathematics specification",
+      "treatment": "Bas-relief",
+      "current": false,
+      "bytes": 1497602,
+      "sha256": "ca7164bbcd3fc26e1c84d03521749a717ab570a45372092bf346d26ea6f9fa5f",
+      "record": "/scarlett/records/deposit/ca7164bbcd3fc26e1c84d03521749a717ab570a45372092bf346d26ea6f9fa5f/",
+      "document": "/scarlett/publications/scarlett/modules/mathematics/specification/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/mathematics/specification/bas-relief.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/mathematics/specification/source.md",
+      "sourceSha256": "60cd78acf09d94f42ee6fdf53687d1bc49c6fe614f0faab59b0ea08619025712"
+    },
+    {
+      "title": "Scarlett Engineering overview",
+      "treatment": "Colour",
+      "current": false,
+      "bytes": 2250446,
+      "sha256": "46f34854a5ef413ba52a42d62d9fe836f8f92f3ccde11d8e9fc3c30f5c8d546e",
+      "record": "/scarlett/records/deposit/46f34854a5ef413ba52a42d62d9fe836f8f92f3ccde11d8e9fc3c30f5c8d546e/",
+      "document": "/scarlett/publications/scarlett/modules/engineering/overview/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/engineering/overview/colour.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/engineering/overview/source.md",
+      "sourceSha256": "1acdb35de4dec0dde382b2198e683cf07ed12b214d5ccddbbbf75a93d426cca7"
+    },
+    {
+      "title": "Scarlett Engineering overview",
+      "treatment": "Bas-relief",
+      "current": false,
+      "bytes": 1318117,
+      "sha256": "f46b0a651b30baa0f095bbf0c5037bfad3ae9e975d711c7038fbffcd6c3e3fea",
+      "record": "/scarlett/records/deposit/f46b0a651b30baa0f095bbf0c5037bfad3ae9e975d711c7038fbffcd6c3e3fea/",
+      "document": "/scarlett/publications/scarlett/modules/engineering/overview/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/engineering/overview/bas-relief.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/engineering/overview/source.md",
+      "sourceSha256": "1acdb35de4dec0dde382b2198e683cf07ed12b214d5ccddbbbf75a93d426cca7"
+    },
+    {
+      "title": "Scarlett Engineering specification",
+      "treatment": "Colour",
+      "current": false,
+      "bytes": 2251706,
+      "sha256": "8a93b4ff6d54431ec4bda6cc51a2c7b914b2d00baf3c9bc13b3a1f1e28d3fa39",
+      "record": "/scarlett/records/deposit/8a93b4ff6d54431ec4bda6cc51a2c7b914b2d00baf3c9bc13b3a1f1e28d3fa39/",
+      "document": "/scarlett/publications/scarlett/modules/engineering/specification/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/engineering/specification/colour.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/engineering/specification/source.md",
+      "sourceSha256": "0b58326ed2e6a864e003cbbd5b8c2bc0b714d900d0905ad3cfad3965dfdb07a8"
+    },
+    {
+      "title": "Scarlett Engineering specification",
+      "treatment": "Bas-relief",
+      "current": false,
+      "bytes": 1318957,
+      "sha256": "41f095618b8fbcc0724b3ef09077a9cd541ae2ada658453d37b4a5ff07c37f21",
+      "record": "/scarlett/records/deposit/41f095618b8fbcc0724b3ef09077a9cd541ae2ada658453d37b4a5ff07c37f21/",
+      "document": "/scarlett/publications/scarlett/modules/engineering/specification/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/engineering/specification/bas-relief.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/engineering/specification/source.md",
+      "sourceSha256": "0b58326ed2e6a864e003cbbd5b8c2bc0b714d900d0905ad3cfad3965dfdb07a8"
+    },
+    {
+      "title": "Scarlett Statistics overview",
+      "treatment": "Colour",
+      "current": false,
+      "bytes": 2429347,
+      "sha256": "17e18146e58643b1afda1fa5182f245559c2cfe51005bce9cb4d2ef8d388925d",
+      "record": "/scarlett/records/deposit/17e18146e58643b1afda1fa5182f245559c2cfe51005bce9cb4d2ef8d388925d/",
+      "document": "/scarlett/publications/scarlett/modules/statistics/overview/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/statistics/overview/colour.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/statistics/overview/source.md",
+      "sourceSha256": "0f7ec1450b45fc460aa313577b839666e18b9f9567fb2533be11fe87ee207859"
+    },
+    {
+      "title": "Scarlett Statistics overview",
+      "treatment": "Bas-relief",
+      "current": false,
+      "bytes": 1758175,
+      "sha256": "d0527a4ea483e93bb4183be67573a1c9f1dbce94205aefedfbf0ba5d5fbfba1d",
+      "record": "/scarlett/records/deposit/d0527a4ea483e93bb4183be67573a1c9f1dbce94205aefedfbf0ba5d5fbfba1d/",
+      "document": "/scarlett/publications/scarlett/modules/statistics/overview/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/statistics/overview/bas-relief.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/statistics/overview/source.md",
+      "sourceSha256": "0f7ec1450b45fc460aa313577b839666e18b9f9567fb2533be11fe87ee207859"
+    },
+    {
+      "title": "Scarlett Statistics specification",
+      "treatment": "Colour",
+      "current": false,
+      "bytes": 2496731,
+      "sha256": "2874220c784959d3f39fc8db22e86bf05e3d0a988710f5cae4190db6c82cfc3a",
+      "record": "/scarlett/records/deposit/2874220c784959d3f39fc8db22e86bf05e3d0a988710f5cae4190db6c82cfc3a/",
+      "document": "/scarlett/publications/scarlett/modules/statistics/specification/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/statistics/specification/colour.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/statistics/specification/source.md",
+      "sourceSha256": "4a5b43bdfe57f7b7221aea076b4be3eb6aa32f0e91004e53ecb53354e1afb20a"
+    },
+    {
+      "title": "Scarlett Statistics specification",
+      "treatment": "Bas-relief",
+      "current": false,
+      "bytes": 1825202,
+      "sha256": "112af7103ee9ea3da548c3370d6585b17f6ed12aad7dc6ad94106f7d34305a65",
+      "record": "/scarlett/records/deposit/112af7103ee9ea3da548c3370d6585b17f6ed12aad7dc6ad94106f7d34305a65/",
+      "document": "/scarlett/publications/scarlett/modules/statistics/specification/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/statistics/specification/bas-relief.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/statistics/specification/source.md",
+      "sourceSha256": "4a5b43bdfe57f7b7221aea076b4be3eb6aa32f0e91004e53ecb53354e1afb20a"
+    },
+    {
+      "title": "Scarlett Quality Assurance overview",
+      "treatment": "Colour",
+      "current": false,
+      "bytes": 1398220,
+      "sha256": "5291ef16ff49c59964c8d1ceb4c46dec7ea44ec55d5f26cf31dfb59c1dbf3bba",
+      "record": "/scarlett/records/deposit/5291ef16ff49c59964c8d1ceb4c46dec7ea44ec55d5f26cf31dfb59c1dbf3bba/",
+      "document": "/scarlett/publications/scarlett/modules/quality-assurance/overview/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/quality-assurance/overview/colour.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/quality-assurance/overview/source.md",
+      "sourceSha256": "b70057f14f541441564c5753ea6347aaeb2d5b54721b5f9ccf26bb02de587bc0"
+    },
+    {
+      "title": "Scarlett Quality Assurance overview",
+      "treatment": "Bas-relief",
+      "current": false,
+      "bytes": 1139154,
+      "sha256": "f0000163cc148ddc6b65bebe4cee1c8c4f0bfdc2a65108c2d238cab8a9222a27",
+      "record": "/scarlett/records/deposit/f0000163cc148ddc6b65bebe4cee1c8c4f0bfdc2a65108c2d238cab8a9222a27/",
+      "document": "/scarlett/publications/scarlett/modules/quality-assurance/overview/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/quality-assurance/overview/bas-relief.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/quality-assurance/overview/source.md",
+      "sourceSha256": "b70057f14f541441564c5753ea6347aaeb2d5b54721b5f9ccf26bb02de587bc0"
+    },
+    {
+      "title": "Scarlett Quality Assurance specification",
+      "treatment": "Colour",
+      "current": false,
+      "bytes": 1455029,
+      "sha256": "081813392e61b4b068544195ee0cf14984ba61fb1deebd6b4776da157bd16e44",
+      "record": "/scarlett/records/deposit/081813392e61b4b068544195ee0cf14984ba61fb1deebd6b4776da157bd16e44/",
+      "document": "/scarlett/publications/scarlett/modules/quality-assurance/specification/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/quality-assurance/specification/colour.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/quality-assurance/specification/source.md",
+      "sourceSha256": "d16c98dd684e0524f040a38c4eeade0971b5e9d1a90eb08ce448ebbc981dff2c"
+    },
+    {
+      "title": "Scarlett Quality Assurance specification",
+      "treatment": "Bas-relief",
+      "current": false,
+      "bytes": 1195630,
+      "sha256": "7b14be66053a483717e524243819171beadfb5528a5048073777fa54672af3ab",
+      "record": "/scarlett/records/deposit/7b14be66053a483717e524243819171beadfb5528a5048073777fa54672af3ab/",
+      "document": "/scarlett/publications/scarlett/modules/quality-assurance/specification/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/quality-assurance/specification/bas-relief.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/quality-assurance/specification/source.md",
+      "sourceSha256": "d16c98dd684e0524f040a38c4eeade0971b5e9d1a90eb08ce448ebbc981dff2c"
+    },
+    {
+      "title": "Scarlett Cryptography overview",
+      "treatment": "Colour",
+      "current": false,
+      "bytes": 1803339,
+      "sha256": "fc39b8722ceaf015e8ac52f55752fcd968da6cdd4fd049ca658c6b78b2b356fe",
+      "record": "/scarlett/records/deposit/fc39b8722ceaf015e8ac52f55752fcd968da6cdd4fd049ca658c6b78b2b356fe/",
+      "document": "/scarlett/publications/scarlett/modules/cryptography/overview/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/cryptography/overview/colour.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/cryptography/overview/source.md",
+      "sourceSha256": "854f09ab90b56c2629000cd301ed71ff680111e3eff103470b341375b90651e2"
+    },
+    {
+      "title": "Scarlett Cryptography overview",
+      "treatment": "Bas-relief",
+      "current": false,
+      "bytes": 1130062,
+      "sha256": "2885c25c9c43b966cd332a65648dcb2e27228c3eb34e83ee06f009a934d48066",
+      "record": "/scarlett/records/deposit/2885c25c9c43b966cd332a65648dcb2e27228c3eb34e83ee06f009a934d48066/",
+      "document": "/scarlett/publications/scarlett/modules/cryptography/overview/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/cryptography/overview/bas-relief.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/cryptography/overview/source.md",
+      "sourceSha256": "854f09ab90b56c2629000cd301ed71ff680111e3eff103470b341375b90651e2"
+    },
+    {
+      "title": "Scarlett Cryptography specification",
+      "treatment": "Colour",
+      "current": false,
+      "bytes": 1874306,
+      "sha256": "4cea481296bff0134b30f68c1a2db8063003cc82cf01bad0e2c1a8a8f232813e",
+      "record": "/scarlett/records/deposit/4cea481296bff0134b30f68c1a2db8063003cc82cf01bad0e2c1a8a8f232813e/",
+      "document": "/scarlett/publications/scarlett/modules/cryptography/specification/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/cryptography/specification/colour.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/cryptography/specification/source.md",
+      "sourceSha256": "a29a693988b08bf379263dcd3a5b859933cdb6e7060546b70ef0422dd271bfde"
+    },
+    {
+      "title": "Scarlett Cryptography specification",
+      "treatment": "Bas-relief",
+      "current": false,
+      "bytes": 1200709,
+      "sha256": "44fa8459101dec75f3319cd9d0665b17abd3a4012465066832040faff541470f",
+      "record": "/scarlett/records/deposit/44fa8459101dec75f3319cd9d0665b17abd3a4012465066832040faff541470f/",
+      "document": "/scarlett/publications/scarlett/modules/cryptography/specification/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/cryptography/specification/bas-relief.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306",
+      "source": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/modules/cryptography/specification/source.md",
+      "sourceSha256": "a29a693988b08bf379263dcd3a5b859933cdb6e7060546b70ef0422dd271bfde"
+    },
+    {
+      "title": "ACR Protocol v1.0.0 implementation specification",
+      "treatment": "Red and white",
+      "current": false,
+      "bytes": 458354,
+      "sha256": "dd7df109802913a67492ba2105c06d379669cbee239540215550a08ddabbb27b",
+      "record": "/scarlett/records/deposit/dd7df109802913a67492ba2105c06d379669cbee239540215550a08ddabbb27b/",
+      "document": "/scarlett/publications/acr/specification/",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/7386b9747ec95da5916441d0c91f0426df97ad4d/publications/acr/specification/red-and-white.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "7386b9747ec95da5916441d0c91f0426df97ad4d",
+      "source": "https://github.com/KirtusJ/acr-protocol/blob/7386b9747ec95da5916441d0c91f0426df97ad4d/publications/acr/specification/source.md",
+      "sourceSha256": "a9cd9d9729741121ae568cd6ef2dd2836cda95870f5cfc4d02d064cf3fe2d113"
+    },
+    {
+      "title": "ACR Protocol v1.0.0 implementation specification",
+      "treatment": "Bas-relief",
+      "current": false,
+      "bytes": 493160,
+      "sha256": "4aca0d9183d2e13353ec454b19ad3220b2280b60d701e4b62f8c8116d37bcb24",
+      "record": "/scarlett/records/deposit/4aca0d9183d2e13353ec454b19ad3220b2280b60d701e4b62f8c8116d37bcb24/",
+      "document": "/scarlett/publications/acr/specification/",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/7386b9747ec95da5916441d0c91f0426df97ad4d/publications/acr/specification/bas-relief.pdf",
+      "notices": "/scarlett/corrections/#companions",
+      "sourceCommit": "7386b9747ec95da5916441d0c91f0426df97ad4d",
+      "source": "https://github.com/KirtusJ/acr-protocol/blob/7386b9747ec95da5916441d0c91f0426df97ad4d/publications/acr/specification/source.md",
+      "sourceSha256": "a9cd9d9729741121ae568cd6ef2dd2836cda95870f5cfc4d02d064cf3fe2d113"
     }
   ],
   "coreTiers": [
@@ -3001,8 +3389,8 @@
       "title": "Scarlett Core overview · Personal tier",
       "current": true,
       "treatment": "Colour",
-      "bytes": 3272898,
-      "sha256": "6a663b342730f21464dc4ccb4398a875695e971314e8650f6d527daf0e3f4ec3",
+      "bytes": 3272185,
+      "sha256": "7b3d3713aed28ab526bc28eb056fcd90e577361035dd916960f4201499302e3f",
       "record": "/scarlett/publications/scarlett/personal/overview/",
       "pdf": "/scarlett/publications/scarlett/personal/overview/colour.pdf",
       "module": "Core"
@@ -3013,8 +3401,8 @@
       "title": "Scarlett Core overview · Personal tier",
       "current": true,
       "treatment": "Bas-relief",
-      "bytes": 1663525,
-      "sha256": "f4531c163bec63f49f0328917f212c484bff61f7cb9d949d761ef4118b91fce8",
+      "bytes": 1662812,
+      "sha256": "ba43d779baa190c3b3e39f984cfb86f3b957b051fa47fa2bbffafed0a9087129",
       "record": "/scarlett/publications/scarlett/personal/overview/",
       "pdf": "/scarlett/publications/scarlett/personal/overview/bas-relief.pdf",
       "module": "Core"
@@ -3025,8 +3413,8 @@
       "title": "Scarlett Core specification · Personal tier",
       "current": true,
       "treatment": "Colour",
-      "bytes": 2280173,
-      "sha256": "4e6a53f744e33f5fab36b66bde3bbaee548ee984738ff1233788987d2ba9a759",
+      "bytes": 2279282,
+      "sha256": "dd3335f642fdeb27b17765c4cb000498c553c9e45f903acdaaabd047540d2784",
       "record": "/scarlett/publications/scarlett/personal/specification/",
       "pdf": "/scarlett/publications/scarlett/personal/specification/colour.pdf",
       "module": "Core"
@@ -3037,8 +3425,8 @@
       "title": "Scarlett Core specification · Personal tier",
       "current": true,
       "treatment": "Bas-relief",
-      "bytes": 1353215,
-      "sha256": "79e7e29f9a88ffd0148b4bf764a741b7360a9dac07df3e45614e044b59035379",
+      "bytes": 1352324,
+      "sha256": "eff39dc24aee33174ecfd224da29156e2d2955697dd465ba58af2afdeda0576f",
       "record": "/scarlett/publications/scarlett/personal/specification/",
       "pdf": "/scarlett/publications/scarlett/personal/specification/bas-relief.pdf",
       "module": "Core"
@@ -3049,8 +3437,8 @@
       "title": "Scarlett Core overview · Commercial tier",
       "current": true,
       "treatment": "Colour",
-      "bytes": 3273455,
-      "sha256": "90ef848769651b338e4bdc927e4846df7c1b642c45ed29722b358622c3f79dc4",
+      "bytes": 3272742,
+      "sha256": "8cc949fc1e2b6ea8a19531fe3af78f74ceaee9e6f1f4afccaa7aa5edfcf1b065",
       "record": "/scarlett/publications/scarlett/commercial/overview/",
       "pdf": "/scarlett/publications/scarlett/commercial/overview/colour.pdf",
       "module": "Core"
@@ -3061,8 +3449,8 @@
       "title": "Scarlett Core overview · Commercial tier",
       "current": true,
       "treatment": "Bas-relief",
-      "bytes": 1664206,
-      "sha256": "796a0cb93d3c445fb2ef89fd7d838993b9061dead6c4d2cc157996aa05e1a4e6",
+      "bytes": 1663493,
+      "sha256": "ff424956acd47618926cbf4beda9bed541e343b2b3f995d794b76e87183d1da2",
       "record": "/scarlett/publications/scarlett/commercial/overview/",
       "pdf": "/scarlett/publications/scarlett/commercial/overview/bas-relief.pdf",
       "module": "Core"
@@ -3073,8 +3461,8 @@
       "title": "Scarlett Core specification · Commercial tier",
       "current": true,
       "treatment": "Colour",
-      "bytes": 2280919,
-      "sha256": "62e5dd4e513ececadda36ac1532a8e3032c01f9f28727f0664405e65e4215fab",
+      "bytes": 2280028,
+      "sha256": "8181811d38ba43411558477702de5ac59fcc2b1d3446693721bd6111a009daaf",
       "record": "/scarlett/publications/scarlett/commercial/specification/",
       "pdf": "/scarlett/publications/scarlett/commercial/specification/colour.pdf",
       "module": "Core"
@@ -3085,8 +3473,8 @@
       "title": "Scarlett Core specification · Commercial tier",
       "current": true,
       "treatment": "Bas-relief",
-      "bytes": 1354087,
-      "sha256": "0216f53e2b45bfbb8b5fd786d834fec765616f75f0ac67a8d96bd5a46da6fc71",
+      "bytes": 1353196,
+      "sha256": "608de3c414c609c26450db3a09a4a2c50fe9ce2c20a16b9d1414e0fd2c340856",
       "record": "/scarlett/publications/scarlett/commercial/specification/",
       "pdf": "/scarlett/publications/scarlett/commercial/specification/bas-relief.pdf",
       "module": "Core"
@@ -3097,8 +3485,8 @@
       "title": "Scarlett Core overview · Enterprise tier",
       "current": true,
       "treatment": "Colour",
-      "bytes": 3273443,
-      "sha256": "0d61fe9017581bc15a7fac0da510e5f3105da8917b1eb0b88f619f85c5c30d94",
+      "bytes": 3272730,
+      "sha256": "bc4b4e0930883aa2faf2653158a9c5f2b7538f7196945e486c4c2d12d6de9b38",
       "record": "/scarlett/publications/scarlett/enterprise/overview/",
       "pdf": "/scarlett/publications/scarlett/enterprise/overview/colour.pdf",
       "module": "Core"
@@ -3109,8 +3497,8 @@
       "title": "Scarlett Core overview · Enterprise tier",
       "current": true,
       "treatment": "Bas-relief",
-      "bytes": 1664033,
-      "sha256": "19e1e8349f7d4dfe94c34b0b6fae0b2073071de09fbecb738d5452288413060c",
+      "bytes": 1663320,
+      "sha256": "e8f1cde1118ebe5da726c8b9b78cf16045ea62dc9b36c030517e34bb3ac31642",
       "record": "/scarlett/publications/scarlett/enterprise/overview/",
       "pdf": "/scarlett/publications/scarlett/enterprise/overview/bas-relief.pdf",
       "module": "Core"
@@ -3121,8 +3509,8 @@
       "title": "Scarlett Core specification · Enterprise tier",
       "current": true,
       "treatment": "Colour",
-      "bytes": 2280458,
-      "sha256": "efe05c095eb406996ad5e70ede4fb174a3dd3bf45ebc49d5099832912137c3fb",
+      "bytes": 2279567,
+      "sha256": "c04e4b73848033e772d1cc393430baf3e845f824d1141466941653085a91329d",
       "record": "/scarlett/publications/scarlett/enterprise/specification/",
       "pdf": "/scarlett/publications/scarlett/enterprise/specification/colour.pdf",
       "module": "Core"
@@ -3133,8 +3521,8 @@
       "title": "Scarlett Core specification · Enterprise tier",
       "current": true,
       "treatment": "Bas-relief",
-      "bytes": 1353455,
-      "sha256": "63e3c48084e1fa9ecbc3bc5d33898817930bfc6ae176747d054ed85a04a8ac65",
+      "bytes": 1352564,
+      "sha256": "2449b95beba43b2326c936da895583a836380137507334149cfa398da46ba3a6",
       "record": "/scarlett/publications/scarlett/enterprise/specification/",
       "pdf": "/scarlett/publications/scarlett/enterprise/specification/bas-relief.pdf",
       "module": "Core"
@@ -3752,6 +4140,162 @@
       "pdf": "https://github.com/KirtusJ/scarlett/blob/eb875edf83a4758b07b97fb7235181ed3bdb9fa7/publications/scarlett/enterprise/specification/bas-relief.pdf",
       "module": "Core",
       "sourceCommit": "eb875edf83a4758b07b97fb7235181ed3bdb9fa7"
+    },
+    {
+      "tier": "Personal",
+      "role": "overview",
+      "title": "Scarlett Core overview · Personal tier",
+      "current": false,
+      "treatment": "Colour",
+      "bytes": 3272898,
+      "sha256": "6a663b342730f21464dc4ccb4398a875695e971314e8650f6d527daf0e3f4ec3",
+      "record": "/scarlett/records/deposit/6a663b342730f21464dc4ccb4398a875695e971314e8650f6d527daf0e3f4ec3/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/personal/overview/colour.pdf",
+      "module": "Core",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
+    },
+    {
+      "tier": "Personal",
+      "role": "overview",
+      "title": "Scarlett Core overview · Personal tier",
+      "current": false,
+      "treatment": "Bas-relief",
+      "bytes": 1663525,
+      "sha256": "f4531c163bec63f49f0328917f212c484bff61f7cb9d949d761ef4118b91fce8",
+      "record": "/scarlett/records/deposit/f4531c163bec63f49f0328917f212c484bff61f7cb9d949d761ef4118b91fce8/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/personal/overview/bas-relief.pdf",
+      "module": "Core",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
+    },
+    {
+      "tier": "Personal",
+      "role": "specification",
+      "title": "Scarlett Core specification · Personal tier",
+      "current": false,
+      "treatment": "Colour",
+      "bytes": 2280173,
+      "sha256": "4e6a53f744e33f5fab36b66bde3bbaee548ee984738ff1233788987d2ba9a759",
+      "record": "/scarlett/records/deposit/4e6a53f744e33f5fab36b66bde3bbaee548ee984738ff1233788987d2ba9a759/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/personal/specification/colour.pdf",
+      "module": "Core",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
+    },
+    {
+      "tier": "Personal",
+      "role": "specification",
+      "title": "Scarlett Core specification · Personal tier",
+      "current": false,
+      "treatment": "Bas-relief",
+      "bytes": 1353215,
+      "sha256": "79e7e29f9a88ffd0148b4bf764a741b7360a9dac07df3e45614e044b59035379",
+      "record": "/scarlett/records/deposit/79e7e29f9a88ffd0148b4bf764a741b7360a9dac07df3e45614e044b59035379/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/personal/specification/bas-relief.pdf",
+      "module": "Core",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
+    },
+    {
+      "tier": "Commercial",
+      "role": "overview",
+      "title": "Scarlett Core overview · Commercial tier",
+      "current": false,
+      "treatment": "Colour",
+      "bytes": 3273455,
+      "sha256": "90ef848769651b338e4bdc927e4846df7c1b642c45ed29722b358622c3f79dc4",
+      "record": "/scarlett/records/deposit/90ef848769651b338e4bdc927e4846df7c1b642c45ed29722b358622c3f79dc4/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/commercial/overview/colour.pdf",
+      "module": "Core",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
+    },
+    {
+      "tier": "Commercial",
+      "role": "overview",
+      "title": "Scarlett Core overview · Commercial tier",
+      "current": false,
+      "treatment": "Bas-relief",
+      "bytes": 1664206,
+      "sha256": "796a0cb93d3c445fb2ef89fd7d838993b9061dead6c4d2cc157996aa05e1a4e6",
+      "record": "/scarlett/records/deposit/796a0cb93d3c445fb2ef89fd7d838993b9061dead6c4d2cc157996aa05e1a4e6/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/commercial/overview/bas-relief.pdf",
+      "module": "Core",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
+    },
+    {
+      "tier": "Commercial",
+      "role": "specification",
+      "title": "Scarlett Core specification · Commercial tier",
+      "current": false,
+      "treatment": "Colour",
+      "bytes": 2280919,
+      "sha256": "62e5dd4e513ececadda36ac1532a8e3032c01f9f28727f0664405e65e4215fab",
+      "record": "/scarlett/records/deposit/62e5dd4e513ececadda36ac1532a8e3032c01f9f28727f0664405e65e4215fab/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/commercial/specification/colour.pdf",
+      "module": "Core",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
+    },
+    {
+      "tier": "Commercial",
+      "role": "specification",
+      "title": "Scarlett Core specification · Commercial tier",
+      "current": false,
+      "treatment": "Bas-relief",
+      "bytes": 1354087,
+      "sha256": "0216f53e2b45bfbb8b5fd786d834fec765616f75f0ac67a8d96bd5a46da6fc71",
+      "record": "/scarlett/records/deposit/0216f53e2b45bfbb8b5fd786d834fec765616f75f0ac67a8d96bd5a46da6fc71/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/commercial/specification/bas-relief.pdf",
+      "module": "Core",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
+    },
+    {
+      "tier": "Enterprise",
+      "role": "overview",
+      "title": "Scarlett Core overview · Enterprise tier",
+      "current": false,
+      "treatment": "Colour",
+      "bytes": 3273443,
+      "sha256": "0d61fe9017581bc15a7fac0da510e5f3105da8917b1eb0b88f619f85c5c30d94",
+      "record": "/scarlett/records/deposit/0d61fe9017581bc15a7fac0da510e5f3105da8917b1eb0b88f619f85c5c30d94/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/enterprise/overview/colour.pdf",
+      "module": "Core",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
+    },
+    {
+      "tier": "Enterprise",
+      "role": "overview",
+      "title": "Scarlett Core overview · Enterprise tier",
+      "current": false,
+      "treatment": "Bas-relief",
+      "bytes": 1664033,
+      "sha256": "19e1e8349f7d4dfe94c34b0b6fae0b2073071de09fbecb738d5452288413060c",
+      "record": "/scarlett/records/deposit/19e1e8349f7d4dfe94c34b0b6fae0b2073071de09fbecb738d5452288413060c/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/enterprise/overview/bas-relief.pdf",
+      "module": "Core",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
+    },
+    {
+      "tier": "Enterprise",
+      "role": "specification",
+      "title": "Scarlett Core specification · Enterprise tier",
+      "current": false,
+      "treatment": "Colour",
+      "bytes": 2280458,
+      "sha256": "efe05c095eb406996ad5e70ede4fb174a3dd3bf45ebc49d5099832912137c3fb",
+      "record": "/scarlett/records/deposit/efe05c095eb406996ad5e70ede4fb174a3dd3bf45ebc49d5099832912137c3fb/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/enterprise/specification/colour.pdf",
+      "module": "Core",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
+    },
+    {
+      "tier": "Enterprise",
+      "role": "specification",
+      "title": "Scarlett Core specification · Enterprise tier",
+      "current": false,
+      "treatment": "Bas-relief",
+      "bytes": 1353455,
+      "sha256": "63e3c48084e1fa9ecbc3bc5d33898817930bfc6ae176747d054ed85a04a8ac65",
+      "record": "/scarlett/records/deposit/63e3c48084e1fa9ecbc3bc5d33898817930bfc6ae176747d054ed85a04a8ac65/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/enterprise/specification/bas-relief.pdf",
+      "module": "Core",
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
     }
   ],
   "archiveReaders": [
@@ -4203,8 +4747,8 @@
       "pdf": "/scarlett/publications/scarlett/brand/colour.pdf",
       "record": "/scarlett/publications/scarlett/brand/",
       "current": true,
-      "sha256": "361225c6de34ceaebfd7dcd4ac3308aadfae13fee77bc8e7a6d3c6c58e014815",
-      "bytes": 16120916
+      "sha256": "4062d79dc81db403f619e169ca9da4f8fb73cbdf2d8c89048eaea65e040fc1fc",
+      "bytes": 16122794
     },
     {
       "title": "Scarlett Brand overview",
@@ -4212,8 +4756,8 @@
       "pdf": "/scarlett/publications/scarlett/brand/bas-relief.pdf",
       "record": "/scarlett/publications/scarlett/brand/",
       "current": true,
-      "sha256": "120dcf90d50293e78bda04920a4ce7a6fe5780073c8f8ec1209968a0e98c947e",
-      "bytes": 7978663
+      "sha256": "29a5131eeb69a8fdb3fba85d73795c1ec631f0ba120f3fa419cab3d9eace8d4f",
+      "bytes": 7980475
     }
   ],
   "brandDeposits": [
@@ -4336,6 +4880,26 @@
       "sha256": "03491ba66cbd2fd37892ff7cfb0f51652fa960e453438297e2b6b66bf8ed4662",
       "bytes": 7839130,
       "sourceCommit": "b1baa53f47f1bc0318b3c7003b3f39e1d20f6d35"
+    },
+    {
+      "title": "Scarlett Brand overview",
+      "treatment": "Colour",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/brand/colour.pdf",
+      "record": "/scarlett/records/deposit/361225c6de34ceaebfd7dcd4ac3308aadfae13fee77bc8e7a6d3c6c58e014815/",
+      "current": false,
+      "sha256": "361225c6de34ceaebfd7dcd4ac3308aadfae13fee77bc8e7a6d3c6c58e014815",
+      "bytes": 16120916,
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
+    },
+    {
+      "title": "Scarlett Brand overview",
+      "treatment": "Bas-relief",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306/publications/scarlett/brand/bas-relief.pdf",
+      "record": "/scarlett/records/deposit/120dcf90d50293e78bda04920a4ce7a6fe5780073c8f8ec1209968a0e98c947e/",
+      "current": false,
+      "sha256": "120dcf90d50293e78bda04920a4ce7a6fe5780073c8f8ec1209968a0e98c947e",
+      "bytes": 7978663,
+      "sourceCommit": "0bf9dfdd98f7a6ca8c36f7dd43ac6be33a449306"
     }
   ],
   "noticeIndex": {
@@ -4343,7 +4907,8 @@
       "pdf-bookmarks": "PDF navigation · Repeated bookmark labels",
       "sc-cat-06-01": "Catalogue correction · First receipt cutoff",
       "cover-08-paper": "Print advisory · Relief artwork",
-      "paper-record-address": "Printed reference · Historical ACR cover"
+      "paper-record-address": "Printed reference · Historical ACR cover",
+      "pdf-inline-emphasis": "Accessible reading · Inline emphasis in saved PDFs"
     },
     "byDigest": {
       "171efdebd95538c04e4ccf22a5b8f093cbb7c0743b616b549828f43fb81fbdb4": [],
@@ -4356,28 +4921,45 @@
       "f0d8e32443e91d99e05570fae76c8f7af2a023d9ced3b730b0b99ffe753a4b9b": [],
       "63b7b2cbc0c9906eb97a725ef625d3764696d83f34268280e11742c62287d28d": [],
       "5b82b71ad0e528243ed1b9a85b966d1127ecfb859cf413ad9f9cc85fc1157b32": [],
-      "31d126f5cb18424e2a6f1dfecee65ed34d1634fefba6e2830c8e6e10d7ef8692": [],
-      "15df4a3304b8cbc8184a4ce360ef08c303214ebba769755ab01bdfe65a35b511": [],
+      "31d126f5cb18424e2a6f1dfecee65ed34d1634fefba6e2830c8e6e10d7ef8692": [
+        "pdf-inline-emphasis"
+      ],
+      "15df4a3304b8cbc8184a4ce360ef08c303214ebba769755ab01bdfe65a35b511": [
+        "pdf-inline-emphasis"
+      ],
       "3eced4af3ed984a4333b23e8a5c17f9ef9b5ca375c50d4d1b71aad5890148937": [],
       "19db9252240278abd52ce384ff59e53226bb3f450844ad9fcee2f5e034f02979": [],
-      "f408de5d5e44a3010cdd627f7ee3645403782d344acd57139c1e66ef01658b96": [],
-      "4deb4643a0b9a37c87f7d69b011667cad2cedd2aae70847cc9f7523158a8e5d9": [],
+      "f408de5d5e44a3010cdd627f7ee3645403782d344acd57139c1e66ef01658b96": [
+        "pdf-inline-emphasis"
+      ],
+      "4deb4643a0b9a37c87f7d69b011667cad2cedd2aae70847cc9f7523158a8e5d9": [
+        "pdf-inline-emphasis"
+      ],
       "310a5a8d093a292118e1f6baf17400e74ca3a67e0467b87c4d651784fdf2b7cf": [],
       "1d06390a8974b9b16d33ffadab919df06f5d4c4decb93f6a797a3d447bc8da64": [],
       "a8faeaa1c0a9d493768749472c26a9148f7821b6077aa904323823226866475f": [
+        "pdf-inline-emphasis",
         "sc-cat-06-01"
       ],
       "9657d15430a1ce228058fe8226c905368addd42ce896db819d26f6028bb45f5f": [
+        "pdf-inline-emphasis",
         "sc-cat-06-01"
       ],
       "b8540f939d2d02f31602f1dca45f63034754b580426d577b8d16decd61bdce33": [],
       "73c87a0ff651a8e1092115c5c56686b3decfe44675375a0f31bc89dfdf8acbc9": [],
-      "54d88c5b8ee877a7a7e7570faca6eda001d4ec1ebef33928ae11d7f63fe7c84d": [],
-      "1f9d86d6086d5eb782908703e6190f803fd7d6071bb015fa60a9db8b844217ef": [],
+      "54d88c5b8ee877a7a7e7570faca6eda001d4ec1ebef33928ae11d7f63fe7c84d": [
+        "pdf-inline-emphasis"
+      ],
+      "1f9d86d6086d5eb782908703e6190f803fd7d6071bb015fa60a9db8b844217ef": [
+        "pdf-inline-emphasis"
+      ],
       "6a4070151dc3b69e22153a562c8312d99a04ab0c9a5ff78df3175731e784e9c9": [],
       "8e685373132bff61d074ac0bda79d794af2f6e77a58592b2122f2da098b85c53": [],
-      "b41a6523bed76ab1af445dc8894e91fde79084ab05238208eca0560a810eb056": [],
+      "b41a6523bed76ab1af445dc8894e91fde79084ab05238208eca0560a810eb056": [
+        "pdf-inline-emphasis"
+      ],
       "fcc18baa38be4a5e2d8b12d160ee151d19dbc38af81b6c33cda9933af6ddbceb": [
+        "pdf-inline-emphasis",
         "cover-08-paper"
       ],
       "067f14866f9428852ce6a98cb21f482969f29a7872732f0cb7188b79128e8084": [
@@ -4387,342 +4969,798 @@
         "cover-08-paper",
         "paper-record-address"
       ],
-      "323d47c17076da113bed28ce461eadda1aca1f19e517d475f46b6ec268e74911": [],
-      "43ba7834c878b3017d19f93844d5ea9cf6bec1a0a9036e71b9121a25a3d3d676": [],
+      "323d47c17076da113bed28ce461eadda1aca1f19e517d475f46b6ec268e74911": [
+        "pdf-inline-emphasis"
+      ],
+      "43ba7834c878b3017d19f93844d5ea9cf6bec1a0a9036e71b9121a25a3d3d676": [
+        "pdf-inline-emphasis"
+      ],
       "88daf21fa3c1f783172e6343d20cf146640937d424db7024c91d76dca6052fbd": [],
       "495e525e171d55c238011eddae33d30b507f164302e8e6712edd86f596cff3f0": [],
-      "0e4087e6dc01f4362536d2d89a62d9233f186a28c073fd9ff29bc4c8aa9eb9d4": [],
-      "e6917a0625a9c551a39c693eeeb2efd880a37d38ac3b4310f8b7d5cc18776a39": [],
+      "0e4087e6dc01f4362536d2d89a62d9233f186a28c073fd9ff29bc4c8aa9eb9d4": [
+        "pdf-inline-emphasis"
+      ],
+      "e6917a0625a9c551a39c693eeeb2efd880a37d38ac3b4310f8b7d5cc18776a39": [
+        "pdf-inline-emphasis"
+      ],
       "2949ebc0c32d5386079f438200bf6082987b388b9291fca272eaa6d11ac67897": [],
       "60340b066a3374739204cf7bc1799dd748c0cfebec16e22cb1a4264f638700d2": [],
-      "51cdd3372b1a10d0ce9ebf98ceaf9db7bfe2d001895e997db1af0737e40fa3af": [],
-      "70ad8851e352b9eae050692cd0606c6da7dceb3af864b16a8a3fc88f6ef76877": [],
+      "51cdd3372b1a10d0ce9ebf98ceaf9db7bfe2d001895e997db1af0737e40fa3af": [
+        "pdf-inline-emphasis"
+      ],
+      "70ad8851e352b9eae050692cd0606c6da7dceb3af864b16a8a3fc88f6ef76877": [
+        "pdf-inline-emphasis"
+      ],
       "8c61eb314788ba4930b2ce1497c7517a66f407a31f772434733679d71c0f21a0": [],
       "29e8c80c65a435a46bc13bcb6c641b99bd264e00cd583dc5697209ced1ceb612": [],
-      "b51f7e231b496206d0b6d7239b7e31a76fe9b3ebb6493c0767626641c2ca2db4": [],
-      "059ae24ce137b376278656f837ca68bb8c11415a6b3ea4790197b3a02436b819": [],
+      "b51f7e231b496206d0b6d7239b7e31a76fe9b3ebb6493c0767626641c2ca2db4": [
+        "pdf-inline-emphasis"
+      ],
+      "059ae24ce137b376278656f837ca68bb8c11415a6b3ea4790197b3a02436b819": [
+        "pdf-inline-emphasis"
+      ],
       "2c910aeb93c356e2ef27f01bcce421ad1f92bff160b67322ab8366a28fb239d5": [],
       "a01ab5c867f04a8f7977f86da83ce7218d4939d2045198603d06bdfcf1fcc314": [],
-      "6843c543dd0fefc592b254a9a005143a85fc25fe63051e367b9a9af6979dcb09": [],
-      "1da832b73c5df77f16f18de34acdba4013b7fa288ffbc9102e5c67fa0875c0ab": [],
-      "0d1c8afc18f7b9a401dd547958291613c4177f56f93f5def4990b42f02e93266": [],
-      "417679c7c15b93df3b9100f843fe19a9fb58b42a3f798799a40340bf4687c434": [],
-      "2fe11afdf73dc921a7a6fd4d6ad0383f0f8a71e37686598afd26a89daff55fbc": [],
-      "ad2c81f820a9bff696a7f454da7a4f1c6d1ef9493982e3004d05e5dc50dcb780": [],
-      "47e76c956fd41fca3b079a0fccb6d2f7575d95bd894141678e3a92bdfd782d0e": [],
-      "9535eb18ea46b0123fe696a2cfe4d6545fe45da08bf6d2907c74196e7788480a": [],
-      "49d43b0e49def0200da8494c4ee724538202f0efefbdca167504a872bd0050e0": [],
-      "af36388e212728886f3a56b39bc61dff6cdf84623387eb8a2ac257fd3c22e3cd": [],
-      "2598e5791f61ba3db0ae060f25b9d21c2e75f89a5acddddc4be9157f029a38b2": [],
-      "2718188be823740fccb577bcb886bc8d90cbdf7e382aa1dde756ac60b378663a": [],
-      "39363baa0ed821850c65fd3e1443fc670f255dd597f02cb5fadca17f29aecdc4": [],
-      "80fdbbe6fd6ee0a35b9084465a179b392fcc3cf94364021516ea4d0d644d5319": [],
-      "446f75539ace2736024c404a1e189a71b1532e81bbdeadf7d6b6513ab781b637": [],
-      "3b0fd925ab273da033bf6e9a8a3e05c1b3e84561e9fca551d43c2e1a5fcf5f9d": [],
-      "d56d9cdd03fe1e0ff99b57040f8e50e39df4ab8d7519a23be1e304caebb97f8a": [],
-      "60b866d7df89c547109123d6efcd98ff56aa862d3b3a48c78e1288bca6b6f6dd": [],
-      "93bf73309b1bf4164dd6634b53c4beccd1d6d688bbabc656e81a030bbfcdbfaf": [],
-      "8287fb70c4cb67f3b7f9ea6b0ac8146f1a6081767667de9ba75a40979ffdba53": [],
-      "00dfceb21635bcef4c2f324663a2184b1b2ff31b8fc1da07fce8de1930154b66": [],
-      "29beb72efbc0507734c60a8346583227e0e2471d0eeb779e8cfe901eaf7429bc": [],
-      "61d28fbf8f3505e2a3eb30137ba2fb5558261e07db1d9453ad7cb9a8b070578f": [],
-      "68e781e6e23cf28b619e570119ffde503a6d0132ed4c756060ad7237c394e305": [],
-      "c42693ae3fd384ade1153ca3b69c3ec2b1884ec238595a8c48806286ac05fea7": [],
-      "e04a961082ea0907a506785913894b5af49425058e9f53c4f1846f2266749b05": [],
-      "58aa2345d4e3dd98c970b81d23e69f8298bb4b242b83023542a14c0a8a65f943": [],
-      "633aabe9cd8cfc4b3b181dbfac826eaa6a5e93d5840425181ef6b3c410a53970": [],
-      "07575d45c92ee0b749aea72f8d124f3832feb951d65ad30f29d31c99fbbd9efc": [],
-      "116df9cdb06c587ddd82a0a71cbee2302d4f5ba10aca2dccee9e9513744c41da": [],
-      "4c37abdd499289b78e5343b83b3e0cb11e393274e9d6ddfb677ab89bac20ea51": [],
-      "721ae11dcb93e8855072b12e8371cfb6f50cdd81c4880a448baf18dec8cd60c3": [],
-      "b3fc4e44cf966a0175bca350a506616b41dc2e435d1755c7719012fe612b3dd1": [],
-      "cd5a2d45c2102507417936fe934a052a9b35c62bb0d6461612d037dd3b270937": [],
-      "f7bdf5f6581c751ea6242a9b04d5fdbc7de4853b99738c488d1166c0e09b53dc": [],
-      "96eef977c6de6ba3c2dc2e19bc345306bd346b68544556b030f924dab2ebb53d": [],
-      "47e6644047d5005099575498659cb9d622f65ae86e56722d2b5737f1b003bb71": [],
-      "fb04942178f87dd2ef6ff97c7b422756e82b71cf0d783323204d397f69a8f945": [],
-      "5b89fab452bd3dd539f0f61a1c1684ce49dfb285e09aeb5831a9ee7ffd6754a7": [],
-      "01835bf26871640cc2bf5a2ead6aec474c0d8e865c55d5c46ec20aa7326d98bf": [],
-      "41ef29b3fa6037a68db11c5692f7238fa614393b24a235974af0edf9abc69136": [],
-      "f389156f7ee73e1a69606e9d4df1384446727933516dd28bca4bea19e06101b2": [],
-      "8aa06ece802f0634682b63d8121963cda11e5118e1c000d9e838cec0cc5e6587": [],
-      "19726a116c3ade3efecbd5a0d2557b793840e8238bf10e9d7c795b9188c462cb": [],
-      "6d66a1b65af4ff25c23b366531352175542fcfcd718d123943d02c40eb3ad6b3": [],
+      "6843c543dd0fefc592b254a9a005143a85fc25fe63051e367b9a9af6979dcb09": [
+        "pdf-inline-emphasis"
+      ],
+      "1da832b73c5df77f16f18de34acdba4013b7fa288ffbc9102e5c67fa0875c0ab": [
+        "pdf-inline-emphasis"
+      ],
+      "0d1c8afc18f7b9a401dd547958291613c4177f56f93f5def4990b42f02e93266": [
+        "pdf-inline-emphasis"
+      ],
+      "417679c7c15b93df3b9100f843fe19a9fb58b42a3f798799a40340bf4687c434": [
+        "pdf-inline-emphasis"
+      ],
+      "2fe11afdf73dc921a7a6fd4d6ad0383f0f8a71e37686598afd26a89daff55fbc": [
+        "pdf-inline-emphasis"
+      ],
+      "ad2c81f820a9bff696a7f454da7a4f1c6d1ef9493982e3004d05e5dc50dcb780": [
+        "pdf-inline-emphasis"
+      ],
+      "47e76c956fd41fca3b079a0fccb6d2f7575d95bd894141678e3a92bdfd782d0e": [
+        "pdf-inline-emphasis"
+      ],
+      "9535eb18ea46b0123fe696a2cfe4d6545fe45da08bf6d2907c74196e7788480a": [
+        "pdf-inline-emphasis"
+      ],
+      "49d43b0e49def0200da8494c4ee724538202f0efefbdca167504a872bd0050e0": [
+        "pdf-inline-emphasis"
+      ],
+      "af36388e212728886f3a56b39bc61dff6cdf84623387eb8a2ac257fd3c22e3cd": [
+        "pdf-inline-emphasis"
+      ],
+      "2598e5791f61ba3db0ae060f25b9d21c2e75f89a5acddddc4be9157f029a38b2": [
+        "pdf-inline-emphasis"
+      ],
+      "2718188be823740fccb577bcb886bc8d90cbdf7e382aa1dde756ac60b378663a": [
+        "pdf-inline-emphasis"
+      ],
+      "39363baa0ed821850c65fd3e1443fc670f255dd597f02cb5fadca17f29aecdc4": [
+        "pdf-inline-emphasis"
+      ],
+      "80fdbbe6fd6ee0a35b9084465a179b392fcc3cf94364021516ea4d0d644d5319": [
+        "pdf-inline-emphasis"
+      ],
+      "446f75539ace2736024c404a1e189a71b1532e81bbdeadf7d6b6513ab781b637": [
+        "pdf-inline-emphasis"
+      ],
+      "3b0fd925ab273da033bf6e9a8a3e05c1b3e84561e9fca551d43c2e1a5fcf5f9d": [
+        "pdf-inline-emphasis"
+      ],
+      "d56d9cdd03fe1e0ff99b57040f8e50e39df4ab8d7519a23be1e304caebb97f8a": [
+        "pdf-inline-emphasis"
+      ],
+      "60b866d7df89c547109123d6efcd98ff56aa862d3b3a48c78e1288bca6b6f6dd": [
+        "pdf-inline-emphasis"
+      ],
+      "93bf73309b1bf4164dd6634b53c4beccd1d6d688bbabc656e81a030bbfcdbfaf": [
+        "pdf-inline-emphasis"
+      ],
+      "8287fb70c4cb67f3b7f9ea6b0ac8146f1a6081767667de9ba75a40979ffdba53": [
+        "pdf-inline-emphasis"
+      ],
+      "00dfceb21635bcef4c2f324663a2184b1b2ff31b8fc1da07fce8de1930154b66": [
+        "pdf-inline-emphasis"
+      ],
+      "29beb72efbc0507734c60a8346583227e0e2471d0eeb779e8cfe901eaf7429bc": [
+        "pdf-inline-emphasis"
+      ],
+      "61d28fbf8f3505e2a3eb30137ba2fb5558261e07db1d9453ad7cb9a8b070578f": [
+        "pdf-inline-emphasis"
+      ],
+      "68e781e6e23cf28b619e570119ffde503a6d0132ed4c756060ad7237c394e305": [
+        "pdf-inline-emphasis"
+      ],
+      "c42693ae3fd384ade1153ca3b69c3ec2b1884ec238595a8c48806286ac05fea7": [
+        "pdf-inline-emphasis"
+      ],
+      "e04a961082ea0907a506785913894b5af49425058e9f53c4f1846f2266749b05": [
+        "pdf-inline-emphasis"
+      ],
+      "237871328031ad26d8888c6be1098f77518b8e8f374d234487b61251a933ab2c": [],
+      "afbd546b0342be6bce041faa2d443b183e980e9b12edcbbed20d631504e01a84": [],
+      "07575d45c92ee0b749aea72f8d124f3832feb951d65ad30f29d31c99fbbd9efc": [
+        "pdf-inline-emphasis"
+      ],
+      "116df9cdb06c587ddd82a0a71cbee2302d4f5ba10aca2dccee9e9513744c41da": [
+        "pdf-inline-emphasis"
+      ],
+      "4c37abdd499289b78e5343b83b3e0cb11e393274e9d6ddfb677ab89bac20ea51": [
+        "pdf-inline-emphasis"
+      ],
+      "721ae11dcb93e8855072b12e8371cfb6f50cdd81c4880a448baf18dec8cd60c3": [
+        "pdf-inline-emphasis"
+      ],
+      "b3fc4e44cf966a0175bca350a506616b41dc2e435d1755c7719012fe612b3dd1": [
+        "pdf-inline-emphasis"
+      ],
+      "cd5a2d45c2102507417936fe934a052a9b35c62bb0d6461612d037dd3b270937": [
+        "pdf-inline-emphasis"
+      ],
+      "f7bdf5f6581c751ea6242a9b04d5fdbc7de4853b99738c488d1166c0e09b53dc": [
+        "pdf-inline-emphasis"
+      ],
+      "96eef977c6de6ba3c2dc2e19bc345306bd346b68544556b030f924dab2ebb53d": [
+        "pdf-inline-emphasis"
+      ],
+      "47e6644047d5005099575498659cb9d622f65ae86e56722d2b5737f1b003bb71": [
+        "pdf-inline-emphasis"
+      ],
+      "fb04942178f87dd2ef6ff97c7b422756e82b71cf0d783323204d397f69a8f945": [
+        "pdf-inline-emphasis"
+      ],
+      "5b89fab452bd3dd539f0f61a1c1684ce49dfb285e09aeb5831a9ee7ffd6754a7": [
+        "pdf-inline-emphasis"
+      ],
+      "01835bf26871640cc2bf5a2ead6aec474c0d8e865c55d5c46ec20aa7326d98bf": [
+        "pdf-inline-emphasis"
+      ],
+      "41ef29b3fa6037a68db11c5692f7238fa614393b24a235974af0edf9abc69136": [
+        "pdf-inline-emphasis"
+      ],
+      "f389156f7ee73e1a69606e9d4df1384446727933516dd28bca4bea19e06101b2": [
+        "pdf-inline-emphasis"
+      ],
+      "8aa06ece802f0634682b63d8121963cda11e5118e1c000d9e838cec0cc5e6587": [
+        "pdf-inline-emphasis"
+      ],
+      "19726a116c3ade3efecbd5a0d2557b793840e8238bf10e9d7c795b9188c462cb": [
+        "pdf-inline-emphasis"
+      ],
+      "58aa2345d4e3dd98c970b81d23e69f8298bb4b242b83023542a14c0a8a65f943": [
+        "pdf-inline-emphasis"
+      ],
+      "633aabe9cd8cfc4b3b181dbfac826eaa6a5e93d5840425181ef6b3c410a53970": [
+        "pdf-inline-emphasis"
+      ],
+      "6d66a1b65af4ff25c23b366531352175542fcfcd718d123943d02c40eb3ad6b3": [
+        "pdf-inline-emphasis"
+      ],
       "cfe231ac9cc3f440382972b3bcdfd25c0457e72c62ad07eadefae6da6a99a1a8": [],
-      "6e13caa6323ae86955b5042f9eaf47360163b2714a8bdbdff80a145142cfdcea": [],
+      "6e13caa6323ae86955b5042f9eaf47360163b2714a8bdbdff80a145142cfdcea": [
+        "pdf-inline-emphasis"
+      ],
       "d9ce62118cbe9b0e26a0f8e53a4d392346388ccb42b32e4147f605ad903bcc75": [],
-      "6367d3a152467bb07b4f3bd940927ab1595cc0d66ad58a357581743266e3c323": [],
+      "6367d3a152467bb07b4f3bd940927ab1595cc0d66ad58a357581743266e3c323": [
+        "pdf-inline-emphasis"
+      ],
       "709a0295403c228afbecee20fc2e7ca466a7ae91e9a818195c7a90313437f6cc": [],
-      "e817807516e62e48d80470071153ffca0c1a22da3a4586dd8aacf23a9c979080": [],
+      "e817807516e62e48d80470071153ffca0c1a22da3a4586dd8aacf23a9c979080": [
+        "pdf-inline-emphasis"
+      ],
       "474b98dc8918a34e7e76499e2cc0b1a5dc3f1968458743779e3e954bb3aef93a": [],
-      "eca8fd833407c7bdac81c16d8c33dc0e44f0052afcf8ed90f0d1cbb767f369b2": [],
+      "eca8fd833407c7bdac81c16d8c33dc0e44f0052afcf8ed90f0d1cbb767f369b2": [
+        "pdf-inline-emphasis"
+      ],
       "95ec6d33d357686a0a5494832935c80765236abb3a053a999e47154c2df16452": [],
-      "b02480cfe80558d7d021459366e2c4d242da60ff8ff0bc688380605e06bb6e07": [],
+      "b02480cfe80558d7d021459366e2c4d242da60ff8ff0bc688380605e06bb6e07": [
+        "pdf-inline-emphasis"
+      ],
       "e08ae620c9589de67edcb2c53cc2f436a5ba2f36aaecdd14c62c4888707858d8": [],
-      "d0f02b2b729b48621d3851aa81997cb6ce9f350e828292da3ccbf7b8d355491b": [],
-      "5720683a392447f1a01c0939cbd2aa6a14a08c8d43504a7e06608151b7c985e8": [],
-      "a720546e0aec9d1216587215eb4486b7021d46cc0328793a7008727ff9d967e6": [],
-      "218e4b63c9f1a4d01d2358e77b07149d7e775cf0033368524092ca67517b2ae8": [],
-      "68d8ee4991ae2297edd212a4a14ece50a6d0b8007553fbe1763e3f999ad8d4b5": [],
-      "ddfd3940acf7af216534060c5d02860dc367cfddd7fb4f816f55e1d2c5aecc06": [],
-      "7d8b3e9dbc42afc60a701cd7eaa3b3d66de019331b792f29b7b0ba5be400e517": [],
-      "19e5390f7f4be5055266cd789d694637a5171736715dd5ded1422f487c544887": [],
-      "0943ccd4121adf605715227be1856b8545118883a42f6b400e8565fcf2eef201": [],
-      "bcb66c5c65bb70ff0a9ea36d804bc3e7d761c174f7b064fd0d79881187aeaa1b": [],
-      "e23bcb2acd2fa07abe56632161b4e7854cd13d0ad974f6654cfef28c6e639161": [],
-      "ca7164bbcd3fc26e1c84d03521749a717ab570a45372092bf346d26ea6f9fa5f": [],
-      "46f34854a5ef413ba52a42d62d9fe836f8f92f3ccde11d8e9fc3c30f5c8d546e": [],
-      "f46b0a651b30baa0f095bbf0c5037bfad3ae9e975d711c7038fbffcd6c3e3fea": [],
-      "8a93b4ff6d54431ec4bda6cc51a2c7b914b2d00baf3c9bc13b3a1f1e28d3fa39": [],
-      "41f095618b8fbcc0724b3ef09077a9cd541ae2ada658453d37b4a5ff07c37f21": [],
-      "17e18146e58643b1afda1fa5182f245559c2cfe51005bce9cb4d2ef8d388925d": [],
-      "d0527a4ea483e93bb4183be67573a1c9f1dbce94205aefedfbf0ba5d5fbfba1d": [],
-      "2874220c784959d3f39fc8db22e86bf05e3d0a988710f5cae4190db6c82cfc3a": [],
-      "112af7103ee9ea3da548c3370d6585b17f6ed12aad7dc6ad94106f7d34305a65": [],
-      "5291ef16ff49c59964c8d1ceb4c46dec7ea44ec55d5f26cf31dfb59c1dbf3bba": [],
-      "f0000163cc148ddc6b65bebe4cee1c8c4f0bfdc2a65108c2d238cab8a9222a27": [],
-      "081813392e61b4b068544195ee0cf14984ba61fb1deebd6b4776da157bd16e44": [],
-      "7b14be66053a483717e524243819171beadfb5528a5048073777fa54672af3ab": [],
-      "fc39b8722ceaf015e8ac52f55752fcd968da6cdd4fd049ca658c6b78b2b356fe": [],
-      "2885c25c9c43b966cd332a65648dcb2e27228c3eb34e83ee06f009a934d48066": [],
-      "4cea481296bff0134b30f68c1a2db8063003cc82cf01bad0e2c1a8a8f232813e": [],
-      "44fa8459101dec75f3319cd9d0665b17abd3a4012465066832040faff541470f": [],
-      "dd7df109802913a67492ba2105c06d379669cbee239540215550a08ddabbb27b": [],
-      "4aca0d9183d2e13353ec454b19ad3220b2280b60d701e4b62f8c8116d37bcb24": [],
+      "d0f02b2b729b48621d3851aa81997cb6ce9f350e828292da3ccbf7b8d355491b": [
+        "pdf-inline-emphasis"
+      ],
+      "5720683a392447f1a01c0939cbd2aa6a14a08c8d43504a7e06608151b7c985e8": [
+        "pdf-inline-emphasis"
+      ],
+      "a720546e0aec9d1216587215eb4486b7021d46cc0328793a7008727ff9d967e6": [
+        "pdf-inline-emphasis"
+      ],
+      "218e4b63c9f1a4d01d2358e77b07149d7e775cf0033368524092ca67517b2ae8": [
+        "pdf-inline-emphasis"
+      ],
+      "341c3eca8b142cbf528d87d30bac06327308aaa72f77ff72c3bd5b7b2b561fc1": [],
+      "3d7fc646ea6a80b74392a036d966398c04046e26ae7c05180c80c471e2391a26": [],
+      "fb23fe2674b675a62fb1272458f71822d1b68e249a4cd63afd0b39a28e017220": [],
+      "135747037ce25a4f15e20985ec29d4f58af483667fe9e7f45c0f3f08c8d9810e": [],
+      "d1f67b17057d29b030909a6447a1a84422ad57790ba0a1e6e06a497fcc51536e": [],
+      "30c770cd07ce926ec3a0fa9b4cfc8ef4a8bf9ae5a25d53fa3f69836983d01069": [],
+      "6be2cdfc3fb1abe45af6e7eb5e34f78cc68bb8f88c4888fd38408a89947a3434": [],
+      "15723d67d6f49a7124af8782624eab1cd5f7142beb9b6b5d56bbc61cb8e02c5c": [],
+      "b9d1fdd23c4233a9320cbb92b7fbb75ee988824c758827b1e8daaac5298b070e": [],
+      "590354f96ea23aae0ac465ff282c79214c2e1ba9173587101eba8028eeeb4e98": [],
+      "7e74ac9542ee2b219b654b7e0d1b4af60b27d1597a5e1616af0e0a1bdadc1a9a": [],
+      "b38532a6cd28ef73ed6ff2b5cc02c23a0b1402e256707dec4482569b1d5acf2c": [],
+      "8fd6025d3c1b3a6573cf42149936e66e366d2d8abc8a0db3467f82b7bfb91387": [],
+      "36a186249f42c9bee262b2404d8f8a9574f2887309501c99cbf904a7744cb3a7": [],
+      "f46bc964388b086023f31765da97c8d384ff8e08f877883b226531dd68be8123": [],
+      "7866ec9d30ce332c318d7d229be8499882c4346dfbba706948427a4652b3a7b5": [],
+      "b05fa464bdbfd37439a34489ce058ba197724c7ca2f305d80781d3af2ddffd45": [],
+      "bd64ce86ea345b2885366cc80f9983f632f7591cfc35ff196a01f27df5524cf9": [],
+      "455c6869bd972331ae9f388b4a0da12679ea558b1c2ebde585c2e24961520100": [],
+      "389f8359328270f796c74d355712f21409267546deac4920660f26de775e346a": [],
+      "820805d860ba92522be63af64e785c11b6fea480abef93b0ee71ce4981a49c94": [],
+      "54956bd36aae253ad7c0351957e65e9de6d20ea8bf1f899a996cfc8c64c4d696": [],
+      "0de2686daa81d2d15ad7ba8febf46398a5366b9e3a53f61946637f1ed7759760": [],
+      "baaccda4fd73a00cec7256d6a91b59670bbc49a45bc01a206b645c61f51e47d4": [],
+      "78259e425e6cf152b4be962636ebd5992f19ed7490490261feb89f53b9b3e79c": [],
+      "9be78b6a3bb4185f6e5ccb3a09b12ee29ac4e796d42970283e86c83b0c62b289": [],
       "7e557a2c45a114ba2fcea7a5b6f30ea05aacba8a2302edfec477b012dc70f91e": [],
       "4f24cc540eb57043ca0dce77304722269ea78428c4f3baddc6dedf233c97314a": [],
-      "cc0c69050c079a2307b9f5ef691a107c69dd01e4a1aa0a9e09a461de21d089c3": [],
-      "5c806cd84d7d40dbcc0264396c652ff916d3e0740f021b931611e36fe1e1eea5": [],
+      "cc0c69050c079a2307b9f5ef691a107c69dd01e4a1aa0a9e09a461de21d089c3": [
+        "pdf-inline-emphasis"
+      ],
+      "5c806cd84d7d40dbcc0264396c652ff916d3e0740f021b931611e36fe1e1eea5": [
+        "pdf-inline-emphasis"
+      ],
       "9446427928f39fd32f463f91ba2797ba8a037bcfb029ddec46d9e221c68e10ed": [],
       "075cc27b156e360d87896acfb9fc059a1bea13e8c5bb38d280900876b9594522": [],
-      "a8ebf0306e89d8b91ec71802b86a2ee8784a4a055bfc3204b42659cc93c08330": [],
-      "8fce60581d21be87e71db29d5892539424cd8e79677731065334b4ec3a4242aa": [],
+      "a8ebf0306e89d8b91ec71802b86a2ee8784a4a055bfc3204b42659cc93c08330": [
+        "pdf-inline-emphasis"
+      ],
+      "8fce60581d21be87e71db29d5892539424cd8e79677731065334b4ec3a4242aa": [
+        "pdf-inline-emphasis"
+      ],
       "410f203cd310961c820ca7e2dbf2a7d36af9b6622f80bab38e09fd3773b98f86": [],
       "e18639ba7c42afa983d945038437b6b9c8ab7d157e8b7fb127b81e9c522ae0d8": [],
-      "75c8ff8e371936841874c257b713561f14472723f219e0636d9f9221c89e13bb": [],
-      "7a2f97e2399c8f36119276f355d5a7925c1552eca46a3fca385ea713e8926162": [],
+      "75c8ff8e371936841874c257b713561f14472723f219e0636d9f9221c89e13bb": [
+        "pdf-inline-emphasis"
+      ],
+      "7a2f97e2399c8f36119276f355d5a7925c1552eca46a3fca385ea713e8926162": [
+        "pdf-inline-emphasis"
+      ],
       "c82210f61231e7a4c19f60114d2159cb3d1453501ada8867e2310bd1eb8fc9f4": [],
       "2f7838a5195fa07c280dcd5e9dd2ab7ce4ff342ad5d8465b1bfcee70ae99c18c": [],
-      "3f47f262a95951f327c28793166b029ef701cb290a3d68b5e9adbb1281f6ae43": [],
-      "2a3e96d3e0f3fae1b01f7e2eb0d61015f3dda16792d6b18244cd649af3fc7212": [],
+      "3f47f262a95951f327c28793166b029ef701cb290a3d68b5e9adbb1281f6ae43": [
+        "pdf-inline-emphasis"
+      ],
+      "2a3e96d3e0f3fae1b01f7e2eb0d61015f3dda16792d6b18244cd649af3fc7212": [
+        "pdf-inline-emphasis"
+      ],
       "d2b0eb539b1f9b8a66b9d269050fa6e32e69c199838eb5cae0e2b017e16dfe68": [],
       "b2157c04a23fd8e6f2453edb4181882a05a308fe196d53cac74def8d10bbe575": [],
-      "6d91cf36652a3764382c6cf6bb17e69480d290ed34f1c13ef9a1625a2088c90a": [],
-      "ba2f72b1c356072632a31473876058e9c1be6d9fa8a54ac9257fdbc638d4c909": [],
+      "6d91cf36652a3764382c6cf6bb17e69480d290ed34f1c13ef9a1625a2088c90a": [
+        "pdf-inline-emphasis"
+      ],
+      "ba2f72b1c356072632a31473876058e9c1be6d9fa8a54ac9257fdbc638d4c909": [
+        "pdf-inline-emphasis"
+      ],
       "669dd20bc2605da5ed8c648ff7dc9fb93d263731739929c0492fbd199d0b0482": [],
       "efbbd751cda87947134673b2674d5dfe119b75932331dbac64693aa083be104a": [],
-      "3397fd6158d22acfefddbf948e428d68f20be1d46f4c9fe54aa67c8c8810d3c8": [],
-      "50092b8cb6e677a4f58495f494e355161a919c3793a18bdd640e40c7398a13a4": [],
-      "596045c6fa5e21da8c73253a1233b908dafc268cab61644ac2fc5c36d315e28e": [],
-      "fc69e5617b2f41686d02d71f29524ba9dc6f0af804c120b669426238cac5353f": [],
+      "3397fd6158d22acfefddbf948e428d68f20be1d46f4c9fe54aa67c8c8810d3c8": [
+        "pdf-inline-emphasis"
+      ],
+      "50092b8cb6e677a4f58495f494e355161a919c3793a18bdd640e40c7398a13a4": [
+        "pdf-inline-emphasis"
+      ],
+      "596045c6fa5e21da8c73253a1233b908dafc268cab61644ac2fc5c36d315e28e": [
+        "pdf-inline-emphasis"
+      ],
+      "fc69e5617b2f41686d02d71f29524ba9dc6f0af804c120b669426238cac5353f": [
+        "pdf-inline-emphasis"
+      ],
       "1b651d3dc6cf65bc6985381941647361b2ff33d8849ff82e6b8bc1e743c5899b": [],
       "793ddfbe2363347663b672cc5a8b24915b11a7731175d5185e68ba9c17d4607e": [],
-      "c611c1c568ad0c5559f38160c795301aca031b01c7b930181cd3b5efdb058222": [],
-      "ad181289cb6ee5609046876b2c9eec3525b4367c3b9ae52146ff63f909f221c7": [],
+      "c611c1c568ad0c5559f38160c795301aca031b01c7b930181cd3b5efdb058222": [
+        "pdf-inline-emphasis"
+      ],
+      "ad181289cb6ee5609046876b2c9eec3525b4367c3b9ae52146ff63f909f221c7": [
+        "pdf-inline-emphasis"
+      ],
       "f697d841f20be73254af31bc11a2bc5457239e25f2b6647556523787b75b1c89": [],
       "0ed587d0116bee10a58f3bef73da3ad4e9857ef15951f95e78da1c4a4bd4810a": [],
-      "c99901b0528c8bc37e04cb3fcf0f632c00e7e123b7a3ce307806a248a90002d6": [],
-      "26893bb65055b2ec712823ef4b8f02f944223dc45097cb3e76fb8a1330782cb6": [],
+      "c99901b0528c8bc37e04cb3fcf0f632c00e7e123b7a3ce307806a248a90002d6": [
+        "pdf-inline-emphasis"
+      ],
+      "26893bb65055b2ec712823ef4b8f02f944223dc45097cb3e76fb8a1330782cb6": [
+        "pdf-inline-emphasis"
+      ],
       "c39ff8378b657624fe08cfb1f85de0636dfcd96b57aec08e3832f9ec75c648a5": [],
       "1ecf77855cf8988168c7cdae26a67a2da90611f9af5f2d300e6c60b89c0c6dd5": [],
-      "496efb1b17238a0acd52613726830629193fc6713bb56782875a0a3e5457d54a": [],
-      "a0e522b86d5d5a9463e67f327825fc378223320f9c6206264125ccaf70f3d1be": [],
+      "496efb1b17238a0acd52613726830629193fc6713bb56782875a0a3e5457d54a": [
+        "pdf-inline-emphasis"
+      ],
+      "a0e522b86d5d5a9463e67f327825fc378223320f9c6206264125ccaf70f3d1be": [
+        "pdf-inline-emphasis"
+      ],
       "b2e9c6fd7e6ab4852e6c4b0b9d294ae0d0c09c6d89e86fe4b27753ee2fa83940": [],
       "a434214c07caf639f56582ebd54f9f653cf1a19a9e95069d0781c67132db9254": [],
-      "05de0bf25dae30caff93d8445db4e8235b4f7b2829f0a2c15453198349f1c729": [],
-      "6e06527e8434e1d6c19f752ef548d381cd60f86ddad66609511a1ed3c270c394": [],
+      "05de0bf25dae30caff93d8445db4e8235b4f7b2829f0a2c15453198349f1c729": [
+        "pdf-inline-emphasis"
+      ],
+      "6e06527e8434e1d6c19f752ef548d381cd60f86ddad66609511a1ed3c270c394": [
+        "pdf-inline-emphasis"
+      ],
       "ec18bd60617ccfed6eb50f7f5dac93b263d475e422f772cae3fc0d6b588163e4": [],
       "c5e0e346195ddc3fac9ca11424caf8e93bbc4e55c3f34dacb3e499b812bf9161": [],
-      "c63d725ac8c2de01063c0fdcb204adaa37682f37279c552c85458efc04438b11": [],
-      "def60ec2f4e9aa8a034329e68b8815dd35700cd0359818f618848a72ec560c04": [],
+      "c63d725ac8c2de01063c0fdcb204adaa37682f37279c552c85458efc04438b11": [
+        "pdf-inline-emphasis"
+      ],
+      "def60ec2f4e9aa8a034329e68b8815dd35700cd0359818f618848a72ec560c04": [
+        "pdf-inline-emphasis"
+      ],
       "3f7da43ed1b8cef0bb9475a4aaf08f20f578c3d72fd39de090932efc7e3aea9d": [],
       "cdb838900d86582717870d318022bef98a8626b6cbae07c85e860240be8cb519": [],
-      "4cf1444394cb4f453dba995067f5b25bbe0fc72c61315757e243d5044da240dc": [],
-      "3bbd41bbc67b27672b89912f9723e8f144edb740164688147724dbe9bedc44cc": [],
+      "4cf1444394cb4f453dba995067f5b25bbe0fc72c61315757e243d5044da240dc": [
+        "pdf-inline-emphasis"
+      ],
+      "3bbd41bbc67b27672b89912f9723e8f144edb740164688147724dbe9bedc44cc": [
+        "pdf-inline-emphasis"
+      ],
       "e96f6fcc62e83fa79ce58c2d014ddc8a65b858118ddce3fc14811f98c93552b0": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "9fd23716adc82717b07dcd9e3ca93e167c8c50c0aa52b521b15684deef936763": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "bd529abd1420ffc8485d265ee9c13332afc1fcc2cad96a64f196fad0510008eb": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "baf00b16a1ce3546c8e0c28fceb02f4a742f676cce400f18b67b0ba3925e4d93": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "8bfa254924baf373ac027c136473384d9189b3d7e6532ef5d77c67e3cc240c50": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "d520e7ace34e99ee30ef9be7a2ca9be0e5a130e459d7f158c2f98acd864d06d2": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "49419ec9ec88803b1bbf4cb0764aadbbb6d28bf89df52a9a1f68a40d06e8dbfd": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "72d921080b985d09df3c4938b7f87a81d21ecc5dfdc4e53446c7667eb5d9d177": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "5f831476330a8d3512b66e73aa3e6a165c2ee2e21563d86964e96c030f1429fd": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "ad1c3aac22b398bfd07fce5d2f8d921ea165718c19c57424b54f176dd86ebd83": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "f2e6bacbbc1b408f48e59d3d3ada874b614b6a95dd68f26d2b88040a73cd158b": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "1590bfb63d772c8f30cf58a12d7d4fd4d716bb5524f5d1c3b98d123cbd890ca9": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "25f752116bd439e2d6ff73eb477e300b8ee82ac6ff5c1e7b19e74adbb82410c8": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "e6a0adf2af12506fdf5982d291c1240dd52ad6d80b079e921ce240a4403525a9": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "717a4049f9e546d53fa0b7e8536055f08134252d8e2258622221031d6a9ae51b": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "2256929dbb2f761888d7cc462d7c40d79e2a41c1a280225f0d855ff783940a5a": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "89a239734bb43804de1dddf0dc4b9d2920ed6f1b0f9155dc9697b21cd176be9d": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "945a7594d7bc8401f3c3437ddd68b4716027467a9dc6208a7fcac98db5ea1206": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "5ca01a6f0b23125cc234652de41ae520edcff3b323953e65a9a8ef555c673585": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "0d2712b4dad5e68d6555c15bf609b89ce585e71d1fa4f0ef31f8926a135078be": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "33046132ac0181f17c1e12f8d2c59c977e38cb305232ecb086251af67607bb80": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "b1f9bba769c27cd428e5f5dcdd63e5c08905750bc428174157fd8e01cdf4d534": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "a027e785e9d1b842b1d04592fa26951822230ecb00d864bd15f2c6b3cb3b9eda": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "9e4f667ede097c06c37f5b2578c3fe88b2cbc43d3fb533f8405416717d8c0b41": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
-      "5f2dd037a7d9171b6faf7612a88005bf5e0a3f778d490df61b4cb85856225499": [],
-      "dbaaf39dc53cdd5912f2851a185d2afb25f27c42a3c21ecf6bca6ed08886f814": [],
-      "eda074f1e7cf374f8e5fa14ffa501b9d911aef5b2eb0ecae55a85d0079f919e3": [],
-      "e9678107d1450df77c4c0670c6e353588e97067cab01ee8fd40c21c424acacb9": [],
-      "21f48a0f4438d4f968987b5ed5cee23ee3be187146a46ec3f6bc048a36a8f391": [],
-      "4ed54922f4563b872648ae82e065bbc792b0bc2b7c13935c73ed452315df4a4d": [],
-      "f82278b61607dc413ed05b80a03afaa88a38635fbea217fddb1f85004c096a47": [],
-      "a22ff554532dca7806d5a1d75ecbacf62b475abd4f1feeee0e7510393a5a8ce2": [],
-      "cc8972f5c1a9afebcd14fd8db70f998c6f48050062593ca8caaf7a9728300847": [],
-      "1a5b0f937d4ca9e3b0de4c674b2214a00410dc33590547b81b196b29009ad7bb": [],
-      "c9db32d563a25ad52cbe1b6280c4f56d05122a89b640fe85f49e38bee3dc328e": [],
-      "a1d316f8b91de419024435fc3d92b72d1f8ed8cf6242ba8065e97f598934e813": [],
-      "114c093e86ea643d2567ec4644e00a7d43e42359e42e6be299f7a0c53f68baab": [],
-      "84ee2ac2a25103eb30067e3874a9ec58864dd6fe249b295cf8e9b116bdd0c309": [],
-      "8ff3472faf0266d6db0b9dd0e5ebe2be6f60a72b1ddec4785397458de5b32909": [],
-      "51beaf794826b69d9a64f179383d99856c5a4fb49d4282c30d4312f303101b1c": [],
-      "1732d71acb3c4a3ce43386f78aaa28174f80081a4d6bea8a243143c8425a69b5": [],
-      "109b2ba0ac6b0f37ff9d0c69cc09ae91d3ce7154fcdc0d1b528d817a038fa395": [],
-      "17d020656f68404ad597acde73209e5c828614fc31f730b31f04ce4bc20aa4b2": [],
-      "cf3554542c0fdd6bba173e965a8b144c7c43875426e946c800ffb3c0a22895e6": [],
-      "1ed406bac05edbd276eb2ae3153a34592a6552fd82e4b4fe108c82491ecf43e1": [],
-      "65048cbcef6a934b41fc3c4d2a7d469f964335a185585305d6aa3e40f1220e29": [],
-      "fd8e5b35198666db752e68251602fe7215084b5bd07a01356756a0b6b997c20b": [],
-      "996167cd44696bfc008d9d072a07caf44479fe10a581c59da93edbd4ce26b04b": [],
-      "d7d88182b74194282145bb17ca4ece558bafdaa70b851a7fa004ee2432a482db": [],
-      "dc8b26c00b06585d223043919d5391e3c7e19e533ca6dee68e13922e33865e0e": [],
-      "9ef0e5171fbceaf2bab0e38ca11be3a9918630183fd9e790ee4ef4adc8d399ce": [],
-      "563e03aee7e04b599622936e0b9c911f8145342b07bb2d17831b6ba785eb7fc9": [],
-      "6a663b342730f21464dc4ccb4398a875695e971314e8650f6d527daf0e3f4ec3": [],
-      "f4531c163bec63f49f0328917f212c484bff61f7cb9d949d761ef4118b91fce8": [],
-      "4e6a53f744e33f5fab36b66bde3bbaee548ee984738ff1233788987d2ba9a759": [],
-      "79e7e29f9a88ffd0148b4bf764a741b7360a9dac07df3e45614e044b59035379": [],
-      "90ef848769651b338e4bdc927e4846df7c1b642c45ed29722b358622c3f79dc4": [],
-      "796a0cb93d3c445fb2ef89fd7d838993b9061dead6c4d2cc157996aa05e1a4e6": [],
-      "62e5dd4e513ececadda36ac1532a8e3032c01f9f28727f0664405e65e4215fab": [],
-      "0216f53e2b45bfbb8b5fd786d834fec765616f75f0ac67a8d96bd5a46da6fc71": [],
-      "0d61fe9017581bc15a7fac0da510e5f3105da8917b1eb0b88f619f85c5c30d94": [],
-      "19e1e8349f7d4dfe94c34b0b6fae0b2073071de09fbecb738d5452288413060c": [],
-      "efe05c095eb406996ad5e70ede4fb174a3dd3bf45ebc49d5099832912137c3fb": [],
-      "63e3c48084e1fa9ecbc3bc5d33898817930bfc6ae176747d054ed85a04a8ac65": [],
-      "60f9fc03f58b87a7e0016c8b9790e7ce7e465967b3bed4009c1a4fbfc56ff289": [],
-      "79703230cc0708d87c625891a2227cbc17f9599834e544047639570d1c11f9a6": [],
-      "eca0f35c10ae8222f8b3a141a22ed7e9da2e15c59973112bea04406732d8f725": [],
-      "bf3eaec8184db8e2487c1742f081b15c5589eafadc8079f04660e58ceb425b63": [],
-      "d900ff9e2d2a26ec9a463113589eba0f462ac2d65794bf1ad6877889a4f3a9c3": [],
-      "a5ca3bf6172a93f60371964c25071e7bba44dbbda772a5ea1c438bda1b924292": [],
-      "2ecd069dfea2c3bf90442caf0055b3e8a44bad94f389e4550ffd9322bb2d717f": [],
-      "1e5a7e20a4b551fc046cb0631852c9df7fcbbd73b1738a8af6e1b65ac2a63334": [],
-      "3fe4dcdaec701168d4b9e07bf81acf443e1b3312c6015ecdcbf1b40285ab67f0": [],
-      "137d1a37ee14efd15597c9e8820e8c94f7122c827fb54ae478437427c0448dc4": [],
-      "d743d2330e2334e9c3479b789536ea1fdfcd590b63b603c2af771f9751f98661": [],
-      "eeb0d51e32030c3f6efcf1c0affae00b1ea60828c0e4ab2ed38fdc1c34eb0cf7": [],
-      "39236f37a9cd2f14b056e7d3b935c41cd7fdb14d57aa3343d6cc65d3629a89b3": [],
-      "bd5ce48fbf17471519b22947f54ee057054aee9ffe4d1a72c993bd58606c951e": [],
-      "f1faf7e027434dfc42d5a8697eefa6cdc4782fc9acc29cf566bba7d0df8cb0da": [],
-      "0db421ee1e759490aed4e41bdee7881e16051ccdcd7654068eb700309066249a": [],
-      "5055b11823c3b2b9549c06dfebd0dff3c09597825e5c9653701b9def6f9e00ac": [],
-      "fe040abd0001d2fe440ac438ab50e40ffa0edf1e6f6673b4daec9d05f35d209e": [],
-      "47ef5382eac3d6cef821145e3e9462ae8f96b5f3ac30f90f8b821eacd859a533": [],
-      "c2f00352db03624d825e833703e2824f6e2be2fd02ee22bbb50ca7459f3d7e5c": [],
-      "ff861142fb52a31ea05f2bb067a2be7be7f6b972dc0b16f7e0d9e1821713fd6b": [],
-      "29c8aaa2af75ede267531cb928ca4e93f526c5297c25b0160d3db2c656466b5c": [],
-      "e4c4f0abb3a4dfb113343bdf9ebc180c4c768003cdda0861739b9fae306ff9ac": [],
-      "e48376d4b49a3db6535c8120803c81825c0c173419955b924c49d042b3f67b40": [],
+      "5f2dd037a7d9171b6faf7612a88005bf5e0a3f778d490df61b4cb85856225499": [
+        "pdf-inline-emphasis"
+      ],
+      "dbaaf39dc53cdd5912f2851a185d2afb25f27c42a3c21ecf6bca6ed08886f814": [
+        "pdf-inline-emphasis"
+      ],
+      "eda074f1e7cf374f8e5fa14ffa501b9d911aef5b2eb0ecae55a85d0079f919e3": [
+        "pdf-inline-emphasis"
+      ],
+      "e9678107d1450df77c4c0670c6e353588e97067cab01ee8fd40c21c424acacb9": [
+        "pdf-inline-emphasis"
+      ],
+      "21f48a0f4438d4f968987b5ed5cee23ee3be187146a46ec3f6bc048a36a8f391": [
+        "pdf-inline-emphasis"
+      ],
+      "4ed54922f4563b872648ae82e065bbc792b0bc2b7c13935c73ed452315df4a4d": [
+        "pdf-inline-emphasis"
+      ],
+      "f82278b61607dc413ed05b80a03afaa88a38635fbea217fddb1f85004c096a47": [
+        "pdf-inline-emphasis"
+      ],
+      "a22ff554532dca7806d5a1d75ecbacf62b475abd4f1feeee0e7510393a5a8ce2": [
+        "pdf-inline-emphasis"
+      ],
+      "cc8972f5c1a9afebcd14fd8db70f998c6f48050062593ca8caaf7a9728300847": [
+        "pdf-inline-emphasis"
+      ],
+      "1a5b0f937d4ca9e3b0de4c674b2214a00410dc33590547b81b196b29009ad7bb": [
+        "pdf-inline-emphasis"
+      ],
+      "c9db32d563a25ad52cbe1b6280c4f56d05122a89b640fe85f49e38bee3dc328e": [
+        "pdf-inline-emphasis"
+      ],
+      "a1d316f8b91de419024435fc3d92b72d1f8ed8cf6242ba8065e97f598934e813": [
+        "pdf-inline-emphasis"
+      ],
+      "114c093e86ea643d2567ec4644e00a7d43e42359e42e6be299f7a0c53f68baab": [
+        "pdf-inline-emphasis"
+      ],
+      "84ee2ac2a25103eb30067e3874a9ec58864dd6fe249b295cf8e9b116bdd0c309": [
+        "pdf-inline-emphasis"
+      ],
+      "8ff3472faf0266d6db0b9dd0e5ebe2be6f60a72b1ddec4785397458de5b32909": [
+        "pdf-inline-emphasis"
+      ],
+      "51beaf794826b69d9a64f179383d99856c5a4fb49d4282c30d4312f303101b1c": [
+        "pdf-inline-emphasis"
+      ],
+      "1732d71acb3c4a3ce43386f78aaa28174f80081a4d6bea8a243143c8425a69b5": [
+        "pdf-inline-emphasis"
+      ],
+      "109b2ba0ac6b0f37ff9d0c69cc09ae91d3ce7154fcdc0d1b528d817a038fa395": [
+        "pdf-inline-emphasis"
+      ],
+      "17d020656f68404ad597acde73209e5c828614fc31f730b31f04ce4bc20aa4b2": [
+        "pdf-inline-emphasis"
+      ],
+      "cf3554542c0fdd6bba173e965a8b144c7c43875426e946c800ffb3c0a22895e6": [
+        "pdf-inline-emphasis"
+      ],
+      "1ed406bac05edbd276eb2ae3153a34592a6552fd82e4b4fe108c82491ecf43e1": [
+        "pdf-inline-emphasis"
+      ],
+      "65048cbcef6a934b41fc3c4d2a7d469f964335a185585305d6aa3e40f1220e29": [
+        "pdf-inline-emphasis"
+      ],
+      "fd8e5b35198666db752e68251602fe7215084b5bd07a01356756a0b6b997c20b": [
+        "pdf-inline-emphasis"
+      ],
+      "996167cd44696bfc008d9d072a07caf44479fe10a581c59da93edbd4ce26b04b": [
+        "pdf-inline-emphasis"
+      ],
+      "d7d88182b74194282145bb17ca4ece558bafdaa70b851a7fa004ee2432a482db": [
+        "pdf-inline-emphasis"
+      ],
+      "dc8b26c00b06585d223043919d5391e3c7e19e533ca6dee68e13922e33865e0e": [
+        "pdf-inline-emphasis"
+      ],
+      "9ef0e5171fbceaf2bab0e38ca11be3a9918630183fd9e790ee4ef4adc8d399ce": [
+        "pdf-inline-emphasis"
+      ],
+      "563e03aee7e04b599622936e0b9c911f8145342b07bb2d17831b6ba785eb7fc9": [
+        "pdf-inline-emphasis"
+      ],
+      "68d8ee4991ae2297edd212a4a14ece50a6d0b8007553fbe1763e3f999ad8d4b5": [
+        "pdf-inline-emphasis"
+      ],
+      "ddfd3940acf7af216534060c5d02860dc367cfddd7fb4f816f55e1d2c5aecc06": [
+        "pdf-inline-emphasis"
+      ],
+      "7d8b3e9dbc42afc60a701cd7eaa3b3d66de019331b792f29b7b0ba5be400e517": [
+        "pdf-inline-emphasis"
+      ],
+      "19e5390f7f4be5055266cd789d694637a5171736715dd5ded1422f487c544887": [
+        "pdf-inline-emphasis"
+      ],
+      "0943ccd4121adf605715227be1856b8545118883a42f6b400e8565fcf2eef201": [
+        "pdf-inline-emphasis"
+      ],
+      "bcb66c5c65bb70ff0a9ea36d804bc3e7d761c174f7b064fd0d79881187aeaa1b": [
+        "pdf-inline-emphasis"
+      ],
+      "e23bcb2acd2fa07abe56632161b4e7854cd13d0ad974f6654cfef28c6e639161": [
+        "pdf-inline-emphasis"
+      ],
+      "ca7164bbcd3fc26e1c84d03521749a717ab570a45372092bf346d26ea6f9fa5f": [
+        "pdf-inline-emphasis"
+      ],
+      "46f34854a5ef413ba52a42d62d9fe836f8f92f3ccde11d8e9fc3c30f5c8d546e": [
+        "pdf-inline-emphasis"
+      ],
+      "f46b0a651b30baa0f095bbf0c5037bfad3ae9e975d711c7038fbffcd6c3e3fea": [
+        "pdf-inline-emphasis"
+      ],
+      "8a93b4ff6d54431ec4bda6cc51a2c7b914b2d00baf3c9bc13b3a1f1e28d3fa39": [
+        "pdf-inline-emphasis"
+      ],
+      "41f095618b8fbcc0724b3ef09077a9cd541ae2ada658453d37b4a5ff07c37f21": [
+        "pdf-inline-emphasis"
+      ],
+      "17e18146e58643b1afda1fa5182f245559c2cfe51005bce9cb4d2ef8d388925d": [
+        "pdf-inline-emphasis"
+      ],
+      "d0527a4ea483e93bb4183be67573a1c9f1dbce94205aefedfbf0ba5d5fbfba1d": [
+        "pdf-inline-emphasis"
+      ],
+      "2874220c784959d3f39fc8db22e86bf05e3d0a988710f5cae4190db6c82cfc3a": [
+        "pdf-inline-emphasis"
+      ],
+      "112af7103ee9ea3da548c3370d6585b17f6ed12aad7dc6ad94106f7d34305a65": [
+        "pdf-inline-emphasis"
+      ],
+      "5291ef16ff49c59964c8d1ceb4c46dec7ea44ec55d5f26cf31dfb59c1dbf3bba": [
+        "pdf-inline-emphasis"
+      ],
+      "f0000163cc148ddc6b65bebe4cee1c8c4f0bfdc2a65108c2d238cab8a9222a27": [
+        "pdf-inline-emphasis"
+      ],
+      "081813392e61b4b068544195ee0cf14984ba61fb1deebd6b4776da157bd16e44": [
+        "pdf-inline-emphasis"
+      ],
+      "7b14be66053a483717e524243819171beadfb5528a5048073777fa54672af3ab": [
+        "pdf-inline-emphasis"
+      ],
+      "fc39b8722ceaf015e8ac52f55752fcd968da6cdd4fd049ca658c6b78b2b356fe": [
+        "pdf-inline-emphasis"
+      ],
+      "2885c25c9c43b966cd332a65648dcb2e27228c3eb34e83ee06f009a934d48066": [
+        "pdf-inline-emphasis"
+      ],
+      "4cea481296bff0134b30f68c1a2db8063003cc82cf01bad0e2c1a8a8f232813e": [
+        "pdf-inline-emphasis"
+      ],
+      "44fa8459101dec75f3319cd9d0665b17abd3a4012465066832040faff541470f": [
+        "pdf-inline-emphasis"
+      ],
+      "dd7df109802913a67492ba2105c06d379669cbee239540215550a08ddabbb27b": [
+        "pdf-inline-emphasis"
+      ],
+      "4aca0d9183d2e13353ec454b19ad3220b2280b60d701e4b62f8c8116d37bcb24": [
+        "pdf-inline-emphasis"
+      ],
+      "7b3d3713aed28ab526bc28eb056fcd90e577361035dd916960f4201499302e3f": [],
+      "ba43d779baa190c3b3e39f984cfb86f3b957b051fa47fa2bbffafed0a9087129": [],
+      "dd3335f642fdeb27b17765c4cb000498c553c9e45f903acdaaabd047540d2784": [],
+      "eff39dc24aee33174ecfd224da29156e2d2955697dd465ba58af2afdeda0576f": [],
+      "8cc949fc1e2b6ea8a19531fe3af78f74ceaee9e6f1f4afccaa7aa5edfcf1b065": [],
+      "ff424956acd47618926cbf4beda9bed541e343b2b3f995d794b76e87183d1da2": [],
+      "8181811d38ba43411558477702de5ac59fcc2b1d3446693721bd6111a009daaf": [],
+      "608de3c414c609c26450db3a09a4a2c50fe9ce2c20a16b9d1414e0fd2c340856": [],
+      "bc4b4e0930883aa2faf2653158a9c5f2b7538f7196945e486c4c2d12d6de9b38": [],
+      "e8f1cde1118ebe5da726c8b9b78cf16045ea62dc9b36c030517e34bb3ac31642": [],
+      "c04e4b73848033e772d1cc393430baf3e845f824d1141466941653085a91329d": [],
+      "2449b95beba43b2326c936da895583a836380137507334149cfa398da46ba3a6": [],
+      "60f9fc03f58b87a7e0016c8b9790e7ce7e465967b3bed4009c1a4fbfc56ff289": [
+        "pdf-inline-emphasis"
+      ],
+      "79703230cc0708d87c625891a2227cbc17f9599834e544047639570d1c11f9a6": [
+        "pdf-inline-emphasis"
+      ],
+      "eca0f35c10ae8222f8b3a141a22ed7e9da2e15c59973112bea04406732d8f725": [
+        "pdf-inline-emphasis"
+      ],
+      "bf3eaec8184db8e2487c1742f081b15c5589eafadc8079f04660e58ceb425b63": [
+        "pdf-inline-emphasis"
+      ],
+      "d900ff9e2d2a26ec9a463113589eba0f462ac2d65794bf1ad6877889a4f3a9c3": [
+        "pdf-inline-emphasis"
+      ],
+      "a5ca3bf6172a93f60371964c25071e7bba44dbbda772a5ea1c438bda1b924292": [
+        "pdf-inline-emphasis"
+      ],
+      "2ecd069dfea2c3bf90442caf0055b3e8a44bad94f389e4550ffd9322bb2d717f": [
+        "pdf-inline-emphasis"
+      ],
+      "1e5a7e20a4b551fc046cb0631852c9df7fcbbd73b1738a8af6e1b65ac2a63334": [
+        "pdf-inline-emphasis"
+      ],
+      "3fe4dcdaec701168d4b9e07bf81acf443e1b3312c6015ecdcbf1b40285ab67f0": [
+        "pdf-inline-emphasis"
+      ],
+      "137d1a37ee14efd15597c9e8820e8c94f7122c827fb54ae478437427c0448dc4": [
+        "pdf-inline-emphasis"
+      ],
+      "d743d2330e2334e9c3479b789536ea1fdfcd590b63b603c2af771f9751f98661": [
+        "pdf-inline-emphasis"
+      ],
+      "eeb0d51e32030c3f6efcf1c0affae00b1ea60828c0e4ab2ed38fdc1c34eb0cf7": [
+        "pdf-inline-emphasis"
+      ],
+      "39236f37a9cd2f14b056e7d3b935c41cd7fdb14d57aa3343d6cc65d3629a89b3": [
+        "pdf-inline-emphasis"
+      ],
+      "bd5ce48fbf17471519b22947f54ee057054aee9ffe4d1a72c993bd58606c951e": [
+        "pdf-inline-emphasis"
+      ],
+      "f1faf7e027434dfc42d5a8697eefa6cdc4782fc9acc29cf566bba7d0df8cb0da": [
+        "pdf-inline-emphasis"
+      ],
+      "0db421ee1e759490aed4e41bdee7881e16051ccdcd7654068eb700309066249a": [
+        "pdf-inline-emphasis"
+      ],
+      "5055b11823c3b2b9549c06dfebd0dff3c09597825e5c9653701b9def6f9e00ac": [
+        "pdf-inline-emphasis"
+      ],
+      "fe040abd0001d2fe440ac438ab50e40ffa0edf1e6f6673b4daec9d05f35d209e": [
+        "pdf-inline-emphasis"
+      ],
+      "47ef5382eac3d6cef821145e3e9462ae8f96b5f3ac30f90f8b821eacd859a533": [
+        "pdf-inline-emphasis"
+      ],
+      "c2f00352db03624d825e833703e2824f6e2be2fd02ee22bbb50ca7459f3d7e5c": [
+        "pdf-inline-emphasis"
+      ],
+      "ff861142fb52a31ea05f2bb067a2be7be7f6b972dc0b16f7e0d9e1821713fd6b": [
+        "pdf-inline-emphasis"
+      ],
+      "29c8aaa2af75ede267531cb928ca4e93f526c5297c25b0160d3db2c656466b5c": [
+        "pdf-inline-emphasis"
+      ],
+      "e4c4f0abb3a4dfb113343bdf9ebc180c4c768003cdda0861739b9fae306ff9ac": [
+        "pdf-inline-emphasis"
+      ],
+      "e48376d4b49a3db6535c8120803c81825c0c173419955b924c49d042b3f67b40": [
+        "pdf-inline-emphasis"
+      ],
       "81a9c32ebedd91792518067d2be33aec75fff8cab1e039dbb5965537f69f40c2": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "066653cd8130e5d39ea1aa98397f53c92b569087d80888fbf89c42628c3da000": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "9077be46277db90cb88a4619e24b434222f27729f3011a906f2973e100b207ad": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "7937e726007a81822e0e857427b09a1fd4aa1cdf6125f8ea834ae477d40dd0ad": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "2d1d00e8a38f6c0e327f05dac0fcc4ae0cf6446f02feafa5256146dcecbdde04": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "e23efe728c4666c7999967abf2e75aea8ba96b8b2edcca4bc1071107e2b3359e": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "edcdb9bd178817073ccff95b271cbbeceb8a5f1afe6577a191828dd6574e3cd9": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "5ef3420c0f6f949944e7588ca5ae1295bd5cdc6451324b3b6f3ce3884bcd5004": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "d2f627918942abb8fa66949f87397a08d62875c022809f991c553f7b1377ad3a": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "cf0b4a2f574b8892d05e33e9f550512e1fd31288fde58ae56f8c256d5a9a8b51": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "f04100249bda2cd90df400eace84742751ea05851efdb8321973038f7f9ae02e": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "41fb117b15761528cb61c136996a2760dab4f13fb98057ea7d840c8c7ad84f53": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
-      "db1a818f68b4c6f685eb6e43e42351733377be5d43d4fe55cea814ea115b309a": [],
-      "0cf57bbe81e17a70786c44b25b3557f300cc89616954d5ff2fae4dcda01aa86e": [],
-      "b559c369bb55a8dd68215245d5abdf76252970d268a4f4e9dcea7d562e1af2ce": [],
-      "dadf8b60fa3ec9b054e1367893fb5ed065c7ee35b187b2cb1bad0a29ef100c9f": [],
-      "f82712231e18698b1a630cf5efa4b121a220a158bee9fbd3b68b449823615e9b": [],
-      "4e82cae9d75076f1b2f9e8289db63c967a2f5cbf7fc1a3a6ffa11ad5d14b5cf8": [],
-      "161ad39d70605d638441869db63d3d11f874bfedf54a1c48ab19e2b2d89b7cf5": [],
-      "1571cf761a52f04b445a5592b786c5ee6ad032f4b2f1db30b56a797f692a5673": [],
-      "e2c572ed2f69cbc7fe6e77d516ef871b3713e1c727f10953c03a21fccebb15aa": [],
-      "b74f6a64459016849ab8d5ec24b1bb7356246d24ce56bce188007233e2bf2131": [],
-      "8351b6eddf044a3280214235ff0435ec0b0ea7a58e0704d050306ff9a6db3db9": [],
-      "4dd5951334cb05b3931ce2a91d272d816bd36a012e039e16cfb9873e273e38b1": [],
+      "db1a818f68b4c6f685eb6e43e42351733377be5d43d4fe55cea814ea115b309a": [
+        "pdf-inline-emphasis"
+      ],
+      "0cf57bbe81e17a70786c44b25b3557f300cc89616954d5ff2fae4dcda01aa86e": [
+        "pdf-inline-emphasis"
+      ],
+      "b559c369bb55a8dd68215245d5abdf76252970d268a4f4e9dcea7d562e1af2ce": [
+        "pdf-inline-emphasis"
+      ],
+      "dadf8b60fa3ec9b054e1367893fb5ed065c7ee35b187b2cb1bad0a29ef100c9f": [
+        "pdf-inline-emphasis"
+      ],
+      "f82712231e18698b1a630cf5efa4b121a220a158bee9fbd3b68b449823615e9b": [
+        "pdf-inline-emphasis"
+      ],
+      "4e82cae9d75076f1b2f9e8289db63c967a2f5cbf7fc1a3a6ffa11ad5d14b5cf8": [
+        "pdf-inline-emphasis"
+      ],
+      "161ad39d70605d638441869db63d3d11f874bfedf54a1c48ab19e2b2d89b7cf5": [
+        "pdf-inline-emphasis"
+      ],
+      "1571cf761a52f04b445a5592b786c5ee6ad032f4b2f1db30b56a797f692a5673": [
+        "pdf-inline-emphasis"
+      ],
+      "e2c572ed2f69cbc7fe6e77d516ef871b3713e1c727f10953c03a21fccebb15aa": [
+        "pdf-inline-emphasis"
+      ],
+      "b74f6a64459016849ab8d5ec24b1bb7356246d24ce56bce188007233e2bf2131": [
+        "pdf-inline-emphasis"
+      ],
+      "8351b6eddf044a3280214235ff0435ec0b0ea7a58e0704d050306ff9a6db3db9": [
+        "pdf-inline-emphasis"
+      ],
+      "4dd5951334cb05b3931ce2a91d272d816bd36a012e039e16cfb9873e273e38b1": [
+        "pdf-inline-emphasis"
+      ],
+      "6a663b342730f21464dc4ccb4398a875695e971314e8650f6d527daf0e3f4ec3": [
+        "pdf-inline-emphasis"
+      ],
+      "f4531c163bec63f49f0328917f212c484bff61f7cb9d949d761ef4118b91fce8": [
+        "pdf-inline-emphasis"
+      ],
+      "4e6a53f744e33f5fab36b66bde3bbaee548ee984738ff1233788987d2ba9a759": [
+        "pdf-inline-emphasis"
+      ],
+      "79e7e29f9a88ffd0148b4bf764a741b7360a9dac07df3e45614e044b59035379": [
+        "pdf-inline-emphasis"
+      ],
+      "90ef848769651b338e4bdc927e4846df7c1b642c45ed29722b358622c3f79dc4": [
+        "pdf-inline-emphasis"
+      ],
+      "796a0cb93d3c445fb2ef89fd7d838993b9061dead6c4d2cc157996aa05e1a4e6": [
+        "pdf-inline-emphasis"
+      ],
+      "62e5dd4e513ececadda36ac1532a8e3032c01f9f28727f0664405e65e4215fab": [
+        "pdf-inline-emphasis"
+      ],
+      "0216f53e2b45bfbb8b5fd786d834fec765616f75f0ac67a8d96bd5a46da6fc71": [
+        "pdf-inline-emphasis"
+      ],
+      "0d61fe9017581bc15a7fac0da510e5f3105da8917b1eb0b88f619f85c5c30d94": [
+        "pdf-inline-emphasis"
+      ],
+      "19e1e8349f7d4dfe94c34b0b6fae0b2073071de09fbecb738d5452288413060c": [
+        "pdf-inline-emphasis"
+      ],
+      "efe05c095eb406996ad5e70ede4fb174a3dd3bf45ebc49d5099832912137c3fb": [
+        "pdf-inline-emphasis"
+      ],
+      "63e3c48084e1fa9ecbc3bc5d33898817930bfc6ae176747d054ed85a04a8ac65": [
+        "pdf-inline-emphasis"
+      ],
       "0c766b51e632bfc8ee08a4709790ada84474c333c68a99b4906a9d7550b78ea3": [],
       "0af4022248a0d95c3c65cafe03e12f5ebe8e4f76f298d6863b4e150b1bc8173a": [],
       "88521659b603e918ac2545e14e8fc2e298d6f33995e641e6dd809cd68f7a08a0": [],
@@ -4750,52 +5788,111 @@
       "7b58643593c2924116ae38c400b92b6a0c105595474f01e22f18f06e6c32e3d0": [],
       "9433f79dec9426658c1dcdb5bc1244011482f23356a8313a57ea214210767f04": [],
       "9022f587d602368e2a0a191e50a4ea124ad42a953366745f096e68741ac81d04": [],
-      "971235d9c10d6ac892c576ec992a8a8fe6baead57ba572e4865f9bbff8d38ba7": [],
-      "b0be47c656a547649c98e296aa058e2dd26751f61620da4a419c9f9b8c5fef71": [],
-      "6b1b02c7886988be661dd8408b455b5550a690e6e5e6aba607e75d0e62b2df60": [],
-      "85262c337f9547fa94694e541241ccc4bdbad4162b3a101d3aa332bc01e2afaa": [],
+      "971235d9c10d6ac892c576ec992a8a8fe6baead57ba572e4865f9bbff8d38ba7": [
+        "pdf-inline-emphasis"
+      ],
+      "b0be47c656a547649c98e296aa058e2dd26751f61620da4a419c9f9b8c5fef71": [
+        "pdf-inline-emphasis"
+      ],
+      "6b1b02c7886988be661dd8408b455b5550a690e6e5e6aba607e75d0e62b2df60": [
+        "pdf-inline-emphasis"
+      ],
+      "85262c337f9547fa94694e541241ccc4bdbad4162b3a101d3aa332bc01e2afaa": [
+        "pdf-inline-emphasis"
+      ],
       "5d3272a0e52e61a78cfc04dfbc64a052901d26d24c3711168b48147ed3f33dd9": [
+        "pdf-inline-emphasis",
         "sc-cat-06-01"
       ],
       "c24ce28238a928aa399c4dd3cf0515ad6c0f34a9a71437723bd5729c51175738": [
+        "pdf-inline-emphasis",
         "sc-cat-06-01"
       ],
-      "1c599e54d17f5e1ccfb0a2fbc004513713a3884936445ba14f262e2b0aa7aae8": [],
-      "b58a29b993b88fbaddcdf2b186cb9bb63972475e46b7455549a8a93369392b9b": [],
-      "26999028cc626984f3b6aaebb9a0cfa9d141f958b2ce5894babe99e20d3b6caf": [],
+      "1c599e54d17f5e1ccfb0a2fbc004513713a3884936445ba14f262e2b0aa7aae8": [
+        "pdf-inline-emphasis"
+      ],
+      "b58a29b993b88fbaddcdf2b186cb9bb63972475e46b7455549a8a93369392b9b": [
+        "pdf-inline-emphasis"
+      ],
+      "26999028cc626984f3b6aaebb9a0cfa9d141f958b2ce5894babe99e20d3b6caf": [
+        "pdf-inline-emphasis"
+      ],
       "d205bc5497064a6bf7335fc1b0f39d0396303f25e2fb66cbe8ab4daf336fd6c9": [
+        "pdf-inline-emphasis",
         "cover-08-paper"
       ],
-      "6ede23904c7d3fdeb9aa10b4cd470f8933126fb747fd1f44f309b029eaadfc84": [],
-      "afee218172a4377398cc81d61006015b044ff010d2aea6466e7d6122b21018b8": [],
-      "5bd62148a351938b93a5a1127b1b7ba25478ad0d008dc8fd375cc8b19bc9e0d0": [],
-      "cff7bc3fe2a1094f64df5f76429529e56ba82a2ca4e8801f40da1b9bda50afd0": [],
-      "20a0364c599a150877a7d25c287aa03838c264b1bd70bcef3146eded2de82cb6": [],
-      "6b3831beba656a74b9a8ee01c30576e8f869ded755b89117f2d42e7c3bd59bac": [],
-      "646e23ef167dc92757ea3db04bd351219f6d1a1fd4c36a534bf0b6fa2ec647fc": [],
-      "3fe40bcc5101be09b1c5008137a085dcb9e2b4ba9e74a1464b67445648bf4dd4": [],
-      "361225c6de34ceaebfd7dcd4ac3308aadfae13fee77bc8e7a6d3c6c58e014815": [],
-      "120dcf90d50293e78bda04920a4ce7a6fe5780073c8f8ec1209968a0e98c947e": [],
+      "6ede23904c7d3fdeb9aa10b4cd470f8933126fb747fd1f44f309b029eaadfc84": [
+        "pdf-inline-emphasis"
+      ],
+      "afee218172a4377398cc81d61006015b044ff010d2aea6466e7d6122b21018b8": [
+        "pdf-inline-emphasis"
+      ],
+      "5bd62148a351938b93a5a1127b1b7ba25478ad0d008dc8fd375cc8b19bc9e0d0": [
+        "pdf-inline-emphasis"
+      ],
+      "cff7bc3fe2a1094f64df5f76429529e56ba82a2ca4e8801f40da1b9bda50afd0": [
+        "pdf-inline-emphasis"
+      ],
+      "20a0364c599a150877a7d25c287aa03838c264b1bd70bcef3146eded2de82cb6": [
+        "pdf-inline-emphasis"
+      ],
+      "6b3831beba656a74b9a8ee01c30576e8f869ded755b89117f2d42e7c3bd59bac": [
+        "pdf-inline-emphasis"
+      ],
+      "646e23ef167dc92757ea3db04bd351219f6d1a1fd4c36a534bf0b6fa2ec647fc": [
+        "pdf-inline-emphasis"
+      ],
+      "3fe40bcc5101be09b1c5008137a085dcb9e2b4ba9e74a1464b67445648bf4dd4": [
+        "pdf-inline-emphasis"
+      ],
+      "4062d79dc81db403f619e169ca9da4f8fb73cbdf2d8c89048eaea65e040fc1fc": [],
+      "29a5131eeb69a8fdb3fba85d73795c1ec631f0ba120f3fa419cab3d9eace8d4f": [],
       "896ae680592c0b8489e8575341d822ae6873b71d568206c66c18f6505d3d8693": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "7edf8a0efa25998518101958d0b9ea0aee935753a3d4af4e8535d50ce44dce0b": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "abd500bd6f8115a71369be12916286db4cbd454caaf449262556c1ee35c2f03d": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
       "fd2c3e7c0b39b253c3495b101dfe5c0637b06e75e6044f1a3e3f799c80f38bf1": [
+        "pdf-inline-emphasis",
         "pdf-bookmarks"
       ],
-      "0e7269ac35168f51fae6b3e09b17c88cf8ce954a6d44a85c50a8f4b322109f42": [],
-      "e6096398ff4331ef31707dea5b36560755e2817f24dca87a10cffbfb7f6d3c2a": [],
-      "6d2aa1b43d7a3bacd9256ad8e905bb5985f40e5cc444d8042bf9477307988e9f": [],
-      "f20939fa7f3814bc7cc25fc69f06ed0a22a0086261776faa7baee55696a53d7a": [],
-      "41f0bff2bd713d95f9c9f5b9714ec4e8bfdae94ca4eb87ce62b7feee2e4590c3": [],
-      "eef72df5ac302ee02ed4e5fc5512dbcdd2534e72be207a406867b0a1e1ccd8b1": [],
-      "d5c65abfd5fb020c7bbd20990d780b26c8fef87c5bd49ede53eca5cf7e94385c": [],
-      "03491ba66cbd2fd37892ff7cfb0f51652fa960e453438297e2b6b66bf8ed4662": []
+      "0e7269ac35168f51fae6b3e09b17c88cf8ce954a6d44a85c50a8f4b322109f42": [
+        "pdf-inline-emphasis"
+      ],
+      "e6096398ff4331ef31707dea5b36560755e2817f24dca87a10cffbfb7f6d3c2a": [
+        "pdf-inline-emphasis"
+      ],
+      "6d2aa1b43d7a3bacd9256ad8e905bb5985f40e5cc444d8042bf9477307988e9f": [
+        "pdf-inline-emphasis"
+      ],
+      "f20939fa7f3814bc7cc25fc69f06ed0a22a0086261776faa7baee55696a53d7a": [
+        "pdf-inline-emphasis"
+      ],
+      "41f0bff2bd713d95f9c9f5b9714ec4e8bfdae94ca4eb87ce62b7feee2e4590c3": [
+        "pdf-inline-emphasis"
+      ],
+      "eef72df5ac302ee02ed4e5fc5512dbcdd2534e72be207a406867b0a1e1ccd8b1": [
+        "pdf-inline-emphasis"
+      ],
+      "d5c65abfd5fb020c7bbd20990d780b26c8fef87c5bd49ede53eca5cf7e94385c": [
+        "pdf-inline-emphasis"
+      ],
+      "03491ba66cbd2fd37892ff7cfb0f51652fa960e453438297e2b6b66bf8ed4662": [
+        "pdf-inline-emphasis"
+      ],
+      "361225c6de34ceaebfd7dcd4ac3308aadfae13fee77bc8e7a6d3c6c58e014815": [
+        "pdf-inline-emphasis"
+      ],
+      "120dcf90d50293e78bda04920a4ce7a6fe5780073c8f8ec1209968a0e98c947e": [
+        "pdf-inline-emphasis"
+      ]
     }
   }
 }

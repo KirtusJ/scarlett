@@ -253,7 +253,7 @@
   function indexedNotices(raw, files) {
     const index = raw.noticeIndex
     if (!index || !index.types || !index.byDigest) return null
-    const allowed = ['pdf-bookmarks','sc-cat-06-01','cover-08-paper','paper-record-address']
+    const allowed = ['pdf-bookmarks','sc-cat-06-01','cover-08-paper','paper-record-address','pdf-inline-emphasis']
     const known = new Set(files.map(file => file.sha256))
     if (Object.keys(index.types).length !== allowed.length || allowed.some(id =>
       typeof index.types[id] !== 'string' || !index.types[id].trim())) return null

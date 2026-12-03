@@ -35,9 +35,13 @@ textarea{display:block;resize:vertical;min-height:5.5rem;field-sizing:content;ov
  .paper-origin{display:block;margin-top:3mm}.paper-origin a{color:black}
  .second{break-before:page;margin-top:0}.second section{padding-top:2mm;margin-top:2mm}.second .grid{gap:2mm 6mm}.state:not(:empty){padding:1mm 0;margin:1mm 0;border:0;font-size:12pt}
 }
+
+#file-status{overflow-wrap:anywhere}#identify{margin:1rem 0}#identify input{max-width:42rem;display:block}#file-status:not(:empty){margin-top:.5rem}
+
+@media print{.first .field input,.first .field select{min-height:5mm}.first .paper-value:empty{min-height:7mm}}
 </style></head>
 <body><nav class="wrap utility" aria-label="Proof record navigation">
-<a href="#file">Skip to proof record fields</a><a href="/scarlett/design-system/">Design system</a><a href="/scarlett/verify/">Identify a saved PDF</a>
+<a href="#file">Skip to proof record fields</a><a href="https://kirtusj.github.io/scarlett/design-system/">Design system</a><a href="https://kirtusj.github.io/scarlett/verify/">Identify a saved PDF</a>
 </nav>
 <main class="wrap">
 <article aria-labelledby="title">
@@ -46,16 +50,16 @@ textarea{display:block;resize:vertical;min-height:5.5rem;field-sizing:content;ov
 <p class="intro">Use one record for one PDF, one printer setup and one observer. Inspect the sheets from the printer before deciding whether they suit the intended use.</p></header>
 <div class="prepare">
 <h2>Print the publication pages</h2>
-<p>Open the publication PDF and print <strong>page 1</strong> on the office printer. For the Scarlett officers’ portrait, include <strong>page 5</strong>. Check the selected pages in the print preview. Keep the sheets with this record.</p>
+<p>Choose the pages needed for the intended use. Page 1 identifies either overview. In Scarlett, page 4 shows the roster and page 5 the joint portrait. ACR page 4 contains the placement and check registers. Confirm the selection in print preview and retain the printed sheets.</p>
 <div class="pdf-links screen">
-<p><strong>Scarlett</strong> <a href="/scarlett/publications/scarlett/brand/colour.pdf#page=1">Colour PDF</a> <a href="/scarlett/publications/scarlett/brand/bas-relief.pdf#page=1">Bas-relief PDF</a></p>
-<p><strong>ACR Protocol v1.0.0</strong> <a href="/scarlett/publications/acr/red-and-white.pdf#page=1">Red and white PDF</a> <a href="/scarlett/publications/acr/bas-relief.pdf#page=1">Bas-relief PDF</a></p>
+<p><strong>Scarlett</strong> <a href="https://kirtusj.github.io/scarlett/publications/scarlett/brand/colour.pdf#page=1">Colour PDF</a> <a href="https://kirtusj.github.io/scarlett/publications/scarlett/brand/bas-relief.pdf#page=1">Bas-relief PDF</a></p>
+<p><strong>ACR Protocol v1.0.0</strong> <a href="https://kirtusj.github.io/scarlett/publications/acr/red-and-white.pdf#page=1">Red and white PDF</a> <a href="https://kirtusj.github.io/scarlett/publications/acr/bas-relief.pdf#page=1">Bas-relief PDF</a></p>
 </div>
 <p class="screen">If you compare two treatments, keep the settings constant and start a record for each. With two observers, each person writes their findings before comparing notes.</p>
 </div>
 <section aria-labelledby="file"><h2 id="file" tabindex="-1">File and inspection</h2>
-<p class="screen">Use the <a href="/scarlett/verify/">local file checker</a> to identify the saved copy. Record the SHA-256 it displays or a reference to your file check so a colleague can identify the same bytes.</p>
-<div class="grid"><div class="field"><label for="publication">Publication and print treatment</label><select id="publication"><option value="">Choose an option</option><option>Scarlett · Colour</option><option>Scarlett · Bas-relief</option><option>ACR Protocol v1.0.0 · Red and white</option><option>ACR Protocol v1.0.0 · Bas-relief</option></select><p class="paper-value" data-for="publication"></p></div><div class="field"><label for="pages">PDF pages inspected</label><select id="pages"><option value="">Choose an option</option><option>Page 1</option><option>Pages 1 and 5 (Scarlett officers)</option><option>No physical sheet inspected</option></select><p class="paper-value" data-for="pages"></p></div><div class="field wide"><label for="filename">Saved PDF filename</label><input id="filename" type="text" autocomplete="off"><p class="paper-value" data-for="filename"></p></div><div class="field wide"><label for="identity">SHA-256 or file-checker record reference</label><input id="identity" type="text" autocomplete="off"><p class="paper-value" data-for="identity"></p></div><div class="field"><label for="date">Inspection date</label><input id="date" type="date" autocomplete="off"><p class="paper-value" data-for="date"></p></div><div class="field"><label for="observer">Observer’s name or initials</label><input id="observer" type="text" autocomplete="off"><p class="paper-value" data-for="observer"></p></div><div class="field wide"><label for="purpose">Intended use of this paper copy</label><input id="purpose" type="text" autocomplete="off"><p class="paper-value" data-for="purpose"></p></div></div></section>
+<p class="screen">Enter the filename and file-check reference, or identify one of the four overviews on this device. For an older copy, consult the <a href="https://kirtusj.github.io/scarlett/verify/">publication file checker</a> and record the page numbers from that copy.</p>
+<div class="screen" id="identify" hidden><label for="saved-pdf">Identify a saved overview on this device</label><input id="saved-pdf" type="file" accept=".pdf,application/pdf" aria-describedby="identify-help"><p id="identify-help" class="hint">A matching file supplies the publication, filename and SHA-256. The file stays on this device.</p><p id="file-status" role="status"></p></div><div class="grid"><div class="field"><label for="publication">Publication and print treatment</label><select id="publication"><option value="">Choose an option</option><option>Scarlett · Colour</option><option>Scarlett · Bas-relief</option><option>ACR Protocol v1.0.0 · Red and white</option><option>ACR Protocol v1.0.0 · Bas-relief</option></select><p class="paper-value" data-for="publication"></p></div><div class="field"><label for="basis">Inspection basis</label><select id="basis"><option value="">Choose an option</option><option>Printed sheets inspected</option><option>No physical sheet inspected</option></select><p class="paper-value" data-for="basis"></p></div><div class="field"><label for="pages">PDF pages inspected</label><span class="hint screen" id="page-hint">Enter individual PDF page numbers or ranges, such as 1, 4–5. Use the page positions in the file.</span><input id="pages" type="text" aria-describedby="page-hint" autocomplete="off" placeholder="For example, 1, 4–5"><p class="paper-value" data-for="pages"></p></div><div class="field wide"><label for="filename">Saved PDF filename</label><input id="filename" type="text" autocomplete="off"><p class="paper-value" data-for="filename"></p></div><div class="field wide"><label for="identity">SHA-256 or file-checker record reference</label><input id="identity" type="text" autocomplete="off"><p class="paper-value" data-for="identity"></p></div><div class="field"><label for="date">Inspection date</label><input id="date" type="date" autocomplete="off"><p class="paper-value" data-for="date"></p></div><div class="field"><label for="observer">Observer’s name or initials</label><input id="observer" type="text" autocomplete="off"><p class="paper-value" data-for="observer"></p></div><div class="field wide"><label for="purpose">Intended use of this paper copy</label><input id="purpose" type="text" autocomplete="off"><p class="paper-value" data-for="purpose"></p></div></div></section>
 <section aria-labelledby="settings"><h2 id="settings">Printer and paper</h2>
 <p>Use the settings for the intended job. In Acrobat, Fit scales to the printable area. Actual size keeps the original size and may crop content outside that area. Record the setting actually used.</p>
 <div class="grid"><div class="field"><label for="printer">Printer model or asset ID</label><input id="printer" type="text" autocomplete="off"><p class="paper-value" data-for="printer"></p></div><div class="field"><label for="driver">PDF viewer and printer driver / preset</label><input id="driver" type="text" autocomplete="off"><p class="paper-value" data-for="driver"></p></div><div class="field"><label for="paper">Paper size, stock and finish</label><input id="paper" type="text" autocomplete="off"><p class="paper-value" data-for="paper"></p></div><div class="field"><label for="scale">Page sizing, scale and orientation</label><input id="scale" type="text" autocomplete="off"><p class="paper-value" data-for="scale"></p></div><div class="field wide"><label for="mode">Output settings</label><span class="hint" id="mode-hint">Include colour or grayscale, quality, toner-saving setting and sidedness where relevant.</span><input id="mode" type="text" autocomplete="off" aria-describedby="mode-hint"><p class="paper-value" data-for="mode"></p></div></div>
@@ -64,10 +68,10 @@ textarea{display:block;resize:vertical;min-height:5.5rem;field-sizing:content;ov
 <p class="paper-identifier">Office-printer proof record · <span id="repeat-file">File reference ____________________</span></p>
 <section aria-labelledby="observations"><h2 id="observations" tabindex="-1">Observations on the printed sheets</h2>
 <p>Read the title and the smallest identification text in the light and at the distance expected for use. Write what you can distinguish before referring back to the PDF.</p>
-<p><strong>Scarlett.</strong> On page 1, trace the eye edge and the direction of the cheek feathers. On page 5, follow both of Scarlett’s feet to Rodrick’s shoulder and locate his folded wing.</p>
-<p><strong>ACR.</strong> Follow the three paths through the bend on page 1. Note where a gap closes, an edge disappears or adjacent paths remain distinct. For either bas-relief PDF, look for the light and shadow that distinguish neighboring forms.</p>
-<p class="screen">For examples of how to describe a sheet, see the <a href="/scarlett/publications/scarlett/brand/#reproduction">Scarlett officers’ proof example</a> or the <a href="/scarlett/publications/acr/#acr-office-proof">ACR path inspection example</a>.</p>
-<div class="grid"><div class="field wide writing"><label for="text">Printed text and page edges</label><span class="hint" id="text-hint">Name the page and location. Transcribe the smallest line you can read. Describe any missing strokes, clipped words or lost margin.</span><textarea id="text" rows="3" aria-describedby="text-hint"></textarea><p class="paper-value" data-for="text"></p></div><div class="field wide writing"><label for="art">Printed feathers or paths</label><span class="hint" id="art-hint">Name the page, subject and location. Describe the separations, overlaps or gaps you can actually distinguish on paper.</span><textarea id="art" rows="3" aria-describedby="art-hint"></textarea><p class="paper-value" data-for="art"></p></div></div></section>
+<p>For Scarlett, inspect feather edges on the cover, the field accessories on page 4 or both feet on Rodrick’s shoulder on page 5. For a module lookup on page 6, transcribe the module name and its palette.</p>
+<p>For ACR, follow the three paths through the bend on the cover. On page 4, transcribe a register row from its identifier to its final column. Compare your transcription with the PDF after recording what you read.</p>
+<p class="screen">For examples of how to describe a sheet, see the <a href="https://kirtusj.github.io/scarlett/publications/scarlett/brand/#reproduction">Scarlett officers’ proof example</a> or the <a href="https://kirtusj.github.io/scarlett/publications/acr/#acr-office-proof">ACR path inspection example</a>.</p>
+<div class="grid"><div class="field wide writing"><label for="text">Printed text and page edges</label><span class="hint" id="text-hint">Name the page and location. Transcribe the smallest line you can read. Describe any missing strokes, clipped words or lost margin.</span><textarea id="text" rows="3" aria-describedby="text-hint"></textarea><p class="paper-value" data-for="text"></p></div><div class="field wide writing"><label for="art">Artwork detail or table lookup</label><span class="hint" id="art-hint">Identify the feature or row. Record what you could distinguish and any difference from the PDF. For a text-only inspection, state which material was outside its scope.</span><textarea id="art" rows="3" aria-describedby="art-hint"></textarea><p class="paper-value" data-for="art"></p></div></div></section>
 <section aria-labelledby="decision-title"><h2 id="decision-title">Decision and follow-up</h2>
 <p>Apply the decision to the identified sheets, settings and use. If there is no paper output or a feature cannot be judged, record that limit and name the evidence still needed.</p>
 <div class="grid"><div class="field"><label for="decision">Observer’s decision for this proof</label><select id="decision"><option value="">Choose an option</option><option>Usable for the stated purpose</option><option>Change settings and reprint</option><option>Unable to judge</option></select><p class="paper-value" data-for="decision"></p></div><div class="field"><label for="owner">Owner of the follow-up</label><input id="owner" type="text" autocomplete="off"><p class="paper-value" data-for="owner"></p></div><div class="field wide writing"><label for="limits">Limits of the observation</label><span class="hint" id="limits-hint">Record what the sheet leaves uncertain, including any page, feature or viewing condition you could not assess.</span><textarea id="limits" rows="3" aria-describedby="limits-hint"></textarea><p class="paper-value" data-for="limits"></p></div><div class="field wide writing"><label for="next">Next action</label><span class="hint" id="next-hint">Name the change or handoff. If another print is needed, identify the setting to vary and the feature to compare.</span><textarea id="next" rows="3" aria-describedby="next-hint"></textarea><p class="paper-value" data-for="next"></p></div></div>
@@ -84,62 +88,126 @@ textarea{display:block;resize:vertical;min-height:5.5rem;field-sizing:content;ov
 <p>Visible labels identify each field for keyboard and assistive-technology users. <a href="https://www.w3.org/WAI/tutorials/forms/labels/">W3C guidance on form labels</a></p></details>
 </main>
 <script>(() => {
+  const files = {"4062d79dc81db403f619e169ca9da4f8fb73cbdf2d8c89048eaea65e040fc1fc": {"publication": "Scarlett · Colour", "pages": 7}, "29a5131eeb69a8fdb3fba85d73795c1ec631f0ba120f3fa419cab3d9eace8d4f": {"publication": "Scarlett · Bas-relief", "pages": 7}, "237871328031ad26d8888c6be1098f77518b8e8f374d234487b61251a933ab2c": {"publication": "ACR Protocol v1.0.0 · Red and white", "pages": 10}, "afbd546b0342be6bce041faa2d443b183e980e9b12edcbbed20d631504e01a84": {"publication": "ACR Protocol v1.0.0 · Bas-relief", "pages": 10}}
+  const get = id => document.getElementById(id)
   const fields = [...document.querySelectorAll('.field input, .field select, .field textarea')]
-  const byId = id => document.getElementById(id)
-  const names = new Map(fields.map(field=>[field.id, field.labels[0].textContent]))
-  const pageEight=byId('pages').options[2]
-  const state=byId('record-state')
+  const names = new Map(fields.map(field => [field.id, field.labels[0].textContent]))
+  const value = id => get(id).value.trim()
+  const noPaper = () => value('basis') === 'No physical sheet inspected'
+  const usable = 'Usable for the stated purpose'
+  let identification = 0
+  const identityFields = ['filename','identity','publication']
+
+  function pageSelection(text, maximum) {
+    if (!text) return 'Enter the PDF page numbers inspected.'
+    const parts = text.split(',')
+    for (const part of parts) {
+      const match = /^\s*([1-9]\d{0,5})(?:\s*[-–]\s*([1-9]\d{0,5}))?\s*$/.exec(part)
+      if (!match) return 'Use positive page numbers or ascending ranges separated by commas.'
+      const first = Number(match[1]), last = Number(match[2] || first)
+      if (last < first) return 'Put the lower page number first in each range.'
+      if (maximum && last > maximum) return 'The identified PDF has '+maximum+' pages. Check the page numbers against that file.'
+    }
+    return ''
+  }
 
   function assessment() {
-    if (!fields.some(field=>field.value.trim())) return ''
-    const pages = byId('pages').value
-    const decision = byId('decision').value
-    if (pages==='No physical sheet inspected') return 'Paper evidence outstanding. A physical print observation has yet to be recorded.'
-    if (!decision) return 'Open record. The observer has yet to enter a decision.'
-    const needed=decision==='Unable to judge'
-      ? ['publication','filename','date','observer','limits','next']
-      : ['publication','pages','filename','identity','date','observer','purpose','printer','driver','paper','scale','mode','text','art','limits','next','owner']
-    const missing=needed.filter(id=>!byId(id).value.trim())
-    if (missing.length) return 'Partial record. Information still needed: '+missing.map(id=>names.get(id)).join(', ')+'.'
-    return decision==='Unable to judge' ? 'The observer’s limitation and next action are recorded.' : 'Observer’s decision recorded for the stated use and setup.'
+    if (!fields.some(field => !field.disabled && field.value.trim())) return ''
+    const known = files[value('identity').toLowerCase()]
+    if (known && value('publication') && known.publication !== value('publication'))
+      return 'File identity conflict. The recorded digest belongs to '+known.publication+'.'
+    if (noPaper()) return 'Paper evidence outstanding. No physical sheet was inspected.'
+    if (value('basis') && (value('pages') || value('decision'))) {
+      const fault = pageSelection(value('pages'), known?.pages)
+      if (fault) return 'Partial record. '+fault
+    }
+    if (!value('decision')) return 'Open record. The observer has yet to enter a decision.'
+    const needed = value('decision') === 'Unable to judge'
+      ? ['publication','basis','pages','filename','date','observer','limits','next']
+      : ['publication','basis','pages','filename','identity','date','observer','purpose','printer','driver','paper','scale','mode','text','art','limits','next','owner']
+    const missing = needed.filter(id => !value(id))
+    if (missing.length) return 'Partial record. Complete the following fields. '+missing.map(id => names.get(id)).join(', ')+'.'
+    return value('decision') === 'Unable to judge' ? 'The observer’s limitation and next action are recorded.' : 'Observer’s decision recorded for the specified sheets, use and printer setup.'
   }
 
   function update() {
-    const acr=byId('publication').value.startsWith('ACR')
-    if (acr && byId('pages').value===pageEight.value) byId('pages').value=''
-    pageEight.disabled=acr
-    const noPaper=byId('pages').value==='No physical sheet inspected'
-    const usable=byId('decision').options[1]
-    if (noPaper && byId('decision').value===usable.value) byId('decision').value=''
-    usable.disabled=noPaper
-    for (const node of document.querySelectorAll('.paper-value')) node.textContent=byId(node.dataset.for).value
-    byId('repeat-file').textContent=byId('filename').value || 'File reference ____________________'
-    const message=assessment()
-    if (state.textContent!==message) state.textContent=message
+    const none = noPaper()
+    for (const id of ['pages','art','text']) get(id).disabled = none
+    for (const option of get('decision').options) {
+      option.disabled = none && [usable,'Change settings and reprint'].includes(option.value)
+      if (option.disabled && option.selected) get('decision').value = ''
+    }
+    for (const node of document.querySelectorAll('.paper-value')) {
+      const field = get(node.dataset.for)
+      node.textContent = field.disabled ? 'No physical sheet inspected' : field.value
+    }
+    get('repeat-file').textContent = [value('filename'),none ? '' : value('pages') && 'PDF pages '+value('pages')].filter(Boolean).join(' · ') || 'File reference ____________________'
+    const msg = assessment()
+    if (get('record-state').textContent !== msg) get('record-state').textContent = msg
   }
 
-  // The current document's controls are the only store. Printing and exporting share their values.
   for (const field of fields) {
-    field.addEventListener('input',update)
-    field.addEventListener('change',update)
+    const changed = () => {
+      if (identityFields.includes(field.id)) {
+        identification++
+        get('file-status').textContent = ''
+        get('saved-pdf').value = ''
+      }
+      update()
+    }
+    field.addEventListener('input', changed)
+    field.addEventListener('change', changed)
   }
-  byId('save').addEventListener('click',()=>{
-    update()
-    const rows=fields.map(field=>names.get(field.id)+'\n'+(field.value.trim()||'[Not recorded]'))
-    const text=['Office-printer proof record',assessment()||'Blank record. No physical observations or decision entered.',...rows].join('\n\n')+'\n'
-    const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}))
-    const link=document.createElement('a')
-    link.href=url;link.download='office-printer-proof.txt'
-    document.body.append(link)
-    link.click()
-    link.remove()
-    window.setTimeout(()=>URL.revokeObjectURL(url),10000)
+
+  get('saved-pdf').addEventListener('change', async event => {
+    const file = event.target.files[0], request = ++identification
+    const status = get('file-status')
+    status.textContent = ''
+    if (!file) return
+    if (file.size > 32 * 1024 * 1024 || !globalThis.crypto?.subtle) {
+      status.textContent = 'Use the file checker or enter the file identification manually.'; return
+    }
+    try {
+      const bytes = new Uint8Array(await file.arrayBuffer())
+      const buffer = await crypto.subtle.digest('SHA-256',bytes)
+      if (request !== identification) return
+      const hash = [...new Uint8Array(buffer)].map(b => b.toString(16).padStart(2,'0')).join('')
+      const match = files[hash]
+      if (!match) {
+        status.textContent = 'This file is outside the four overviews indexed in this copy of the form. Use the publication file checker to identify it. SHA-256 '+hash
+        return
+      }
+      if ((value('publication') && value('publication') !== match.publication) ||
+          (value('identity') && value('identity').toLowerCase() !== hash) ||
+          (value('filename') && value('filename') !== file.name)) {
+        status.textContent = 'The selected file matches '+match.publication+' but differs from the existing record. Open a blank record for a different file. SHA-256 '+hash
+        return
+      }
+      get('publication').value = match.publication
+      get('identity').value = hash
+      get('filename').value = file.name
+      status.textContent = 'File matched by SHA-256. '+match.publication+', '+match.pages+' pages.'
+      update()
+    } catch {
+      if (request === identification) status.textContent = 'The file could not be read. Enter its identification manually.'
+    }
   })
-  byId('print').addEventListener('click',()=>{update(); window.print()})
+  get('save').addEventListener('click', () => {
+    update()
+    const rows = fields.map(field => names.get(field.id)+'\n'+(field.disabled ? 'No physical sheet inspected' : field.value.trim() || '[Not recorded]'))
+    const text = ['Office-printer proof record',assessment() || 'Blank record. No physical observations or decision entered.',...rows].join('\n\n')+'\n'
+    const url = URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}))
+    const a = document.createElement('a')
+    a.href=url; a.download='office-printer-proof.txt'; document.body.append(a); a.click(); a.remove()
+    setTimeout(() => URL.revokeObjectURL(url),10000)
+  })
+  get('print').addEventListener('click', () => {update();window.print()})
   window.addEventListener('beforeprint',update)
   window.addEventListener('pageshow',update)
   document.documentElement.classList.add('enhanced')
-  byId('save-tools').hidden=false
+  get('save-tools').hidden=false
+  get('identify').hidden=false
   update()
 })()
+
 </script></body></html>
