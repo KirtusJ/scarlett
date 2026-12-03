@@ -1,40 +1,40 @@
-<img src="editions/2026-12-03/08/artwork/scarlett-wordmark.png" alt="Scarlett wordmark in Libre Bodoni Regular" width="146" align="right">
+[![Scarlett in profile, with a blue crown, turquoise cheek and scarlet breast, beside the SCARLETT wordmark](editions/2026-12-03/09/banners/scarlett-colour.png)](editions/2026-12-03/09/artwork/scarlett-splash.png)
 
 # Scarlett
 
-Scarlett is the editorial brand for Debate Club proceedings, contributor briefs and review publications. Editors use this catalogue to credit contributors, reproduce the officers’ portrait and issue a correction that readers can apply to a saved copy.
+Scarlett is the editorial identity of Scarlett’s Debate Club. This repository holds the club’s publication guide, contributor portraits and source artwork for Scarlett OS.
 
-**Edition 08** · SC-BR-08 · Reference edition · 3 December 2026. [Open the family catalogue](https://kirtusj.github.io/scarlett/scarlett/).
+**Edition 09 · SC-BR-09 · Reference edition · 3 December 2026**
 
-## Reading copies
-
-| Treatment | Paginated document | Source |
+| Reading copy | PDF | HTML source |
 | --- | --- | --- |
-| Colour | [Open colour PDF](https://kirtusj.github.io/scarlett/editions/08/scarlett.pdf) | [Colour HTML reading source](editions/2026-12-03/08/scarlett.html) |
-| Bas-relief | [Open bas-relief PDF](https://kirtusj.github.io/scarlett/editions/08/scarlett-relief.pdf) | [Bas-relief HTML reading source](editions/2026-12-03/08/scarlett-relief.html) |
+| Colour | [Colour PDF](https://kirtusj.github.io/scarlett/editions/09/scarlett.pdf) | [Colour reading source](editions/2026-12-03/09/scarlett.html) |
+| Bas-relief | [Bas-relief PDF](https://kirtusj.github.io/scarlett/editions/09/scarlett-relief.pdf) | [Bas-relief reading source](editions/2026-12-03/09/scarlett-relief.html) |
 
-Each PDF has a dedicated cover, linked contents on page two and a final appendix. Both treatments follow the same substantive text and section order. The HTML files are downloadable reading sources. For a saved or printed page, match its identifier against the [SC-BR-08 issue and correction record](https://kirtusj.github.io/scarlett/records/sc-br-08/).
+[Family catalogue](https://kirtusj.github.io/scarlett/scarlett/) · [Issue and corrections](https://kirtusj.github.io/scarlett/records/sc-br-09/) · [Edition archive](https://kirtusj.github.io/scarlett/archive/)
 
-## Worked example
+## The officers and members
 
-The correction register follows notice CN-14 and brief WB-02. At the first custody cutoff, 10:05 UTC on 3 December, Print’s receipt was open. At 10:12, row T5 records receipt of the notice and proof B revision 2. At 10:18, T6 confirms that Print replaced revision 1 in its active production folder. Layout still has a receipt only. The editor retains authority to issue the publication.
+Scarlett is President. Rodrick is Vice President. The smaller parrot standing on Rodrick’s shoulder is the officers’ joint portrait. Both editions reproduce it on page 8, immediately after the member roster.
 
-Open [Who holds which copy](https://kirtusj.github.io/scarlett/editions/08/scarlett.pdf#page=6) and [SC-09 · Verify a recipient’s working copy](https://kirtusj.github.io/scarlett/editions/08/scarlett.pdf#page=9) in the colour PDF. The [edition verification record](editions/2026-12-03/08/verification.json) gives the tested conditions and the remaining limits.
+Kai brings a surfer’s curiosity to the web. Scout carries a notebook and pencil in her knapsack. Taylor wears her hardhat and has an eye for production details. They are members of the club and recurring characters in Scarlett OS. The catalogue examples show ways they can help. ACR commissions identify their own reviewers and decision owners.
 
-[Decide what each Print row establishes](https://kirtusj.github.io/scarlett/design-system/08/reader-practice/#scarlett). The reader practice can be downloaded for offline use.
+[Member portraits](https://kirtusj.github.io/scarlett/design-system/09/roster/) · [Officers’ joint portrait](https://kirtusj.github.io/scarlett/editions/09/scarlett.pdf#page=8)
 
-## Authority and production
+## Publication controls
 
-Scarlett is President and Rodrick is Vice President of the Debate Club. An editorial office identifies a role in the publication. The review record identifies the assessor who reached a finding, and the organization responsible for acting on it names its decision owner.
+The West Hall catalogue example follows a misattributed crop check from its source to the desks that received the correction. At 10:05 UTC, Layout has acknowledged notice CN-14. At 10:18, Print confirms revision 2 in its production folder. A paper sheet found six minutes later has its own record.
 
-The [design system source](design-system/08/) contains the edition’s tokens, assets and examples. The [published design system](https://kirtusj.github.io/scarlett/design-system/08/) explains their use on screen and in print. The [edition artwork](editions/2026-12-03/08/artwork/) provides the two reproduction treatments.
+[Distribution and receipt](https://kirtusj.github.io/scarlett/editions/09/scarlett.pdf#page=6) · [Working copies](https://kirtusj.github.io/scarlett/editions/09/scarlett.pdf#page=9) · [Printed proofs](https://kirtusj.github.io/scarlett/editions/09/scarlett.pdf#page=10)
 
-Scarlett’s close portrait joins the cobalt and turquoise face to green mantle feathers and a scarlet breast. The same eye, bill and feather groups appear in white relief. Open the [cover files and editable masters](editions/2026-12-03/08/artwork/), the [shared production guidance](https://kirtusj.github.io/scarlett/design-system/08/#covers) or the [two nested design reviews](https://kirtusj.github.io/scarlett/design-system/08/graphic-review/).
+## Visual identity
 
-The [five-member portrait catalogue](https://kirtusj.github.io/scarlett/design-system/08/roster/) pairs each member’s editorial personality and colour illustration with a neutral relief. Kai crouches on a surfboard above a curling wave of deep-blue binary digits. The white cardboard frames hold red and cyan 3D lenses. Scout wears a black French knit beret, with a notebook and pencil visible inside the knapsack. Taylor wears a yellow hardhat in the colour portrait and its tonal equivalent in relief. Download the [individual portrait files](editions/2026-12-03/08/artwork/roster/) for reproduction.
+The header is the panoramic treatment of the approved colour splash. The full-page original and its white bas-relief companion are available with editable sources. Fine relief may lose definition on ordinary printers. The printed identifier and caption carry the essential information.
 
-## Archive
+[Full-page colour splash](editions/2026-12-03/09/artwork/scarlett-splash.png) · [Artwork and masters](editions/2026-12-03/09/artwork/) · [LinkedIn Page banners](https://kirtusj.github.io/scarlett/design-system/09/banners/#scarlett) · [Shared design system](https://kirtusj.github.io/scarlett/design-system/09/)
 
-Find the PDFs and records for earlier issues in the [edition archive](https://kirtusj.github.io/scarlett/archive/). The [corrections index](https://kirtusj.github.io/scarlett/corrections/) lets a reader locate the applicable issue by its printed identifier.
+## Publication record
+
+The [edition verification](editions/2026-12-03/09/verification.json) records the released files and production checks. [Editorial standards and print guidance](https://kirtusj.github.io/scarlett/design-system/09/#editorial-standards) and the [cover design reviews](https://kirtusj.github.io/scarlett/design-system/09/graphic-review/) document the basis and limits of those checks. A physical print proof and an independent full protocol conformity audit remain outstanding.
 
 The [edition 06 repository catalogue](https://github.com/KirtusJ/scarlett/blob/6ff6b1c7c149db7b6dd76d967e876948e4d7a34a/README.md) gave the first CN-14 cutoff as 10:06 UTC. The correct time is **10:05 UTC**, as printed in both edition 06 PDFs. [Catalogue correction SC-CAT-06-01](https://kirtusj.github.io/scarlett/corrections/#sc-cat-06-01).
