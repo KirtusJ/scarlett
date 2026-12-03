@@ -26,6 +26,8 @@ The guide follows Scarlett鈥檚 portrait from the cover to the smaller officers鈥
 
 When crediting a quotation, consult the W3C definitions for the passage and its source. Compare its intended use with the catalogue register. The cover examples in the source register describe choices made by their respective publishers. [Publication sources](https://kirtusj.github.io/scarlett/design-system/sources/) 路 [Cited passage](https://kirtusj.github.io/scarlett/design-system/sources/#text-quote-selector) 路 [Related publication deposits](https://kirtusj.github.io/scarlett/archive/#sources-deposits)
 
-## Identifying a saved copy and locating notices
+## Identifying a printed passage or a complete file
+
+A sheet marked SC-05.3 leads to the catalogue quotation and its source. Compare its heading and page number before applying a publication notice. [Find a printed section](https://kirtusj.github.io/scarlett/design-system/section-finder/)
 
 The publication record lists both reading copies and their file digests. A reader can compare a downloaded PDF on their device and consult the record for applicable notices. [Publication record](https://kirtusj.github.io/scarlett/records/scarlett/) 路 [Identify a saved PDF](https://kirtusj.github.io/scarlett/verify/) 路 [Publication notices](https://kirtusj.github.io/scarlett/corrections/) 路 [Production checks](https://kirtusj.github.io/scarlett/publications/verification.json)
