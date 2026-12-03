@@ -194,5 +194,11 @@
       "bytes": 4451,
       "sha256": "ba0f5eb8f16cbf7096e413341a236c2b1b11dbb7a90898ecff865fe3d25c44ec"
     }
-  ]
+  ],
+  "original_artwork_evidence": {
+    "url": "https://raw.githubusercontent.com/KirtusJ/scarlett/12ea590740f6fa9c3076c7f970d0cef3754a2e08/design-system/08/graphic-review/scarlett-native-evidence.zip",
+    "sha256": "e018a49a0bd5c25ecb681c567ec71b371624230c7db8e7ebd8f603e7b6ba287e",
+    "public_studies": "/scarlett/design-system/08/graphic-review/scarlett-native-evidence.zip",
+    "public_studies_sha256": "8cf6ef45fc93ff4c7dcac0f476fa6034bea1fc3c28621b0c0f283cd84e323874"
+  }
 }
