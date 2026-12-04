@@ -48,13 +48,15 @@ The Scarlett Brand overview shows Scarlett standing on Rodrick’s shoulder. Pag
 
 The [method source catalogue](https://kirtusj.github.io/scarlett/publications/scarlett/method/#deposit-inventories) distinguishes the files published here from the historical distribution. Use the [current deposit manifest](publications/scarlett/method/deposit-manifest.json) to verify a checkout.
 
-## Scarlett Core publications by audience
+## Scarlett tiers and their documentation
+
+Personal covers independent, noncommercial work. Commercial and Enterprise cover agreed work for clients and organizations. The [product catalogue](https://kirtusj.github.io/scarlett/scarlett/products/#tiers) describes access under each tier.
 
 The Enterprise guides follow a controlled bulletin through release and distribution across two facilities. The Commercial guides examine the scope of a client’s acceptance, and the Personal guides follow an individual author’s evidence and correction record. Each pair applies the complete Core method and the same five editorial acceptance requirements. The tier identifies the working context for its examples and appendix.
 
 | Tier | Intended readers | Editorial overview | Acceptance requirements |
 | --- | --- | --- | --- |
-| **Personal** | Individual authors and editors. | [Core overview](https://kirtusj.github.io/scarlett/publications/scarlett/personal/overview/) | [Core specification](https://kirtusj.github.io/scarlett/publications/scarlett/personal/specification/) |
+| **Personal** | Individuals doing their own noncommercial work. | [Core overview](https://kirtusj.github.io/scarlett/publications/scarlett/personal/overview/) | [Core specification](https://kirtusj.github.io/scarlett/publications/scarlett/personal/specification/) |
 | **Commercial** | Client teams, studios and publishing practices. | [Core overview](https://kirtusj.github.io/scarlett/publications/scarlett/commercial/overview/) | [Core specification](https://kirtusj.github.io/scarlett/publications/scarlett/commercial/specification/) |
 | **Enterprise** | Organizations coordinating several accountable offices. | [Core overview](https://kirtusj.github.io/scarlett/publications/scarlett/enterprise/overview/) | [Core specification](https://kirtusj.github.io/scarlett/publications/scarlett/enterprise/specification/) |
 
@@ -89,7 +91,7 @@ The Scarlett printed references can be recovered from a loose sheet or from the 
 
 ## Repository copies of the publication library
 
-Each Core tier directory contains the overview and specification in colour and bas-relief. The specialist directories contain the common publications for each discipline. [Personal tier](publications/scarlett/personal) · [Commercial tier](publications/scarlett/commercial) · [Enterprise tier](publications/scarlett/enterprise) · [Specialist modules](publications/scarlett/modules)
+Each Scarlett tier directory contains the overview and specification in colour and bas-relief. The specialist directories contain the common publications for each discipline. [Personal tier](publications/scarlett/personal) · [Commercial tier](publications/scarlett/commercial) · [Enterprise tier](publications/scarlett/enterprise) · [Specialist modules](publications/scarlett/modules)
 
 The artwork catalogue supplies high-resolution files and smaller previews, with separate compositions for LinkedIn personal profiles and organization Pages. [Artwork downloads](https://kirtusj.github.io/scarlett/design-system/identity/) · [Repository artwork catalogue](branding/library/README.md)
 
