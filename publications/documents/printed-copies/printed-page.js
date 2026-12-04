@@ -58,6 +58,7 @@
     const state = coverage === "offline" ? "Included in this collection" : copy.current ? "Current reading copy" : "Archived reading copy";
     status.textContent = identity + ". " + state + " " + id + ". Page " + index + " of " + copy.headings.length + ". " + copy.headings[index - 1] + ".";
     addLink("Open page " + index + " in this PDF", copy.pdf + "#page=" + index);
+    if (copy.reader) addLink("Read page " + index + " in HTML", copy.reader + "#printed-page-" + index);
     addLink(coverage === "offline" ? "Check the publication record and notices online" : "Check the publication record and notices", copy.record);
   });
   panel.hidden = false;
