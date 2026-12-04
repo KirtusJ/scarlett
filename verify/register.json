@@ -4013,8 +4013,8 @@
       "title": "Scarlett Core overview · Personal tier",
       "current": true,
       "treatment": "Colour",
-      "bytes": 3273455,
-      "sha256": "5d04475e960b75b2177563fe6254d4b4ed7dfea9dcae4b525fdc2934cde4371b",
+      "bytes": 3274793,
+      "sha256": "abbffb981342ca655c074d73b68ae03ae044e6e17896f174fd193f2fd1be2b0d",
       "record": "/scarlett/publications/scarlett/personal/overview/",
       "pdf": "/scarlett/publications/scarlett/personal/overview/colour.pdf",
       "module": "Core"
@@ -4025,8 +4025,8 @@
       "title": "Scarlett Core overview · Personal tier",
       "current": true,
       "treatment": "Bas-relief",
-      "bytes": 1664080,
-      "sha256": "5bf7111ed46bd00cba48c5ee0291a10d23f05f653dace69fd09ec2745949d8cb",
+      "bytes": 1665419,
+      "sha256": "3ce3da7a3597b03d3c21bcf21e00221013905264dc8281d865065536edcf61d2",
       "record": "/scarlett/publications/scarlett/personal/overview/",
       "pdf": "/scarlett/publications/scarlett/personal/overview/bas-relief.pdf",
       "module": "Core"
@@ -4037,8 +4037,8 @@
       "title": "Scarlett Core specification · Personal tier",
       "current": true,
       "treatment": "Colour",
-      "bytes": 2280931,
-      "sha256": "9f93186ed17f9a7f13580c6f7bfbc2c6bb1d81d5c1731364ab951bc17c438a98",
+      "bytes": 2282270,
+      "sha256": "fcfc0050f5efbec820bd170acc22890f5dca66c4c78067d93175593eb18eef5c",
       "record": "/scarlett/publications/scarlett/personal/specification/",
       "pdf": "/scarlett/publications/scarlett/personal/specification/colour.pdf",
       "module": "Core"
@@ -4049,8 +4049,8 @@
       "title": "Scarlett Core specification · Personal tier",
       "current": true,
       "treatment": "Bas-relief",
-      "bytes": 1353968,
-      "sha256": "328a6a6ee6165c938aa7da2a91383a59b8d3dc5fc42839e8e239167b0a2d9f85",
+      "bytes": 1355303,
+      "sha256": "4adff0fb0d09e0f0a4a61f3c5e7952c2b2e731d4b42883703ee60ed7bb80d255",
       "record": "/scarlett/publications/scarlett/personal/specification/",
       "pdf": "/scarlett/publications/scarlett/personal/specification/bas-relief.pdf",
       "module": "Core"
@@ -5076,6 +5076,58 @@
       "pdf": "https://github.com/KirtusJ/scarlett/blob/6c4493021508114eccf7d52518087273a0ea3a9d/publications/scarlett/enterprise/specification/bas-relief.pdf",
       "module": "Core",
       "sourceCommit": "6c4493021508114eccf7d52518087273a0ea3a9d"
+    },
+    {
+      "tier": "Personal",
+      "role": "overview",
+      "title": "Scarlett Core overview · Personal tier",
+      "current": false,
+      "treatment": "Colour",
+      "bytes": 3273455,
+      "sha256": "5d04475e960b75b2177563fe6254d4b4ed7dfea9dcae4b525fdc2934cde4371b",
+      "record": "/scarlett/records/deposit/5d04475e960b75b2177563fe6254d4b4ed7dfea9dcae4b525fdc2934cde4371b/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/a41f002dab99d7ad50eae162002e2b21d69509fc/publications/scarlett/personal/overview/colour.pdf",
+      "module": "Core",
+      "sourceCommit": "a41f002dab99d7ad50eae162002e2b21d69509fc"
+    },
+    {
+      "tier": "Personal",
+      "role": "overview",
+      "title": "Scarlett Core overview · Personal tier",
+      "current": false,
+      "treatment": "Bas-relief",
+      "bytes": 1664080,
+      "sha256": "5bf7111ed46bd00cba48c5ee0291a10d23f05f653dace69fd09ec2745949d8cb",
+      "record": "/scarlett/records/deposit/5bf7111ed46bd00cba48c5ee0291a10d23f05f653dace69fd09ec2745949d8cb/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/a41f002dab99d7ad50eae162002e2b21d69509fc/publications/scarlett/personal/overview/bas-relief.pdf",
+      "module": "Core",
+      "sourceCommit": "a41f002dab99d7ad50eae162002e2b21d69509fc"
+    },
+    {
+      "tier": "Personal",
+      "role": "specification",
+      "title": "Scarlett Core specification · Personal tier",
+      "current": false,
+      "treatment": "Colour",
+      "bytes": 2280931,
+      "sha256": "9f93186ed17f9a7f13580c6f7bfbc2c6bb1d81d5c1731364ab951bc17c438a98",
+      "record": "/scarlett/records/deposit/9f93186ed17f9a7f13580c6f7bfbc2c6bb1d81d5c1731364ab951bc17c438a98/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/a41f002dab99d7ad50eae162002e2b21d69509fc/publications/scarlett/personal/specification/colour.pdf",
+      "module": "Core",
+      "sourceCommit": "a41f002dab99d7ad50eae162002e2b21d69509fc"
+    },
+    {
+      "tier": "Personal",
+      "role": "specification",
+      "title": "Scarlett Core specification · Personal tier",
+      "current": false,
+      "treatment": "Bas-relief",
+      "bytes": 1353968,
+      "sha256": "328a6a6ee6165c938aa7da2a91383a59b8d3dc5fc42839e8e239167b0a2d9f85",
+      "record": "/scarlett/records/deposit/328a6a6ee6165c938aa7da2a91383a59b8d3dc5fc42839e8e239167b0a2d9f85/",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/a41f002dab99d7ad50eae162002e2b21d69509fc/publications/scarlett/personal/specification/bas-relief.pdf",
+      "module": "Core",
+      "sourceCommit": "a41f002dab99d7ad50eae162002e2b21d69509fc"
     }
   ],
   "archiveReaders": [
@@ -6996,7 +7048,11 @@
       "07a4aff1afcc352e323219ccdab91388af3453449c74c846050e9f64c6603f24": [],
       "8e99050856e41eff1c04d08c821145532fc842faff8db34db4569608b1460967": [],
       "2cde85df47b19c9cdcc91584de2d9ea06effb17f84e321ed1a50db84d426e122": [],
-      "38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7": []
+      "38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7": [],
+      "abbffb981342ca655c074d73b68ae03ae044e6e17896f174fd193f2fd1be2b0d": [],
+      "3ce3da7a3597b03d3c21bcf21e00221013905264dc8281d865065536edcf61d2": [],
+      "fcfc0050f5efbec820bd170acc22890f5dca66c4c78067d93175593eb18eef5c": [],
+      "4adff0fb0d09e0f0a4a61f3c5e7952c2b2e731d4b42883703ee60ed7bb80d255": []
     }
   }
 }
