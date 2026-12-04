@@ -1,0 +1,157 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>Publication reading observations · Scarlett</title><style>[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;color:#191919;background:#fff;font:1.04rem/1.6 system-ui,sans-serif}main,header,footer{max-width:50rem;margin:auto;padding:1rem clamp(1rem,4vw,2.5rem)}header,footer{border-block-end:1px solid #aaa}footer{border-block-start:1px solid #aaa;margin-top:2rem}h1,h2,h3{line-height:1.2}h1{font-size:clamp(1.9rem,5vw,3rem);margin:.6rem 0 1rem}h2{margin:2rem 0 .7rem}a{color:#153e4b;text-underline-offset:.16em}section{margin:1.4rem 0}li{margin:.45rem 0}dt,label{font-weight:650}dd{margin:0 0 .8rem}input,textarea,select,button{display:block;max-width:100%;font:inherit;border:1px solid #777;padding:.45rem .65rem;background:white;color:#171717}textarea{width:100%;min-height:5rem}label{display:block;margin-top:.9rem}button{cursor:pointer;margin:1rem 0;background:#182d35;color:white}fieldset{border:1px solid #999;margin:1.5rem 0;padding:1rem}legend{font-weight:bold}code{overflow-wrap:anywhere}:focus-visible{outline:3px solid currentColor;outline-offset:2px}@media print{header,footer,.screen,button{display:none}main{max-width:none;padding:0}fieldset{break-inside:avoid}textarea{min-height:5em}}table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:clamp(.875rem,3vw,1rem)}th,td{border-bottom:1px solid #aaa;padding:.4rem .2rem;overflow-wrap:anywhere;text-align:start;vertical-align:top}caption{text-align:left;margin:.8rem 0;font-weight:bold}input[type=file]{width:100%;box-sizing:border-box}li{overflow-wrap:anywhere}</style></head><body><header>Scarlett and ACR · Publication design</header><main><h1>Results from observed reading sessions</h1><p>Choose completed JSON worksheets from one study. Use a unique anonymous code for each reader and keep that code for every task they undertake. Include assigned tasks that readers did not start. Missing worksheets have no count.</p>
+<p>The report groups observations by task, starting material and prior exposure. Each criterion uses everyone who started in that group, including readers whose first response could not be scored. The counts describe these sessions. Different questions and starting materials prevent a comparison of entry routes.</p>
+<p>Files are read on this device. The downloadable summary contains counts. Reader codes, observer codes and written responses stay out of the download. Small groups may still be recognizable to colleagues.</p>
+<p><a href="report.html" download="publication-reading-report.html">Save the reporting tool for offline use</a> · <a href="https://kirtusj.github.io/scarlett/design-system/reader-evaluation/">Facilitator guide and worksheets</a></p>
+<label for="records">Select observation files</label><input type="file" id="records" accept=".json,application/json" multiple><p>Each selection replaces the previous batch. Identical copies count once. Differing records for the same reader and task, or two tasks assigned the same position, need reconciliation before either result can be used.</p><p id="status" role="status">Select observation files to begin.</p><noscript><p>JavaScript is required to read local worksheet files. The facilitator guide explains how to count responses manually.</p></noscript><div id="results"></div><button type="button" id="save" hidden>Download observation counts</button></main><footer>© 2026 Scarlett. All rights reserved. · <a href="https://kirtusj.github.io/scarlett/scarlett/legal/">Legal and licensing</a></footer><script type="application/json" id="definitions">{"web": {"title": "Direct web entry", "reference": "https://kirtusj.github.io/scarlett/p/691069/reader.html#printed-page-6", "criteria": ["Identity", "Scope", "Governing source"], "fields": {"session": {"required": true, "label": "Anonymous session code", "limit": 80}, "observer": {"required": true, "label": "Observer code", "limit": 80}, "order": {"required": true, "label": "Assigned position in this session", "limit": 80, "options": ["First", "Second", "Third"]}, "exposure": {"required": true, "label": "Prior exposure to this task or scoring key", "limit": 80, "options": ["None reported", "Previously exposed", "Unknown"]}, "medium": {"required": true, "label": "Starting material actually supplied", "limit": 80, "options": ["Direct web link", "Other starting material", "No material supplied"]}, "outcome": {"required": true, "label": "Task outcome", "limit": 80, "options": ["Completed", "Stopped after starting", "Did not start"]}, "setup": {"required": false, "label": "Device, accommodation or departure from the planned setup", "limit": 4000}, "response": {"required": false, "label": "First answer in the reader’s words, before help", "limit": 4000}, "source": {"required": false, "label": "Source consulted or action observed", "limit": 4000}, "help": {"required": false, "label": "Help given", "limit": 80, "options": ["None", "Before the first answer", "After the first answer", "Unknown"]}, "prompt": {"required": false, "label": "Actual prompt and subsequent answer, if assistance was given", "limit": 4000}, "stop": {"required": false, "label": "Stopping point, or reason the task did not start", "limit": 4000}, "rating1": {"required": true, "label": "First-response rating", "limit": 80, "options": ["Demonstrated", "Contradicted", "Unobserved"]}, "basis1": {"required": false, "label": "Supporting words or observed action", "limit": 4000}, "rating2": {"required": true, "label": "First-response rating", "limit": 80, "options": ["Demonstrated", "Contradicted", "Unobserved"]}, "basis2": {"required": false, "label": "Supporting words or observed action", "limit": 4000}, "rating3": {"required": true, "label": "First-response rating", "limit": 80, "options": ["Demonstrated", "Contradicted", "Unobserved"]}, "basis3": {"required": false, "label": "Supporting words or observed action", "limit": 4000}}}, "file": {"title": "Saved Science guide", "reference": "e96f6fcc62e83fa79ce58c2d014ddc8a65b858118ddce3fc14811f98c93552b0", "criteria": ["File identity", "Applicable notice", "Citation"], "fields": {"session": {"required": true, "label": "Anonymous session code", "limit": 80}, "observer": {"required": true, "label": "Observer code", "limit": 80}, "order": {"required": true, "label": "Assigned position in this session", "limit": 80, "options": ["First", "Second", "Third"]}, "exposure": {"required": true, "label": "Prior exposure to this task or scoring key", "limit": 80, "options": ["None reported", "Previously exposed", "Unknown"]}, "medium": {"required": true, "label": "Starting material actually supplied", "limit": 80, "options": ["Saved PDF", "Other starting material", "No material supplied"]}, "outcome": {"required": true, "label": "Task outcome", "limit": 80, "options": ["Completed", "Stopped after starting", "Did not start"]}, "setup": {"required": false, "label": "Device, accommodation or departure from the planned setup", "limit": 4000}, "response": {"required": false, "label": "First answer in the reader’s words, before help", "limit": 4000}, "source": {"required": false, "label": "Source consulted or action observed", "limit": 4000}, "help": {"required": false, "label": "Help given", "limit": 80, "options": ["None", "Before the first answer", "After the first answer", "Unknown"]}, "prompt": {"required": false, "label": "Actual prompt and subsequent answer, if assistance was given", "limit": 4000}, "stop": {"required": false, "label": "Stopping point, or reason the task did not start", "limit": 4000}, "rating1": {"required": true, "label": "First-response rating", "limit": 80, "options": ["Demonstrated", "Contradicted", "Unobserved"]}, "basis1": {"required": false, "label": "Supporting words or observed action", "limit": 4000}, "rating2": {"required": true, "label": "First-response rating", "limit": 80, "options": ["Demonstrated", "Contradicted", "Unobserved"]}, "basis2": {"required": false, "label": "Supporting words or observed action", "limit": 4000}, "rating3": {"required": true, "label": "First-response rating", "limit": 80, "options": ["Demonstrated", "Contradicted", "Unobserved"]}, "basis3": {"required": false, "label": "Supporting words or observed action", "limit": 4000}}}, "sheet": {"title": "Detached catalogue page", "reference": "338327, printed page 4", "criteria": ["Publication identity", "Evidence and limit", "Release authority"], "fields": {"session": {"required": true, "label": "Anonymous session code", "limit": 80}, "observer": {"required": true, "label": "Observer code", "limit": 80}, "order": {"required": true, "label": "Assigned position in this session", "limit": 80, "options": ["First", "Second", "Third"]}, "exposure": {"required": true, "label": "Prior exposure to this task or scoring key", "limit": 80, "options": ["None reported", "Previously exposed", "Unknown"]}, "medium": {"required": true, "label": "Starting material actually supplied", "limit": 80, "options": ["Detached printed sheet", "Page on screen", "Other starting material", "No material supplied"]}, "outcome": {"required": true, "label": "Task outcome", "limit": 80, "options": ["Completed", "Stopped after starting", "Did not start"]}, "setup": {"required": false, "label": "Device, accommodation or departure from the planned setup", "limit": 4000}, "response": {"required": false, "label": "First answer in the reader’s words, before help", "limit": 4000}, "source": {"required": false, "label": "Source consulted or action observed", "limit": 4000}, "help": {"required": false, "label": "Help given", "limit": 80, "options": ["None", "Before the first answer", "After the first answer", "Unknown"]}, "prompt": {"required": false, "label": "Actual prompt and subsequent answer, if assistance was given", "limit": 4000}, "stop": {"required": false, "label": "Stopping point, or reason the task did not start", "limit": 4000}, "rating1": {"required": true, "label": "First-response rating", "limit": 80, "options": ["Demonstrated", "Contradicted", "Unobserved"]}, "basis1": {"required": false, "label": "Supporting words or observed action", "limit": 4000}, "rating2": {"required": true, "label": "First-response rating", "limit": 80, "options": ["Demonstrated", "Contradicted", "Unobserved"]}, "basis2": {"required": false, "label": "Supporting words or observed action", "limit": 4000}, "rating3": {"required": true, "label": "First-response rating", "limit": 80, "options": ["Demonstrated", "Contradicted", "Unobserved"]}, "basis3": {"required": false, "label": "Supporting words or observed action", "limit": 4000}}}}</script><script>const definitions = JSON.parse(document.getElementById('definitions').textContent);
+const selector = document.getElementById('records');
+const statusLine = document.getElementById('status');
+const output = document.getElementById('results');
+const saveButton = document.getElementById('save');
+let revision = 0;
+let summary;
+
+function validate(record) {
+  const spec = Object.hasOwn(definitions, record?.task) && definitions[record.task];
+  if (!spec || record.instrument !== 'Publication reading exercise' ||
+      record.starting_reference !== spec.reference ||
+      JSON.stringify(record.criteria) !== JSON.stringify(spec.criteria)) {
+    throw Error('Unrecognized exercise, starting material or criteria.');
+  }
+  const observation = record.observation;
+  if (!observation || typeof observation !== 'object') throw Error('Missing observation.');
+  const fields = {};
+  for (const [name, field] of Object.entries(spec.fields)) {
+    const value = observation[name];
+    if (typeof value !== 'string' || value.length > field.limit ||
+        (field.required && !value.trim()) ||
+        (field.options && value && !field.options.includes(value))) {
+      throw Error('Check the worksheet field “' + field.label + '”.');
+    }
+    fields[name] = value.trim();
+  }
+  const {outcome, help, stop, source, response, prompt} = fields;
+  const idle = outcome === 'Did not start';
+  const assisted = ['Before the first answer', 'After the first answer'].includes(help);
+  if ((!idle && fields.medium === 'No material supplied') || (help === 'Before the first answer' && response) ||
+      (outcome !== 'Completed' && !stop) || (!idle && !help) || (assisted && !prompt) ||
+      (idle && (source || response || prompt || assisted)) ||
+      (outcome === 'Completed' && !(response || source || prompt))) {
+    throw Error('The outcome, first response and assistance fields disagree.');
+  }
+  for (let i = 1; i <= spec.criteria.length; i++) {
+    if (fields['rating' + i] !== 'Unobserved' &&
+        (idle || help === 'Unknown' || help === 'Before the first answer' || !fields['basis' + i])) {
+      throw Error('An unaided rating lacks an admissible observation.');
+    }
+  }
+  return {task: record.task, ...fields};
+}
+
+function count(records) {
+  const tasks = new Map();
+  const positions = new Map();
+  for (const record of records) {
+    const key = JSON.stringify([record.session, record.task]);
+    if (!tasks.has(key)) tasks.set(key, new Set());
+    tasks.get(key).add(JSON.stringify(record));
+    const position = JSON.stringify([record.session, record.order]);
+    if (!positions.has(position)) positions.set(position, new Set());
+    positions.get(position).add(key);
+  }
+  const collisions = new Set();
+  for (const keys of positions.values()) if (keys.size > 1) for (const key of keys) collisions.add(key);
+  const conflicts = [], groups = new Map();
+  let repeats = records.length;
+  for (const [key, variants] of tasks) {
+    repeats -= variants.size;
+    const r = JSON.parse(variants.values().next().value);
+    if (variants.size > 1 || collisions.has(key)) {
+      conflicts.push({session: r.session, task: r.task});
+      continue;
+    }
+    const groupKey = JSON.stringify([r.task, r.exposure, r.medium]);
+    if (!groups.has(groupKey)) {
+      groups.set(groupKey, {task: r.task, exposure: r.exposure, medium: r.medium,
+        assigned: 0, started: 0, completed: 0, stopped: 0, didNotStart: 0,
+        assistance: {None: 0, 'Before the first answer': 0, 'After the first answer': 0, Unknown: 0},
+        criteria: definitions[r.task].criteria.map(name => ({name, Demonstrated: 0, Contradicted: 0, Unobserved: 0}))});
+    }
+    const group = groups.get(groupKey);
+    group.assigned++;
+    if (r.outcome === 'Did not start') {group.didNotStart++; continue;}
+    group.started++;
+    if (r.outcome === 'Completed') group.completed++;
+    else group.stopped++;
+    group.assistance[r.help]++;
+    group.criteria.forEach((criterion, i) => criterion[r['rating' + (i + 1)]]++);
+  }
+  return {repeats, conflicts, groups: [...groups.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([, g]) => g)};
+}
+
+function element(parent, tag, content) {
+  const node = document.createElement(tag);
+  node.textContent = content;
+  parent.append(node);
+  return node;
+}
+
+function show(files, rejected, report) {
+  output.replaceChildren();
+  statusLine.textContent = files + (files === 1 ? ' file selected. ' : ' files selected. ') + rejected.length + ' rejected. ' + report.repeats +
+    (report.repeats === 1 ? ' duplicate copy ignored. ' : ' duplicate copies ignored. ') + report.conflicts.length + (report.conflicts.length === 1 ? ' conflicting session task withheld.' : ' conflicting session tasks withheld.');
+  if (rejected.length || report.conflicts.length) {
+    element(output, 'h2', 'Records requiring review');
+    const list = element(output, 'ul', '');
+    rejected.forEach(entry => element(list, 'li', entry));
+    report.conflicts.forEach(c => element(list, 'li', 'Session ' + c.session + ', ' + definitions[c.task].title +
+      '. Check differing records or overlapping positions. Select the complete corrected batch again.'));
+  }
+  for (const g of report.groups) {
+    element(output, 'h2', definitions[g.task].title);
+    element(output, 'p', g.medium + ' · Prior exposure: ' + g.exposure + '.');
+    element(output, 'p', g.assigned + ' assigned · ' + g.started + ' started · ' + g.completed +
+      ' completed · ' + g.stopped + ' stopped after starting · ' + g.didNotStart + ' did not start.');
+    const table = element(output, 'table', '');
+    element(table, 'caption', 'First responses among ' + g.started + ' starters');
+    const row = table.createTHead().insertRow();
+    for (const title of ['Criterion', 'Demonstrated', 'Contradicted', 'Unobserved']) element(row, 'th', title).scope = 'col';
+    const body = table.createTBody();
+    for (const c of g.criteria) {
+      const r = body.insertRow();
+      element(r, 'th', c.name).scope = 'row';
+      for (const k of ['Demonstrated', 'Contradicted', 'Unobserved']) element(r, 'td', c[k]);
+    }
+    element(output, 'p', 'Assistance among starters: ' + Object.entries(g.assistance).map(([k,v])=>k+' ('+v+')').join(' · ')+'.');
+  }
+}
+
+selector.addEventListener('change', async () => {
+  const id = ++revision, files = [...selector.files], records = [], rejected = [];
+  output.replaceChildren(); summary = undefined; saveButton.hidden = true;
+  if (!files.length) {statusLine.textContent = 'Select observation files to begin.'; return;}
+  statusLine.textContent = 'Reading the selected files…';
+  for (const file of files) {
+    try {
+      if (file.size > 1024 * 1024) throw Error('This file exceeds the size of a worksheet.');
+      let raw;
+      try {raw = JSON.parse(await file.text());} catch {throw Error('This file could not be read as JSON.');}
+      records.push(validate(raw));
+    } catch (error) {rejected.push(file.name + ' — ' + error.message);}
+    if (id !== revision) return;
+  }
+  const report = count(records);
+  show(files.length, rejected, report);
+  summary = {exercise: 'Publication reading exercise', filesSelected: files.length, filesRejected: rejected.length,
+    duplicateCopies: report.repeats, withheldSessionTasks: report.conflicts.length,
+    scope: 'Selected records only. Each criterion uses starters in its own task, medium and prior-exposure group.',
+    groups: report.groups};
+  saveButton.hidden = !report.groups.length;
+});
+
+saveButton.addEventListener('click', () => {
+  if (!summary) return;
+  const url = URL.createObjectURL(new Blob([JSON.stringify(summary, null, 2)+'\n'], {type:'application/json'}));
+  const link = document.createElement('a'); link.href = url; link.download = 'publication-reading-counts.json';
+  document.body.append(link); link.click(); link.remove(); setTimeout(()=>URL.revokeObjectURL(url), 30000);
+});
+</script></body></html>
