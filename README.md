@@ -8,7 +8,7 @@ Scarlett uses AI in research, software development and technical publishing. An 
 
 ## Research, publishing and technical products
 
-Scarlett OS / ACR OS supports inspection of a review register. Core and the six specialist modules supply the written methods. An editor assessing a reported measurement can consult Science for the observation conditions and Statistics for the population and denominator behind a reported rate.
+[Scarlett OS](https://github.com/KirtusJ/pcp-os) links to the current implementation while the port is under way. Reviewers can use it to inspect a review register. Core and the six specialist modules supply the written methods. An editor assessing a reported measurement can consult Science for the observation conditions and Statistics for the population and denominator behind a reported rate.
 
 Adversarial Claim Review governs the examination of claims in Scarlett. A review records what the evidence supports and leaves the release decision with its designated owner. Other organizations can apply ACR independently. [Software and module catalogue](https://kirtusj.github.io/scarlett/scarlett/technology/) · [ACR protocol](https://github.com/KirtusJ/acr-protocol)
 
