@@ -50,7 +50,7 @@ textarea{display:block;resize:vertical;min-height:5.5rem;field-sizing:content;ov
 <p class="intro">Use one record for one PDF, one printer setup and one observer. Inspect the sheets from the printer before deciding whether they suit the intended use.</p></header>
 <div class="prepare">
 <h2>Print the publication pages</h2>
-<p>Choose the pages needed for the intended use. Page 1 identifies either overview. In Scarlett, page 4 shows the roster and page 5 the joint portrait. ACR page 4 contains the placement and check registers. Confirm the selection in print preview and retain the printed sheets.</p>
+<p>Choose the pages needed for the intended use. Page 1 identifies either overview. In Scarlett, page 4 shows the roster and page 5 the joint portrait. ACR page 4 contains the placement and check registers. Confirm the selection in print preview and retain the printed sheets.<span> If a sheet carries a six-digit address, open its <a href="https://kirtusj.github.io/scarlett/p/">printed-copy record</a> for an inspection form tied to that PDF.</span></p>
 <div class="pdf-links screen">
 <p><strong>Scarlett</strong> <a href="https://kirtusj.github.io/scarlett/publications/scarlett/brand/colour.pdf#page=1">Colour PDF</a> <a href="https://kirtusj.github.io/scarlett/publications/scarlett/brand/bas-relief.pdf#page=1">Bas-relief PDF</a></p>
 <p><strong>ACR Protocol v1.0.0</strong> <a href="https://kirtusj.github.io/scarlett/publications/acr/red-and-white.pdf#page=1">Red and white PDF</a> <a href="https://kirtusj.github.io/scarlett/publications/acr/bas-relief.pdf#page=1">Bas-relief PDF</a></p>
@@ -88,7 +88,7 @@ textarea{display:block;resize:vertical;min-height:5.5rem;field-sizing:content;ov
 <p>Visible labels identify each field for keyboard and assistive-technology users. <a href="https://www.w3.org/WAI/tutorials/forms/labels/">W3C guidance on form labels</a></p></details>
 </main>
 <script>(() => {
-  const files = {"531ebf6700191343e8bf0af7d41a2e82ad4558769f257495cc07e9ce3120be63": {"publication": "Scarlett · Colour", "pages": 7}, "0c4ab495b596a59deb00e4018bb1a0f8bd767c6168465bde8a7d4afb03984f8f": {"publication": "Scarlett · Bas-relief", "pages": 7}, "4f0c4b56519cc886d93aec0c9cb336461d23c52c31e44ea512ccedeb86245c8b": {"publication": "ACR Protocol v1.0.0 · Red and white", "pages": 10}, "ab29e11a100cd8dbe3512281bdfcb18ab2d3f3101673f65d0b14937a18d2ee8f": {"publication": "ACR Protocol v1.0.0 · Bas-relief", "pages": 10}}
+  const files = {"be7a9c5e3b3ce139eedf5bd55e678f150b5530bc01a004ff1196da7bb0137483": {"publication": "Scarlett · Colour", "pages": 7}, "863ebf33ddd9adc67e4e9999b1e9eeaa348ed002e05bec8b6d15e756e0ff4713": {"publication": "Scarlett · Bas-relief", "pages": 7}, "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007": {"publication": "ACR Protocol v1.0.0 · Red and white", "pages": 10}, "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea": {"publication": "ACR Protocol v1.0.0 · Bas-relief", "pages": 10}}
   const get = id => document.getElementById(id)
   const fields = [...document.querySelectorAll('.field input, .field select, .field textarea')]
   const names = new Map(fields.map(field => [field.id, field.labels[0].textContent]))

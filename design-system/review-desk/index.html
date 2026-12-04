@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <link rel="icon" href="data:,">
+  <title>Design and evaluation of the ACR Review Desk</title>
+  <style>
+    :root { color-scheme: light; font: 100%/1.55 "Segoe UI", Arial, sans-serif; color: #191b1b; background: white; }
+    * { box-sizing: border-box; }
+    body,h1,h2,h3,p { margin: 0; }
+    .wrap { width: min(100%,58rem); margin-inline: auto; padding-inline: clamp(1rem,4.6vw,3rem); }
+    nav { padding-block: .7rem; border-bottom: 1px solid #b6baba; display: flex; flex-wrap: wrap; gap: .45rem 1.4rem; font-size: .94rem; }
+    nav a:first-child { margin-right: auto; }
+    header { padding-block: clamp(2.1rem,6vw,4rem) 1.6rem; }
+    .series { font-weight: 650; font-size: .95rem; }
+    h1,h2 { font-family: Georgia,"Times New Roman",serif; font-weight: 400; line-height: 1.13; }
+    h1 { font-size: clamp(2.5rem,6vw,4.3rem); letter-spacing: -.035em; margin: .22em 0; }
+    h2 { font-size: clamp(1.65rem,3.7vw,2.3rem); letter-spacing: -.015em; margin-bottom: .52em; }
+    .intro { font-size: 1.14rem; max-width: 59ch; }
+    p { max-width: 70ch; }
+    a { color: #214751; text-underline-offset: .17em; text-decoration: underline; overflow-wrap: anywhere; }
+    a:hover { text-decoration-thickness: .13em; }
+    :focus-visible { outline: 3px solid #285c68; outline-offset: 3px; }
+    [hidden] { display: none !important; }
+    .check { border-block: 1px solid #aeb3b4; border-top: 2px solid #272b2c; padding-block: 1.4rem 1.55rem; }
+    .controls { margin-block: .85rem .1rem; }
+    label { font-weight: 650; display: block; margin-bottom: .4rem; }
+    .file-tools { display: flex; flex-wrap: wrap; gap: .6rem .9rem; align-items: center; }
+    input, button { font: inherit; color: inherit; }
+    input[type=file] { flex: 0 1 28rem; width: 100%; min-width: 0; max-width: 100%; border: 1px solid #7e888b; padding: .4rem; background: #fff; border-radius: .15rem; }
+    input::file-selector-button, button { padding: .34rem .65rem; margin-right: .5rem; border: 1px solid #7a8283; border-radius: .13rem; background: #f4f5f4; }
+    input::file-selector-button, button:enabled, summary { cursor: pointer; }
+    button { background: white; margin: 0; }
+    button:disabled { opacity: .6; }
+    .note { font-size: .94rem; }
+    #load-state { margin-block: .6rem; }
+    .result { border-left: 3px solid #405256; padding-left: 1rem; margin-top: 1.35rem; }
+    .result:empty { margin: 0; padding: 0; border: 0; }
+    h3 { font-size: 1.15rem; line-height: 1.35; }
+    .result p, .result a, details { margin-top: .4rem; }
+    .result a { display: inline-block; }
+    .result ul { list-style: none; padding: 0; margin: .5rem 0; }
+    .result li+li { margin-top: .75rem; }
+    details { margin-top: .85rem; }
+    summary { font-weight: 600; }
+    code { overflow-wrap: anywhere; font: .92em/1.55 Consolas,monospace; }
+    .manual { max-width: 46rem; padding-block: 1.7rem 2.8rem; }
+    .manual p+p { margin-top: .6rem; }
+    @media print { nav,.controls,#load-state { display:none; } .wrap { width:auto; padding:0; } header {padding-top:0;} }
+  
+main.wrap {padding-block:2rem 4rem} main > p, main > section {margin-block:1rem} main li {margin-block:.45rem}</style>
+  </head>
+<body>
+  <nav class="wrap" aria-label="Publication navigation">
+    <a href="#publication">Skip to publication details</a>
+    <a href="/scarlett/">Publication library</a>
+    <a href="/scarlett/corrections/">Publication history and corrections</a>
+  </nav>
+  <main class="wrap" id="publication" tabindex="-1"><article><h1>Design and evaluation of the ACR Review Desk</h1><p>The <a href="https://kirtusj.github.io/acr-protocol/">standalone desk</a> follows a catalogue claim from commission to handoff. The proof illustration gives the reader an object to inspect. Only the rows in the assigned packet can support a finding.</p><h2>Evidence, judgment and handoff</h2><p>The desk shows one evidence packet at a time. The reviewer cites a placement and one or more check rows, explains the finding and identifies the decision owner. Feedback follows submission. The export distinguishes the first and latest responses and records the packet checksum. The selected finding and citations can be checked mechanically. A person still needs to assess the reasoning and its limits.</p><h2>What the next reader study should measure</h2><p>Give first-time readers an unfamiliar packet and ask them to prepare a finding without instructions about the interface. Count all attempts, including incomplete handoffs. Record whether the reader found the correct source, distinguished a missing row from a negative finding and identified the release editor. Record time to the first relevant citation, requests for help and completion time separately.</p><p>For a comparison, assign equivalent cases and the same time allowance to the desk and the existing worksheet. Allocate different readers or counterbalance unfamiliar cases. Preserve first responses before feedback, include keyboard and screen-reader users, and publish counts with their denominators. A maintenance simulation and a catalogue review teach different tasks. Their completion times cannot establish a product ranking.</p><h2>Where the evidence should guide the design</h2><p>If readers select the wrong photograph, revisit how the placement map connects to the register. If they infer that a missing row disproves a claim, revisit how the packet describes its limits. Test those changes before adding a second domain or another visual mode. <a href="/scarlett/design-system/sources/">Interface precedents and sources</a>.</p></article></main>
+</body>
+</html>
