@@ -38,7 +38,7 @@ To document an AI-assisted review, identify the material supplied, preserve the 
 
 ## Scarlett Brand and technical publications
 
-The [Brand overview in colour](publications/scarlett/brand/colour.pdf) and the [bas-relief PDF](publications/scarlett/brand/bas-relief.pdf) contain the approved identity, portraits and reproduction guidance. Scarlett is for actual publication and review work. Its use for roleplaying is prohibited. Core and the six specialist modules contain the technical method and its editorial applications. [Scarlett Brand overview](https://kirtusj.github.io/scarlett/publications/scarlett/brand/) · [Module source correspondence](https://kirtusj.github.io/scarlett/publications/scarlett/method/)
+The [Brand overview in colour](publications/scarlett/brand/colour.pdf) and the [bas-relief PDF](publications/scarlett/brand/bas-relief.pdf) show Scarlett standing on Rodrick’s shoulder. Page 5 identifies the details to preserve when reproducing the joint portrait. Scarlett is for actual publication and review work. Its use for roleplaying is prohibited. Core and the six specialist modules contain the technical method and its editorial applications. [Scarlett Brand overview](https://kirtusj.github.io/scarlett/publications/scarlett/brand/) · [Module source correspondence](https://kirtusj.github.io/scarlett/publications/scarlett/method/)
 
 The [method source catalogue](https://kirtusj.github.io/scarlett/publications/scarlett/method/#deposit-inventories) distinguishes the files published here from the historical distribution. Use the [current deposit manifest](publications/scarlett/method/deposit-manifest.json) to verify a checkout.
 
