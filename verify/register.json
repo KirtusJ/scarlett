@@ -803,8 +803,8 @@
       "issue": "ACR",
       "family": "ACR",
       "treatment": "Red and white",
-      "bytes": 263933,
-      "sha256": "565e772ef668d6494e43d794ce5c952e41683ae00b3b4947e85157decad21d9d",
+      "bytes": 266245,
+      "sha256": "9a5fe873558597625d8cf754a10ac3dcb3315fec12d35f4c941bee7e9c46d04b",
       "pdf": "/scarlett/publications/acr/red-and-white.pdf",
       "record": "/scarlett/records/acr/",
       "current": true,
@@ -814,8 +814,8 @@
       "issue": "ACR",
       "family": "ACR",
       "treatment": "Bas-relief",
-      "bytes": 384323,
-      "sha256": "2fa9dd1de186901b95f855343d778480039a7f164ba9486e9a81f8cc02435f10",
+      "bytes": 386633,
+      "sha256": "7a1543d4e0946e6ec2166b3d213df631a6fab49506986623bc8833a3da37de75",
       "pdf": "/scarlett/publications/acr/bas-relief.pdf",
       "record": "/scarlett/records/acr/",
       "current": true,
@@ -1132,6 +1132,30 @@
       "current": false,
       "productVersion": "v1.0.0",
       "sourceCommit": "ec8aeaf36f19871e624b879e4408c718311f2b50"
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 263933,
+      "sha256": "565e772ef668d6494e43d794ce5c952e41683ae00b3b4947e85157decad21d9d",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/b64fade740a5771fddb76da51df4f28882edf8de/publications/acr/red-and-white.pdf",
+      "record": "/scarlett/records/deposit/565e772ef668d6494e43d794ce5c952e41683ae00b3b4947e85157decad21d9d/",
+      "current": false,
+      "productVersion": "v1.0.0",
+      "sourceCommit": "b64fade740a5771fddb76da51df4f28882edf8de"
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 384323,
+      "sha256": "2fa9dd1de186901b95f855343d778480039a7f164ba9486e9a81f8cc02435f10",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/b64fade740a5771fddb76da51df4f28882edf8de/publications/acr/bas-relief.pdf",
+      "record": "/scarlett/records/deposit/2fa9dd1de186901b95f855343d778480039a7f164ba9486e9a81f8cc02435f10/",
+      "current": false,
+      "productVersion": "v1.0.0",
+      "sourceCommit": "b64fade740a5771fddb76da51df4f28882edf8de"
     }
   ],
   "companionRegister": "paired",
@@ -4843,8 +4867,8 @@
       "pdf": "/scarlett/publications/scarlett/brand/colour.pdf",
       "record": "/scarlett/publications/scarlett/brand/",
       "current": true,
-      "sha256": "05c659fa6c1f010bf7c6b4d9670f79cdde3e4f0cf9342fcc5d475a0aeb2328d1",
-      "bytes": 16127301
+      "sha256": "2cb168625f91769c7a31ebaf15251d9add4aee648f390874654e2f0227e3f132",
+      "bytes": 16130050
     },
     {
       "title": "Scarlett Brand overview",
@@ -4852,8 +4876,8 @@
       "pdf": "/scarlett/publications/scarlett/brand/bas-relief.pdf",
       "record": "/scarlett/publications/scarlett/brand/",
       "current": true,
-      "sha256": "59134708f99c68b291490551c4c7adcb59f2db46dd72eca13710744529110729",
-      "bytes": 7984981
+      "sha256": "936bcd9c23f0766a28308d388c81b62a5bda5f14bc190e0fffddff959796726f",
+      "bytes": 7987730
     }
   ],
   "brandDeposits": [
@@ -5076,6 +5100,26 @@
       "sha256": "4012e14e73c7df1593d121d28c9e510e0cd87f6378356efa2d5aebdaa65a488f",
       "bytes": 7983734,
       "sourceCommit": "b5d195294dc100271e01388d2143a029dd0780ea"
+    },
+    {
+      "title": "Scarlett Brand overview",
+      "treatment": "Colour",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/1c29f6f341fb161a4b8369b252bb89abf7f7fc9d/publications/scarlett/brand/colour.pdf",
+      "record": "/scarlett/records/deposit/05c659fa6c1f010bf7c6b4d9670f79cdde3e4f0cf9342fcc5d475a0aeb2328d1/",
+      "current": false,
+      "sha256": "05c659fa6c1f010bf7c6b4d9670f79cdde3e4f0cf9342fcc5d475a0aeb2328d1",
+      "bytes": 16127301,
+      "sourceCommit": "1c29f6f341fb161a4b8369b252bb89abf7f7fc9d"
+    },
+    {
+      "title": "Scarlett Brand overview",
+      "treatment": "Bas-relief",
+      "pdf": "https://github.com/KirtusJ/scarlett/blob/1c29f6f341fb161a4b8369b252bb89abf7f7fc9d/publications/scarlett/brand/bas-relief.pdf",
+      "record": "/scarlett/records/deposit/59134708f99c68b291490551c4c7adcb59f2db46dd72eca13710744529110729/",
+      "current": false,
+      "sha256": "59134708f99c68b291490551c4c7adcb59f2db46dd72eca13710744529110729",
+      "bytes": 7984981,
+      "sourceCommit": "1c29f6f341fb161a4b8369b252bb89abf7f7fc9d"
     }
   ],
   "noticeIndex": {
@@ -5255,8 +5299,8 @@
       "e04a961082ea0907a506785913894b5af49425058e9f53c4f1846f2266749b05": [
         "pdf-inline-emphasis"
       ],
-      "565e772ef668d6494e43d794ce5c952e41683ae00b3b4947e85157decad21d9d": [],
-      "2fa9dd1de186901b95f855343d778480039a7f164ba9486e9a81f8cc02435f10": [],
+      "9a5fe873558597625d8cf754a10ac3dcb3315fec12d35f4c941bee7e9c46d04b": [],
+      "7a1543d4e0946e6ec2166b3d213df631a6fab49506986623bc8833a3da37de75": [],
       "07575d45c92ee0b749aea72f8d124f3832feb951d65ad30f29d31c99fbbd9efc": [
         "pdf-inline-emphasis"
       ],
@@ -5319,6 +5363,8 @@
       "a6b8d00c5070a8ed022de45b610f120fe0202a62238095648ca4b4223257f7c0": [],
       "c7966a209555590be2487e21ff98b297e18beededd0d7a82d91dee241bec8c9d": [],
       "b8deeed51898d4410bf40e30ee69671b018729e3b3a14ab23ab15da8d5702643": [],
+      "565e772ef668d6494e43d794ce5c952e41683ae00b3b4947e85157decad21d9d": [],
+      "2fa9dd1de186901b95f855343d778480039a7f164ba9486e9a81f8cc02435f10": [],
       "6d66a1b65af4ff25c23b366531352175542fcfcd718d123943d02c40eb3ad6b3": [
         "pdf-inline-emphasis"
       ],
@@ -6029,8 +6075,8 @@
       "3fe40bcc5101be09b1c5008137a085dcb9e2b4ba9e74a1464b67445648bf4dd4": [
         "pdf-inline-emphasis"
       ],
-      "05c659fa6c1f010bf7c6b4d9670f79cdde3e4f0cf9342fcc5d475a0aeb2328d1": [],
-      "59134708f99c68b291490551c4c7adcb59f2db46dd72eca13710744529110729": [],
+      "2cb168625f91769c7a31ebaf15251d9add4aee648f390874654e2f0227e3f132": [],
+      "936bcd9c23f0766a28308d388c81b62a5bda5f14bc190e0fffddff959796726f": [],
       "896ae680592c0b8489e8575341d822ae6873b71d568206c66c18f6505d3d8693": [
         "pdf-inline-emphasis",
         "pdf-bookmarks"
@@ -6084,7 +6130,9 @@
       "63275da33cce9574279a4e17296bcb88a1656480da674f789da5791551eda7f0": [],
       "db09e9aaea4c65a76fd739bd5d7181011e7cfc6b5047a966a6c56ce9df4ab322": [],
       "d25ae01d607542e1aa4ba0dfbfe22dba23e13a4a7c114a3e12c6b3c8bd71cc55": [],
-      "4012e14e73c7df1593d121d28c9e510e0cd87f6378356efa2d5aebdaa65a488f": []
+      "4012e14e73c7df1593d121d28c9e510e0cd87f6378356efa2d5aebdaa65a488f": [],
+      "05c659fa6c1f010bf7c6b4d9670f79cdde3e4f0cf9342fcc5d475a0aeb2328d1": [],
+      "59134708f99c68b291490551c4c7adcb59f2db46dd72eca13710744529110729": []
     }
   }
 }
