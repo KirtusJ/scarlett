@@ -8,6 +8,8 @@ AI contributes at several stages. A researcher might use a model to explore comp
 
 [Scarlett website](https://kirtusj.github.io/scarlett/scarlett/) · [Publication library](https://kirtusj.github.io/scarlett/publications/documents/) · [Static website source](website/)
 
+The [ACR Review Desk](https://kirtusj.github.io/acr-protocol/) lets a reader examine the West Hall catalogue proof, cite the source rows and download a finding for the release editor. Three practice packets vary the photograph or the evidence available. The [Scarlett-hosted desk](https://kirtusj.github.io/scarlett/review-desk/) provides the same exercise.
+
 ## Research, publishing and technical products
 
 [Scarlett OS](https://github.com/KirtusJ/pcp-os) links to the current implementation while the port is under way. Reviewers can use it to inspect a review register. Core and the six specialist modules supply the written methods. An editor assessing a reported measurement can consult Science for the observation conditions and Statistics for the population and denominator behind a reported rate.
