@@ -8,7 +8,9 @@ AI contributes at several stages. A researcher might use a model to explore comp
 
 [Scarlett website](https://kirtusj.github.io/scarlett/scarlett/) · [Publication library](https://kirtusj.github.io/scarlett/publications/documents/) · [Static website source](website/)
 
-The [ACR Review Desk](https://kirtusj.github.io/acr-protocol/) lets a reader examine the West Hall catalogue proof, cite the source rows and download a finding for the release editor. Three practice packets vary the photograph or the evidence available. For a short explanation of the editor’s decision, [read the worked case](https://kirtusj.github.io/acr-protocol/worked-case/). For an unaided review, send the [partial-register evidence sheet](https://kirtusj.github.io/acr-protocol/cases/wh-02/). It contains the commission and its source rows. Feedback is available separately in the guided assessment. The [facilitator guide](https://kirtusj.github.io/acr-protocol/reader-study/) includes an unfamiliar transfer task for testing comprehension. The [Scarlett-hosted desk](https://kirtusj.github.io/scarlett/review-desk/) provides the same exercise.
+The [product catalogue](https://kirtusj.github.io/scarlett/scarlett/products/) covers Core, specialist modules and the three tiers. [Pricing and source access](https://kirtusj.github.io/scarlett/scarlett/pricing/) includes the [open-source Personal distribution](distributions/personal/) and the contact for Commercial and Enterprise quotations.
+
+In the [Relay Newswire case](https://kirtusj.github.io/acr-protocol/relay/), a newsroom editor leads two AI directors investigating why an open story panel moved to the wrong headline. Follow the evidence, test the correction and decide whether to accept the handoff. The [principal’s briefing](https://kirtusj.github.io/acr-protocol/relay/briefing.html) explains the decision in the fictional incident.
 
 The [printed overview copy index](https://kirtusj.github.io/scarlett/publications/documents/printed-copies/) identifies the PDF and page associated with a six-digit footer code. The [overview collection](https://kirtusj.github.io/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip) also includes this index for offline use.
 
@@ -23,6 +25,8 @@ The [Meridian review window](https://kirtusj.github.io/acr-protocol/meridian/) p
 The [Fenwick dispatch inspection](https://kirtusj.github.io/acr-protocol/fenwick/) applies Scarlett Core and Quality Assurance to a corrective-action trial. The [quality manager’s briefing](https://kirtusj.github.io/acr-protocol/fenwick/briefing.html) distinguishes a correct reprint from evidence that the underlying process produced the right label.
 
 [Linden Service Centre](https://kirtusj.github.io/acr-protocol/linden/) applies Scarlett Core and Statistics to a service-performance claim. The [director’s briefing](https://kirtusj.github.io/acr-protocol/linden/briefing.html) distinguishes the rate on the work received from a comparison at a fixed workload mix and shows how many missing outcomes would change the finding.
+
+The [ACR Review Desk](https://kirtusj.github.io/acr-protocol/) lets a reader examine the West Hall catalogue proof, cite the source rows and download a finding for the release editor. Three practice packets vary the photograph or the evidence available. For a short explanation of the editor’s decision, [read the worked case](https://kirtusj.github.io/acr-protocol/worked-case/). For an unaided review, send the [partial-register evidence sheet](https://kirtusj.github.io/acr-protocol/cases/wh-02/). It contains the commission and its source rows. Feedback is available separately in the guided assessment. The [facilitator guide](https://kirtusj.github.io/acr-protocol/reader-study/) includes an unfamiliar transfer task for testing comprehension. The [Scarlett-hosted desk](https://kirtusj.github.io/scarlett/review-desk/) provides the same exercise.
 
 ## Research, publishing and technical products
 
