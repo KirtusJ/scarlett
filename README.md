@@ -14,7 +14,7 @@ AI contributes at several stages. A researcher might use a model to explore comp
 
 Adversarial Claim Review governs the examination of claims in Scarlett. A review records what the evidence supports and leaves the release decision with its designated owner. Other organizations can apply ACR independently. [Software and module catalogue](https://kirtusj.github.io/scarlett/scarlett/technology/) · [ACR protocol](https://github.com/KirtusJ/acr-protocol)
 
-A six-digit address on an overview page leads to its [printed-copy record](https://kirtusj.github.io/scarlett/p/), which identifies the cited PDF, its publication status and any notices. To identify a saved file by its contents, use the [PDF checker](https://kirtusj.github.io/scarlett/verify/).
+A six-digit address on an overview page leads to its [printed-copy record](https://kirtusj.github.io/scarlett/p/), which identifies the cited PDF, its publication status and any notices. The section links on that record open the cited PDF at its printed page number. To identify a saved file by its contents, use the [PDF checker](https://kirtusj.github.io/scarlett/verify/).
 
 The [Brand guide’s officer and member portraits](https://kirtusj.github.io/scarlett/publications/scarlett/brand/#roster) identify the figures used in Scarlett publications. Review commissions and publication appointments identify the people responsible for findings and release decisions.
 
