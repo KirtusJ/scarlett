@@ -2,7 +2,9 @@
 
 [![Scarlett in profile, with a blue cheek and layered green mantle feathers](branding/library/scarlett-page-colour/high.png)](https://kirtusj.github.io/scarlett/scarlett/)
 
-Scarlett uses AI in research, software development and technical publishing. An assistant can compare observations, draft a test or challenge an interpretation. The published guides show how a reviewer checks the result against the original record and identifies who can authorize release. [AI in Scarlett’s work](https://kirtusj.github.io/scarlett/scarlett/technology/#artificial-intelligence)
+Scarlett is a research, development and publishing organization. It pursues its own research questions, builds software and publishes technical work by its researchers and outside contributors. Its publication library brings together methods that others can use in their own investigations.
+
+AI contributes at several stages. A researcher might use a model to explore competing explanations, a developer to design a test, or an editor to trace a passage to its source. When a publication relies on that work, the reader should be able to identify the contribution and examine the evidence behind the conclusion. [How Scarlett works with AI](https://kirtusj.github.io/scarlett/scarlett/technology/#artificial-intelligence)
 
 [Scarlett website](https://kirtusj.github.io/scarlett/scarlett/) · [Publication library](https://kirtusj.github.io/scarlett/publications/documents/) · [Static website source](website/)
 
