@@ -378,6 +378,11 @@
         answer.replaceChildren()
       })
       form.hidden = false
+      const citations = new URLSearchParams(window.location.search).getAll('sha256')
+      if (citations.length === 1 && /^[0-9a-f]{64}$/i.test(citations[0])) {
+        field.value = citations[0].toLowerCase()
+        form.requestSubmit()
+      }
       if (!window.isSecureContext || !window.crypto?.subtle || typeof Blob.prototype.arrayBuffer !== 'function') {
         loadState.textContent = 'The register is ready. This browser can look up a recorded digest. File comparison requires local SHA-256 support.'
         return
