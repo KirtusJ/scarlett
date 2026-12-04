@@ -803,8 +803,8 @@
       "issue": "ACR",
       "family": "ACR",
       "treatment": "Red and white",
-      "bytes": 281487,
-      "sha256": "2cde85df47b19c9cdcc91584de2d9ea06effb17f84e321ed1a50db84d426e122",
+      "bytes": 282021,
+      "sha256": "b830268cf9322fa23bfa64fb2c337a2ff095744c0d9fd0397ed5777b475aef8f",
       "pdf": "/scarlett/publications/acr/red-and-white.pdf",
       "record": "/scarlett/records/acr/",
       "current": true,
@@ -814,8 +814,8 @@
       "issue": "ACR",
       "family": "ACR",
       "treatment": "Bas-relief",
-      "bytes": 401454,
-      "sha256": "38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7",
+      "bytes": 401960,
+      "sha256": "721d3c063a8d1ef83ac8cf98256576bd0cd403d8171113763ebd9f69f8c51d7e",
       "pdf": "/scarlett/publications/acr/bas-relief.pdf",
       "record": "/scarlett/records/acr/",
       "current": true,
@@ -1324,6 +1324,30 @@
       "current": false,
       "productVersion": "v1.0.0",
       "sourceCommit": "ad39ce51eeef6667671f72b52af07c19d70269b5"
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Red and white",
+      "bytes": 281487,
+      "sha256": "2cde85df47b19c9cdcc91584de2d9ea06effb17f84e321ed1a50db84d426e122",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/f8ff78caa6d219e16cbdf465995d3c79695c7023/publications/acr/red-and-white.pdf",
+      "record": "/scarlett/records/deposit/2cde85df47b19c9cdcc91584de2d9ea06effb17f84e321ed1a50db84d426e122/",
+      "current": false,
+      "productVersion": "v1.0.0",
+      "sourceCommit": "f8ff78caa6d219e16cbdf465995d3c79695c7023"
+    },
+    {
+      "issue": "ACR",
+      "family": "ACR",
+      "treatment": "Bas-relief",
+      "bytes": 401454,
+      "sha256": "38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7",
+      "pdf": "https://github.com/KirtusJ/acr-protocol/blob/f8ff78caa6d219e16cbdf465995d3c79695c7023/publications/acr/bas-relief.pdf",
+      "record": "/scarlett/records/deposit/38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7/",
+      "current": false,
+      "productVersion": "v1.0.0",
+      "sourceCommit": "f8ff78caa6d219e16cbdf465995d3c79695c7023"
     }
   ],
   "companionRegister": "paired",
@@ -7052,7 +7076,9 @@
       "abbffb981342ca655c074d73b68ae03ae044e6e17896f174fd193f2fd1be2b0d": [],
       "3ce3da7a3597b03d3c21bcf21e00221013905264dc8281d865065536edcf61d2": [],
       "fcfc0050f5efbec820bd170acc22890f5dca66c4c78067d93175593eb18eef5c": [],
-      "4adff0fb0d09e0f0a4a61f3c5e7952c2b2e731d4b42883703ee60ed7bb80d255": []
+      "4adff0fb0d09e0f0a4a61f3c5e7952c2b2e731d4b42883703ee60ed7bb80d255": [],
+      "b830268cf9322fa23bfa64fb2c337a2ff095744c0d9fd0397ed5777b475aef8f": [],
+      "721d3c063a8d1ef83ac8cf98256576bd0cd403d8171113763ebd9f69f8c51d7e": []
     }
   }
 }
