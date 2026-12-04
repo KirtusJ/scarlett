@@ -88,7 +88,7 @@ textarea{display:block;resize:vertical;min-height:5.5rem;field-sizing:content;ov
 <p>Visible labels identify each field for keyboard and assistive-technology users. <a href="https://www.w3.org/WAI/tutorials/forms/labels/">W3C guidance on form labels</a></p></details>
 </main>
 <script>(() => {
-  const files = {"be7a9c5e3b3ce139eedf5bd55e678f150b5530bc01a004ff1196da7bb0137483": {"publication": "Scarlett · Colour", "pages": 7}, "863ebf33ddd9adc67e4e9999b1e9eeaa348ed002e05bec8b6d15e756e0ff4713": {"publication": "Scarlett · Bas-relief", "pages": 7}, "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007": {"publication": "ACR Protocol v1.0.0 · Red and white", "pages": 10}, "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea": {"publication": "ACR Protocol v1.0.0 · Bas-relief", "pages": 10}}
+  const files = {"07a4aff1afcc352e323219ccdab91388af3453449c74c846050e9f64c6603f24": {"publication": "Scarlett · Colour", "pages": 7}, "8e99050856e41eff1c04d08c821145532fc842faff8db34db4569608b1460967": {"publication": "Scarlett · Bas-relief", "pages": 7}, "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007": {"publication": "ACR Protocol v1.0.0 · Red and white", "pages": 10}, "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea": {"publication": "ACR Protocol v1.0.0 · Bas-relief", "pages": 10}}
   const get = id => document.getElementById(id)
   const fields = [...document.querySelectorAll('.field input, .field select, .field textarea')]
   const names = new Map(fields.map(field => [field.id, field.labels[0].textContent]))
