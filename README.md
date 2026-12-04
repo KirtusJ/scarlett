@@ -10,6 +10,8 @@ AI contributes at several stages. A researcher might use a model to explore comp
 
 The [ACR Review Desk](https://kirtusj.github.io/acr-protocol/) lets a reader examine the West Hall catalogue proof, cite the source rows and download a finding for the release editor. Three practice packets vary the photograph or the evidence available. For a short explanation of the editor’s decision, [read the worked case](https://kirtusj.github.io/acr-protocol/worked-case/). For an unaided review, send the [partial-register evidence sheet](https://kirtusj.github.io/acr-protocol/cases/wh-02/). It contains the commission and its source rows. Feedback is available separately in the guided assessment. The [facilitator guide](https://kirtusj.github.io/acr-protocol/reader-study/) includes an unfamiliar transfer task for testing comprehension. The [Scarlett-hosted desk](https://kirtusj.github.io/scarlett/review-desk/) provides the same exercise.
 
+The two [case studies](https://kirtusj.github.io/acr-protocol/#specialists) illustrate separate disciplines. West Hall uses Scarlett Core and Science to examine recorded observations. In the [North Quay file handoff](https://kirtusj.github.io/acr-protocol/north-quay/), Scarlett Core and Cryptography connect a byte-level comparison to a publisher’s deposit record.
+
 ## Research, publishing and technical products
 
 [Scarlett OS](https://github.com/KirtusJ/pcp-os) links to the current implementation while the port is under way. Reviewers can use it to inspect a review register. Core and the six specialist modules supply the written methods. An editor assessing a reported measurement can consult Science for the observation conditions and Statistics for the population and denominator behind a reported rate.
