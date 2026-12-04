@@ -14,10 +14,64 @@ a{color:inherit;text-underline-offset:.17em;overflow-wrap:anywhere}a:focus-visib
 h1,h2,h3{line-height:1.2;text-wrap:balance}h1{font-size:clamp(2.2rem,6vw,3.7rem);margin:.5rem 0}h2{font-size:clamp(1.55rem,4vw,2.3rem)}h3{margin:1.5rem 0 .4rem}
 section{padding:1.5rem 0 2rem;border-bottom:1px solid #aaa}p{max-width:72ch}figure{margin:1rem 0}img{max-width:100%;height:auto;display:block}.plate{max-height:24rem;object-fit:contain;object-position:left}.roster,.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));gap:1.2rem}.joint img{max-height:26rem}
 figcaption{margin-top:.4rem}.toc a,.toc-links a{display:flex;align-items:baseline;gap:.6rem;justify-content:space-between;padding:.4rem 0;border-bottom:1px solid #ccc}
-table{border-collapse:collapse;width:100%;font-size:.94rem}caption{text-align:left;font-weight:650;padding:.45rem 0}th,td{padding:.5rem;text-align:left;vertical-align:top;border-bottom:1px solid #aaa}th{border-bottom:2px solid #555}.table-wrap{max-width:100%;overflow:auto}
+tr:target{outline:2px solid currentColor;outline-offset:-2px}aside{margin:2rem 0}table{border-collapse:collapse;width:100%;font-size:.94rem}caption{text-align:left;font-weight:650;padding:.45rem 0}th,td{padding:.5rem;text-align:left;vertical-align:top;border-bottom:1px solid #aaa}th{border-bottom:2px solid #555}.table-wrap{max-width:100%;overflow:auto}
 footer,.running{display:none}.page-label,.locline,.subcode,.series,.pub-address,.paper-id{font-size:.9rem}.page-label{font-weight:650}.paper-id span,.pub-address a{display:inline-block;margin-right:.55rem}.subcode{margin-right:.45rem}.word{font-family:Georgia,serif;font-weight:400}
 .narrow{font-size:.92rem}@media(min-width:45rem){.narrow{display:none}}@media print{body>header{display:none}section{break-before:page}body{font-size:11pt}.table-wrap{overflow:visible}}
 """
+
+def attach_evidence(result, portal, is_brand):
+    """Resolve the two citations locally and keep the published provenance visible."""
+    namespace = ORIGIN + '/scarlett/publications/acr/'
+    source_dir = portal/'publications/acr'
+    reference = html.parse(str(source_dir/'index.html'), parser=html.HTMLParser(encoding='utf-8'))
+    canonical, = reference.xpath('//table[tbody/tr[@id="D1"]]')
+    ids = ['R1', 'R2', 'D1']
+    if canonical.xpath('./tbody/tr/@id') != ids:
+        raise ValueError('The West Hall decision table needs editorial review')
+    main = result.find('body/main')
+    supplement = etree.SubElement(main,'aside',id='companion-evidence',attrib={'aria-labelledby':'evidence-heading'})
+    etree.SubElement(supplement,'h2',id='evidence-heading').text = 'West Hall source records for proof B'
+    etree.SubElement(supplement,'p').text = ('Companion material for the fictional catalogue case. The placement map and check register were frozen at 09:00 UTC on 3 December 2026. The later assessment and release decision are recorded separately in the ACR overview on printed page 9.')
+    if is_brand:
+        table = deepcopy(canonical)
+        wrap = etree.SubElement(supplement,'div',{'class':'table-wrap','tabindex':'0','role':'region','aria-label':table.findtext('caption')})
+        wrap.append(table)
+    else:
+        table, = main.xpath('.//section//table[tbody/tr/th[contains(.,"D1")]]')
+    def cells(row):
+        return [' '.join(''.join(c.itertext()).split()) for c in row]
+    if [cells(r) for r in table.xpath('.//tr')] != [cells(r) for r in canonical.xpath('.//tr')]:
+        raise ValueError('The issued decision rows disagree with the public reference')
+    for tr,key in zip(table.xpath('./tbody/tr'),ids,strict=True):
+        tr.set('id',key)
+        tr.set('tabindex','-1')
+    for key in ['R2','D1']:
+        original = namespace+'#'+key
+        citation, = main.xpath('./section//a[@href=$url]',url=original)
+        citation.set('href','#'+key)
+        citation.set('data-source',original)
+    etree.SubElement(supplement,'p').text = 'Download the two CSV files to compare the photograph, intended use and words recorded for each check. The files are included in this HTML copy.'
+    files = etree.SubElement(supplement,'ul')
+    for name, label in [('pm-2-placements.csv','Placement map PM-2'),('ir-7-checks.csv','Check register IR-7')]:
+        original = namespace+'evidence/'+name
+        payload = (source_dir/'evidence'/name).read_bytes()
+        targets = main.xpath('./section//a[@href=$url]',url=original)
+        if len(targets) != (0 if is_brand else 1):
+            raise ValueError('Unexpected source register references: '+name)
+        item = etree.SubElement(files,'li')
+        local = etree.SubElement(item,'a')
+        local.text = label+' (CSV)'
+        for target in [local,*targets]:
+            target.set('href','data:text/csv;base64,'+base64.b64encode(payload).decode('ascii'))
+            target.set('download',name)
+            target.set('data-source',original)
+        local.tail = ' · '
+        etree.SubElement(item,'a',href=original).text = 'Published '+label+' online'
+    p = etree.SubElement(supplement,'p')
+    if not is_brand:
+        etree.SubElement(p,'a',href='#R2').text = 'Assessment and release decision on printed page 9'
+        p[-1].tail = ' · '
+    etree.SubElement(p,'a',href=namespace+'#AC-09').text = 'Published decision register online'
 
 def build(source, portal, code, title):
     doc = html.parse(str(source), parser=html.HTMLParser(encoding='utf-8'))
@@ -72,6 +126,7 @@ def build(source, portal, code, title):
             wrap = html.Element('div',{'class':'table-wrap','tabindex':'0','role':'region','aria-label':caption or f'Table {i} on printed page {number}'})
             t.addprevious(wrap)
             wrap.append(t)
+    attach_evidence(result, portal, title.startswith('Scarlett'))
     ids=result.xpath('//@id')
     if len(set(ids)) != len(ids) or any(h[1:] not in ids for h in result.xpath('//a[starts-with(@href,"#")]/@href')):
         raise ValueError('Ambiguous or unresolved document reference')
