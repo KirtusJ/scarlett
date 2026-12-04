@@ -1,0 +1,24 @@
+{
+  "core_descriptor_sha256": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+  "aliases": {
+    "contracts/command_interface.md": "method/SUPPLEMENTS/Core_Conditional/Command_Interface.md",
+    "contracts/record_contracts.md": "method/SUPPLEMENTS/Core_Conditional/Record_Contracts.md",
+    "methods/catalog.md": "method/SUPPLEMENTS/Core_Conditional/Methods_Catalog.md"
+  },
+  "files": {
+    "method/MODULES/01_Core/SOURCE/Specification.md": "649211ff2d765e06b5d5eb31dc80af6f97aedea242f2dcb5b77b3fa270ef34d6",
+    "method/MODULES/02_Mathematics/SOURCE/Specification.md": "8da02f39bd7f91a6f3768644695e6d51739ac9cd5216f606f32647eac5c03361",
+    "method/MODULES/03_Science/SOURCE/Specification.md": "e1a3466816fb4b57e787ed91e51dd2f1c3a67eca5fb8d033900e31f07c5b417e",
+    "method/MODULES/04_Engineering/SOURCE/Specification.md": "a7a9b21b2c73753510c9fa854fbd2c96cbec6c7f4ebdd5c69b783c1f5ef3b28e",
+    "method/MODULES/05_Cryptography/SOURCE/Specification.md": "601502fa38d246c8c84a64ad5afd410023d3256f38ba56a1c3bc84683691efc7",
+    "method/MODULES/06_Statistics/SOURCE/Specification.md": "da11d9702d69c2d168c60ac63801be6c78c208677dc5f153106d83ba04378643",
+    "method/MODULES/07_Quality_Assurance/SOURCE/Specification.md": "60f22e0318c87b5151f7498010fc9161b488568ac0d42b28050e0188e39c34c2",
+    "method/REFERENCE/Module_Catalog.csv": "d258172ae21c23d65af4b0b0b723e37aa875007b1574b43c7a5d974b31f8ed98",
+    "method/REFERENCE/Path_Crosswalk.csv": "6dc32a3ee7f0878ca3b39212cca64386e4ee20801ed6c22d76e2a15388ffb36d",
+    "method/RELEASE/Core_Descriptor.json": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+    "method/RELEASE/Known_Limitations.md": "6cee76eec34297a375b9c68fcf75c3fb13745d151e04f11d4538034c677974f8",
+    "method/SUPPLEMENTS/Core_Conditional/Command_Interface.md": "001871e7e3ffae3314b37c54cd4d923a83bf62331947e9731a60de0da2a0c68b",
+    "method/SUPPLEMENTS/Core_Conditional/Methods_Catalog.md": "b80d9b7ee61afa93d761ae51c8f07f5eddfad599ba787ed3baae2230954bf621",
+    "method/SUPPLEMENTS/Core_Conditional/Record_Contracts.md": "7f487b1f0f1c94c702a80b08ec32d24adff9771faefea2440fc7baeff35294b9"
+  }
+}

@@ -203,8 +203,6 @@ These two sources explain the constructed examples. They are informative and ado
 
 ## Scarlett Personal source licence
 
-Copyright (c) 2026 Kirtus Justus. SPDX-License-Identifier: GPL-3.0-only.
+Copyright © 2026 Kirtus Justus, publishing as Scarlett. SPDX-License-Identifier: LicenseRef-Scarlett-Personal.
 
-You may use, study, modify and redistribute this work under the GNU General Public License, version 3 only. The complete terms are in [LICENSE](../LICENSE). This work is provided without warranty under those terms.
-
-The author and AI drafting credits in this manuscript identify their respective contributions. Citation of a standards body, publisher or software provider does not imply endorsement. Readers retain the rights in original findings and records they produce when applying the method.
+The [Personal licence](../LICENSE) permits an individual to use and adapt the source for independent, noncommercial work. Client, business and organizational work requires a signed Commercial or Enterprise agreement. The [offline inventory](../DEPENDENCIES.md) identifies the governing specifications and conditional attachments.

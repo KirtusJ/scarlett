@@ -14,11 +14,14 @@ Scarlett Personal contains the editable source for Core and six specialist modul
 | Statistics | [Overview](statistics/overview.md) | [Specification](statistics/specification.md) |
 | Quality Assurance | [Overview](quality-assurance/overview.md) | [Specification](quality-assurance/specification.md) |
 
-## Licence and redistribution
+## Offline requirements and source identification
 
-Copyright © 2026 Kirtus Justus. The fourteen manuscripts in this distribution, including the method text appended to them, and this guide are licensed under the [GNU General Public License, version 3 only](LICENSE). You may use them in commercial work. If you distribute copies or adaptations, the GPL governs that distribution. References to outside publications identify sources with their own terms.
+The [dependency guide](DEPENDENCIES.md) links the seven governing specifications, their shared Core descriptor, three conditional contracts and the evidence limitations. The [machine-readable inventory](DEPENDENCIES.json) maps the filenames cited in Core to the exact files in the package.
 
-## Package contents and verification
+## Personal use and source permissions
 
-The ZIP contains these Markdown files, this guide, the licence and a [SHA-256 file list](SHA256SUMS). Extract the folder and open the Markdown files in any text editor. From inside the extracted folder, a system with GNU Coreutils can run `sha256sum -c SHA256SUMS` to check each file against the included list.
+The [Scarlett Personal Source Licence](LICENSE) covers this distribution, including its exact method files. Core and all six modules are free for independent, noncommercial use by an individual. A consultant studying the method on their own may use Personal. Applying it to a client’s report or evaluating it on behalf of an employer requires a signed Commercial or Enterprise agreement. A recipient may share source and adaptations with another individual without charge on the terms of the licence. The licence preserves independent rights in previously licensed copies.
 
+## Checking an extracted package
+
+Open this file in a Markdown viewer or text editor after extraction. Follow the local dependency links to retrieve the requirements without a network connection. From the extracted directory, GNU Coreutils users can run `sha256sum -c SHA256SUMS` to compare its files with the [included checksums](SHA256SUMS). Compare the ZIP digest with the value published beside the repository download when checking its origin.

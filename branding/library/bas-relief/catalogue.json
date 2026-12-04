@@ -1,0 +1,583 @@
+{
+  "treatment": "Bas-relief",
+  "assets": [
+    {
+      "id": "scarlett-profile-relief",
+      "name": "Scarlett · personal profile · bas-relief",
+      "category": "LinkedIn banners",
+      "high": {
+        "file": "scarlett-profile-relief/high.png",
+        "bytes": 283931,
+        "sha256": "c3c166186378cf86cfe02a7bac5643ddc2a7e95d410bde06e6a3614c302b1dd6",
+        "width": 3168,
+        "height": 792
+      },
+      "low": {
+        "file": "scarlett-profile-relief/preview.webp",
+        "bytes": 17870,
+        "sha256": "6957a1f581f91c62120e2d04b0597c9ab7c4da57dc057f026dbd87699761ab3a",
+        "width": 792,
+        "height": 198
+      },
+      "master": {
+        "file": "scarlett-profile-relief/master.svg",
+        "bytes": 80374,
+        "sha256": "26968c57abc7bfb17fffd09572427a692e0a8bde970e398128ccd87299a7e2fc"
+      },
+      "upload": {
+        "file": "scarlett-profile-relief/upload.png",
+        "bytes": 109529,
+        "sha256": "d76bb1928e61d0d339e65d8676736bdcf9bba5511ff118aeb379b95760116c11",
+        "width": 1584,
+        "height": 396
+      }
+    },
+    {
+      "id": "scarlett-page-relief",
+      "name": "Scarlett · organization Page · bas-relief",
+      "category": "LinkedIn banners",
+      "high": {
+        "file": "scarlett-page-relief/high.png",
+        "bytes": 169243,
+        "sha256": "1c582e388833771357e0721294f9f8ecb62cbd34df79133000218434fa3f3db0",
+        "width": 3024,
+        "height": 512
+      },
+      "low": {
+        "file": "scarlett-page-relief/preview.webp",
+        "bytes": 10988,
+        "sha256": "e88db6c5a8e5cfe6e2e67ef1e325d3dc7f0fbd1f362cf3ed03dd8d47415a462a",
+        "width": 756,
+        "height": 128
+      },
+      "master": {
+        "file": "scarlett-page-relief/master.svg",
+        "bytes": 80300,
+        "sha256": "8a24a6a1284dec03654c2dcca9f1b86baf79eac4f9e2f6aeec3ee44ca6a8a5bd"
+      },
+      "upload": {
+        "file": "scarlett-page-relief/upload.jpg",
+        "bytes": 39886,
+        "sha256": "79afb3041f41e4985cb19d4fcf084ab0f85d738d124277d5b302fcb86c0a42ab",
+        "width": 1512,
+        "height": 256
+      }
+    },
+    {
+      "id": "acr-profile-relief",
+      "name": "ACR · personal profile · bas-relief",
+      "category": "LinkedIn banners",
+      "high": {
+        "file": "acr-profile-relief/high.png",
+        "bytes": 85552,
+        "sha256": "15c9b081c19d3318c6b9232d921f2fee2707d10814ac1322eeb9b7397c3c74e1",
+        "width": 3168,
+        "height": 792
+      },
+      "low": {
+        "file": "acr-profile-relief/preview.webp",
+        "bytes": 11106,
+        "sha256": "f45188615d4dc6758176f46721339ac110a1d9d9179777336f12e09d3ef675bc",
+        "width": 792,
+        "height": 198
+      },
+      "master": {
+        "file": "acr-profile-relief/master.svg",
+        "bytes": 10406,
+        "sha256": "e6eb84c841c4d9379e0e38f87ef12e3e7912ba5b9e76f6dac6191ce8a0f8b001"
+      },
+      "upload": {
+        "file": "acr-profile-relief/upload.png",
+        "bytes": 59807,
+        "sha256": "c63495a06d497ea54a1d0d1a02f59b48abff2f60d11d86d46eccaae75b2d672a",
+        "width": 1584,
+        "height": 396
+      }
+    },
+    {
+      "id": "acr-page-relief",
+      "name": "ACR · organization Page · bas-relief",
+      "category": "LinkedIn banners",
+      "high": {
+        "file": "acr-page-relief/high.png",
+        "bytes": 81974,
+        "sha256": "4bdee5f370811894e4251ed50a99ec1427b356beb4fd6871d35de957e11b2a2e",
+        "width": 3024,
+        "height": 512
+      },
+      "low": {
+        "file": "acr-page-relief/preview.webp",
+        "bytes": 9780,
+        "sha256": "a9de924325934f9b08668f39c11716580424b26b371efea16fed3818dd2ad419",
+        "width": 756,
+        "height": 128
+      },
+      "master": {
+        "file": "acr-page-relief/master.svg",
+        "bytes": 10315,
+        "sha256": "3f31200f8ab81cee01769e83bc717963e128c58027eba39ac47382be7da19653"
+      },
+      "upload": {
+        "file": "acr-page-relief/upload.jpg",
+        "bytes": 42690,
+        "sha256": "b0cc4ad3203f175b72294ae8567e2e1627b91915ff796740353db2c1b4ec55cb",
+        "width": 1512,
+        "height": 256
+      }
+    },
+    {
+      "id": "scarlett-cover-relief",
+      "name": "Scarlett overview splash · bas-relief",
+      "category": "Publication splash screens",
+      "high": {
+        "file": "scarlett-cover-relief/high.png",
+        "bytes": 596353,
+        "sha256": "80d61501f3fb82f9af1909ffe2f8cb363663a2ff388e95aa161cc908872eb172",
+        "width": 2552,
+        "height": 3579
+      },
+      "low": {
+        "file": "scarlett-cover-relief/preview.webp",
+        "bytes": 55114,
+        "sha256": "bc65040393bfabb20164d279334aa7ce737d18e5465e9f92662a669c81c3d681",
+        "width": 513,
+        "height": 720
+      },
+      "master": {
+        "file": "scarlett-cover-relief/master.svg",
+        "bytes": 76881,
+        "sha256": "a7946fca95ace220b095bdc7f3203ebd1ed2612f8d2e49468fd0d206d6d95346"
+      }
+    },
+    {
+      "id": "acr-cover-relief",
+      "name": "ACR overview splash · bas-relief",
+      "category": "Publication splash screens",
+      "high": {
+        "file": "acr-cover-relief/high.png",
+        "bytes": 123151,
+        "sha256": "454b488a1981479b764145ebf0288d3309d89186a96d343b3ed2762516507d38",
+        "width": 2560,
+        "height": 3591
+      },
+      "low": {
+        "file": "acr-cover-relief/preview.webp",
+        "bytes": 14062,
+        "sha256": "197ce158ab08aaab8a8ce8519e5b3b87964471a6d094aef13a8a15437dee2a4b",
+        "width": 513,
+        "height": 720
+      },
+      "master": {
+        "file": "acr-cover-relief/master.svg",
+        "bytes": 3998,
+        "sha256": "ef1b7cc2df7f9a286f43a710a5bdbbd6c92d8bbb0d6caa0c58ef0167b0722f3f"
+      }
+    },
+    {
+      "id": "module-acr-relief",
+      "name": "ACR specification · bas-relief",
+      "category": "Module and specification artwork",
+      "high": {
+        "file": "module-acr-relief/high.png",
+        "bytes": 82082,
+        "sha256": "086b46d815945ef76c0bff278e93460b014fd833042b4b5360b9e32d575709cc",
+        "width": 2480,
+        "height": 1594
+      },
+      "low": {
+        "file": "module-acr-relief/preview.webp",
+        "bytes": 17696,
+        "sha256": "dd7867e20e05b4e6248b20414fda85a823eeb5616368eac79cbaea5dc10df558",
+        "width": 800,
+        "height": 514
+      },
+      "master": {
+        "file": "module-acr-relief/master.svg",
+        "bytes": 3980,
+        "sha256": "584b9375c48ee46f2db9d1dd9a49a121acbf682d04e82dcfdd956efa60005ac6"
+      }
+    },
+    {
+      "id": "module-core-relief",
+      "name": "Scarlett Core · bas-relief",
+      "category": "Module and specification artwork",
+      "high": {
+        "file": "module-core-relief/high.png",
+        "bytes": 360676,
+        "sha256": "c5b7838357a4f677b41c302053f11a53308aade94ab00e197d2dc89eb0ff1dca",
+        "width": 2480,
+        "height": 1594
+      },
+      "low": {
+        "file": "module-core-relief/preview.webp",
+        "bytes": 67540,
+        "sha256": "e91ab89b98f333dbc781399147945d2b3c3afba28f39afc39b9a28d8ea2d82fd",
+        "width": 800,
+        "height": 514
+      },
+      "master": {
+        "file": "module-core-relief/master.svg",
+        "bytes": 76948,
+        "sha256": "e26bac721bce5b09ff61f84e19fd5b5daf7bef5c2028c3644ae9e84bd24d1512"
+      }
+    },
+    {
+      "id": "module-cryptography-relief",
+      "name": "Scarlett Cryptography · bas-relief",
+      "category": "Module and specification artwork",
+      "high": {
+        "file": "module-cryptography-relief/high.png",
+        "bytes": 480640,
+        "sha256": "02afa40211ffa056e0dda073c297342759564b2cb96dfdb9da6c87a6f7d05c27",
+        "width": 2480,
+        "height": 1594
+      },
+      "low": {
+        "file": "module-cryptography-relief/preview.webp",
+        "bytes": 109690,
+        "sha256": "18462cdf016260e1d9366e43489341a372fb2de5fd59025f10e39ab01c32a5ee",
+        "width": 800,
+        "height": 514
+      },
+      "master": {
+        "file": "module-cryptography-relief/master.svg",
+        "bytes": 115693,
+        "sha256": "0bed10b317d7087c9ad599af60aa86cba617749e9e67d184eb052f44aa7c54d9"
+      }
+    },
+    {
+      "id": "module-engineering-relief",
+      "name": "Scarlett Engineering · bas-relief",
+      "category": "Module and specification artwork",
+      "high": {
+        "file": "module-engineering-relief/high.png",
+        "bytes": 565097,
+        "sha256": "e540d72c08e7196a2c85b110acb576c6b6a4ad6530f6435af7ec61ae6d7ef84e",
+        "width": 2480,
+        "height": 1594
+      },
+      "low": {
+        "file": "module-engineering-relief/preview.webp",
+        "bytes": 123480,
+        "sha256": "93a76392a67ccda2eb1f69ccfb64f3f208eb638a0187038650bbc1e461da56cd",
+        "width": 800,
+        "height": 514
+      },
+      "master": {
+        "file": "module-engineering-relief/master.svg",
+        "bytes": 64558,
+        "sha256": "96d2a0294d44e7bbce029a13d43517a9413066fe6ad820ecaffb3abbf7fce8b3"
+      }
+    },
+    {
+      "id": "module-mathematics-relief",
+      "name": "Scarlett Mathematics · bas-relief",
+      "category": "Module and specification artwork",
+      "high": {
+        "file": "module-mathematics-relief/high.png",
+        "bytes": 772649,
+        "sha256": "31b7411b92e912643a02bb191a787406e8ad0a1c1e3252a44fd9349246387ac6",
+        "width": 2480,
+        "height": 1594
+      },
+      "low": {
+        "file": "module-mathematics-relief/preview.webp",
+        "bytes": 158674,
+        "sha256": "f9089758f4445f9f71343fffef8722f32aa34dfb22bde056e140953091d7da9e",
+        "width": 800,
+        "height": 514
+      },
+      "master": {
+        "file": "module-mathematics-relief/master.svg",
+        "bytes": 118890,
+        "sha256": "4552e6ef112759a2edd79f9029dbef32482bcaef6863a22c724edad97aaa40d5"
+      }
+    },
+    {
+      "id": "module-quality-assurance-relief",
+      "name": "Scarlett Quality Assurance · bas-relief",
+      "category": "Module and specification artwork",
+      "high": {
+        "file": "module-quality-assurance-relief/high.png",
+        "bytes": 391512,
+        "sha256": "d58b8a06dce5e680ebd0e9d4b2e8edb4cb95b939742a7cac2a0716ba90d20593",
+        "width": 2480,
+        "height": 1594
+      },
+      "low": {
+        "file": "module-quality-assurance-relief/preview.webp",
+        "bytes": 114758,
+        "sha256": "bf2d7356f527c7c77efde9eb98590705fccbe822aac4dda644e0015b84c39843",
+        "width": 800,
+        "height": 514
+      },
+      "master": {
+        "file": "module-quality-assurance-relief/master.svg",
+        "bytes": 58167,
+        "sha256": "4efe59348fd9e2b34d06980579900334bf78dd961ac371edcddb7f7cdf96a36f"
+      }
+    },
+    {
+      "id": "module-science-relief",
+      "name": "Scarlett Science · bas-relief",
+      "category": "Module and specification artwork",
+      "high": {
+        "file": "module-science-relief/high.png",
+        "bytes": 582415,
+        "sha256": "d9debb6b8bcbb2e8ceacb1879754583eb36ceaf60da44c1a582a8642af382427",
+        "width": 2480,
+        "height": 1594
+      },
+      "low": {
+        "file": "module-science-relief/preview.webp",
+        "bytes": 136618,
+        "sha256": "cbf054df473ac4d59944687dcfda3e6636692f8221e0f7ef39cb80d557594a17",
+        "width": 800,
+        "height": 514
+      },
+      "master": {
+        "file": "module-science-relief/master.svg",
+        "bytes": 57667,
+        "sha256": "118a787599462a3383dba646dd48e1fffec3b911d083a6672a572df97861c272"
+      }
+    },
+    {
+      "id": "module-statistics-relief",
+      "name": "Scarlett Statistics · bas-relief",
+      "category": "Module and specification artwork",
+      "high": {
+        "file": "module-statistics-relief/high.png",
+        "bytes": 973001,
+        "sha256": "36ecee7e0374677716bdc73ed66a7c8240f943a5e6a00df86feaf2bdd1e9b47c",
+        "width": 2480,
+        "height": 1594
+      },
+      "low": {
+        "file": "module-statistics-relief/preview.webp",
+        "bytes": 185192,
+        "sha256": "9fd96af401c9ded5b8f12bb170a4ff41ee63f9c6aeebbcc873bc966af9d8be9b",
+        "width": 800,
+        "height": 514
+      },
+      "master": {
+        "file": "module-statistics-relief/master.svg",
+        "bytes": 88369,
+        "sha256": "872901b1439531c476d0c5493f10561365ce68074bf59a8872f89a1fb2fe0fbd"
+      }
+    },
+    {
+      "id": "scarlett-relief",
+      "name": "Scarlett · bas-relief",
+      "category": "Mascot portraits",
+      "high": {
+        "file": "scarlett-relief/high.png",
+        "bytes": 598240,
+        "sha256": "b6095e64580954a5670eac037c4b1935c6b42ce409ec7717a77d9baee43cccbb",
+        "width": 1254,
+        "height": 1254
+      },
+      "low": {
+        "file": "scarlett-relief/preview.webp",
+        "bytes": 63446,
+        "sha256": "35db201145fe0d3789a4f9a3ca3d6ecdda5335dd66dbc167246c9bc1322834a8",
+        "width": 440,
+        "height": 440
+      }
+    },
+    {
+      "id": "rodrick-relief",
+      "name": "Rodrick · bas-relief",
+      "category": "Mascot portraits",
+      "high": {
+        "file": "rodrick-relief/high.png",
+        "bytes": 688234,
+        "sha256": "53dcea1dca1fc0d835e784dd44946b0d534e05d295cea9840052d7b8380f86cf",
+        "width": 1254,
+        "height": 1254
+      },
+      "low": {
+        "file": "rodrick-relief/preview.webp",
+        "bytes": 78564,
+        "sha256": "86bcb3c1837b6fdfe88c5df81a16369e4f239b4a222b48a27c2d72d77131c496",
+        "width": 440,
+        "height": 440
+      }
+    },
+    {
+      "id": "kai-relief",
+      "name": "Kai · bas-relief",
+      "category": "Mascot portraits",
+      "high": {
+        "file": "kai-relief/high.png",
+        "bytes": 720302,
+        "sha256": "bc416d0635d3f8e5cb54fdb7906a0083d542d4563ac50af4027aa4a8499f4239",
+        "width": 1254,
+        "height": 1254
+      },
+      "low": {
+        "file": "kai-relief/preview.webp",
+        "bytes": 95378,
+        "sha256": "b116f8b29bd7e2d0bb2e920e57ecd3391b701cf61b530d4c6f0939959862d5a8",
+        "width": 440,
+        "height": 440
+      }
+    },
+    {
+      "id": "scout-relief",
+      "name": "Scout · bas-relief",
+      "category": "Mascot portraits",
+      "high": {
+        "file": "scout-relief/high.png",
+        "bytes": 601421,
+        "sha256": "2c9ce7e4f683858d5b8ee3ef82f32588f9c74e1fc8e659829694734d59780508",
+        "width": 1254,
+        "height": 1254
+      },
+      "low": {
+        "file": "scout-relief/preview.webp",
+        "bytes": 62396,
+        "sha256": "9030b120905ef3ade92b468424048c35159200e373b4ecefb1942e4890eefb48",
+        "width": 440,
+        "height": 440
+      }
+    },
+    {
+      "id": "taylor-relief",
+      "name": "Taylor · bas-relief",
+      "category": "Mascot portraits",
+      "high": {
+        "file": "taylor-relief/high.png",
+        "bytes": 508188,
+        "sha256": "adfee620f55b0d7e5fb07c551f14a044a087810015b842f09778b0215d70d1eb",
+        "width": 1254,
+        "height": 1254
+      },
+      "low": {
+        "file": "taylor-relief/preview.webp",
+        "bytes": 62608,
+        "sha256": "82b97f29af43231ad10672ce25e3f4290b7a20287b97546c00a83b49b609c5fc",
+        "width": 440,
+        "height": 440
+      }
+    },
+    {
+      "id": "joint-portrait-relief",
+      "name": "Joint Portrait · bas-relief",
+      "category": "Joint portrait and details",
+      "high": {
+        "file": "joint-portrait-relief/high.png",
+        "bytes": 829198,
+        "sha256": "b6c8e0324c381d3e56dc597be04e05e67c97bda763a9d7aa2339c60e0b443871",
+        "width": 1322,
+        "height": 1190
+      },
+      "low": {
+        "file": "joint-portrait-relief/preview.webp",
+        "bytes": 84350,
+        "sha256": "f673e20055c807b857f97955f11bb60fa83d9e138e79e7fe9ac1ec649fa5d367",
+        "width": 440,
+        "height": 396
+      }
+    },
+    {
+      "id": "rodrick-shoulder-relief",
+      "name": "Rodrick Shoulder · bas-relief",
+      "category": "Joint portrait and details",
+      "high": {
+        "file": "rodrick-shoulder-relief/high.png",
+        "bytes": 47623,
+        "sha256": "8edb033bc8298f35e49b7f9b4887811b23e7fd0b2db990d992d2f7b932bd6dba",
+        "width": 467,
+        "height": 154
+      },
+      "low": {
+        "file": "rodrick-shoulder-relief/preview.webp",
+        "bytes": 10736,
+        "sha256": "d8c3db8749e4b3c8b0e61da6956b5580d739d9dae88a1ec2c3b017e0ec81369f",
+        "width": 233,
+        "height": 77
+      }
+    },
+    {
+      "id": "scarlett-cheek-relief",
+      "name": "Scarlett Cheek · bas-relief",
+      "category": "Joint portrait and details",
+      "high": {
+        "file": "scarlett-cheek-relief/high.png",
+        "bytes": 25575,
+        "sha256": "08f78af9fa0d9d0169490ee9afed49a046473bf511bcaef27b7a9325d677865b",
+        "width": 344,
+        "height": 114
+      },
+      "low": {
+        "file": "scarlett-cheek-relief/preview.webp",
+        "bytes": 6122,
+        "sha256": "12d7a58d2bdb75dc0bed87c342127cff9885d8213d95fcec776a45d8937b0709",
+        "width": 172,
+        "height": 57
+      }
+    },
+    {
+      "id": "acr-relief",
+      "name": "ACR mark · bas-relief",
+      "category": "Logos and wordmarks",
+      "high": {
+        "file": "acr-relief/high.png",
+        "bytes": 32822,
+        "sha256": "30d066c9fc0c8d7e3f498b5ee57c948258d1e7b81c6ca3a235595f579dd6e5af",
+        "width": 1680,
+        "height": 670
+      },
+      "low": {
+        "file": "acr-relief/preview.webp",
+        "bytes": 8330,
+        "sha256": "b8d257477623b11e4b7bc0ac30a49c2805074a1d2294bb4353e191f83cd76acb",
+        "width": 840,
+        "height": 335
+      }
+    },
+    {
+      "id": "scarlett-roster-relief",
+      "name": "Scarlett square portrait · bas-relief",
+      "category": "Mascot portraits",
+      "high": {
+        "file": "scarlett-roster-relief/high.png",
+        "bytes": 364479,
+        "sha256": "d5173f5eff7a7fa931ea16a6bd9699441941fcf092a4470012f50291753024a1",
+        "width": 1024,
+        "height": 1024
+      },
+      "low": {
+        "file": "scarlett-roster-relief/preview.webp",
+        "bytes": 37088,
+        "sha256": "4c25548dffb96e9cc76222c7be06b32643c72dad8e204f75fb0f3f796d8da347",
+        "width": 440,
+        "height": 440
+      },
+      "master": {
+        "file": "scarlett-roster-relief/master.svg",
+        "bytes": 78777,
+        "sha256": "b1336e1756697222cf57c2c1ec6f0746c5bf45562cdb85441dc73133a282fe6a"
+      }
+    },
+    {
+      "id": "scarlett-face-detail-relief",
+      "name": "Scarlett eye and bill · bas-relief",
+      "category": "Joint portrait and details",
+      "high": {
+        "file": "scarlett-face-detail-relief/high.png",
+        "bytes": 118532,
+        "sha256": "6ff808ed507accd7b6d83d1c5feea83db651707ed54939fbb62bd02952ebc810",
+        "width": 960,
+        "height": 617
+      },
+      "low": {
+        "file": "scarlett-face-detail-relief/preview.webp",
+        "bytes": 24998,
+        "sha256": "0ec1499e7f0e3ad46a20300e6a6d8fe0c67b1e89b095f190a50701559eb962c8",
+        "width": 400,
+        "height": 257
+      }
+    }
+  ]
+}

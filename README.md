@@ -1,6 +1,6 @@
 # SCARLETT
 
-[![Scarlett in profile, with a blue cheek and layered green mantle feathers](branding/library/scarlett-page-colour/high.png)](https://kirtusj.github.io/scarlett/scarlett/)
+[![Scarlett in profile, with a blue cheek and layered green mantle feathers](branding/library/colour/scarlett-page-colour/high.png)](https://kirtusj.github.io/scarlett/scarlett/)
 
 Scarlett is a research, development and publishing organization. It pursues its own research questions, builds software and publishes technical work by its researchers and outside contributors. Its publication library brings together methods that others can use in their own investigations.
 
@@ -8,11 +8,11 @@ AI contributes at several stages. A researcher might use a model to explore comp
 
 [Scarlett website](https://kirtusj.github.io/scarlett/scarlett/) · [Research publications](https://kirtusj.github.io/scarlett/scarlett/publications/) · [Publishing and manuscript enquiries](https://kirtusj.github.io/scarlett/scarlett/publishing/) · [Technical documentation](https://kirtusj.github.io/scarlett/publications/documents/) · [Static website source](website/)
 
-The [product catalogue](https://kirtusj.github.io/scarlett/scarlett/products/) covers Core, specialist modules and the three tiers. [Pricing and source access](https://kirtusj.github.io/scarlett/scarlett/pricing/) includes the [open-source Personal distribution](distributions/personal/) and the contact for Commercial and Enterprise quotations.
+The [product catalogue](https://kirtusj.github.io/scarlett/scarlett/products/) covers Core, specialist modules and the three tiers. [Pricing and source access](https://kirtusj.github.io/scarlett/scarlett/pricing/) includes the [Personal source for individual noncommercial use](distributions/personal/) and the contact for Commercial and Enterprise quotations.
 
 In the [Relay Newswire case](https://kirtusj.github.io/acr-protocol/relay/), a newsroom editor leads two AI directors investigating why an open story panel moved to the wrong headline. Follow the evidence, test the correction and decide whether to accept the handoff. The [principal’s briefing](https://kirtusj.github.io/acr-protocol/relay/briefing.html) explains the decision in the fictional incident.
 
-The [printed overview copy index](https://kirtusj.github.io/scarlett/publications/documents/printed-copies/) identifies the PDF and page associated with a six-digit footer code. The [overview collection](https://kirtusj.github.io/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip) also includes this index for offline use.
+The [printed overview copy index](https://kirtusj.github.io/scarlett/publications/documents/printed-copies/) identifies the PDF and page associated with a six-digit footer code. The [Colour overview collection](https://kirtusj.github.io/scarlett/publications/documents/collections/colour-overviews.zip) and [Bas-relief overview collection](https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-overviews.zip) also include this index for offline use.
 
 In the [Relay Newswire incident review](https://kirtusj.github.io/acr-protocol/relay/), a human principal leads two directors through a React display defect using Scarlett Core alone. The [decision brief](https://kirtusj.github.io/acr-protocol/relay/briefing.html) explains what the boot receipts, browser replay and final handoff establish. The [offline workbench](https://kirtusj.github.io/acr-protocol/relay/relay-workbench.zip) includes the evidence and receipt validator.
 
@@ -42,7 +42,7 @@ To document an AI-assisted review, identify the material supplied, preserve the 
 
 ## Scarlett Brand and technical publications
 
-The [Brand overview in colour](publications/scarlett/brand/colour.pdf) and the [bas-relief PDF](publications/scarlett/brand/bas-relief.pdf) show Scarlett standing on Rodrick’s shoulder. Page 5 identifies the details to preserve when reproducing the joint portrait. Scarlett is for actual publication and review work. Its use for roleplaying is prohibited. Core and the six specialist modules contain the technical method and its editorial applications. [Scarlett Brand overview](https://kirtusj.github.io/scarlett/publications/scarlett/brand/) · [Module source correspondence](https://kirtusj.github.io/scarlett/publications/scarlett/method/)
+The Scarlett Brand overview shows Scarlett standing on Rodrick’s shoulder. Page 5 identifies the details to preserve when reproducing the joint portrait. The publication and artwork catalogues below provide the files for each treatment.
 
 The [method source catalogue](https://kirtusj.github.io/scarlett/publications/scarlett/method/#deposit-inventories) distinguishes the files published here from the historical distribution. Use the [current deposit manifest](publications/scarlett/method/deposit-manifest.json) to verify a checkout.
 
@@ -90,3 +90,12 @@ The Scarlett printed references can be recovered from a loose sheet or from the 
 Each Core tier directory contains the overview and specification in colour and bas-relief. The specialist directories contain the common publications for each discipline. [Personal tier](publications/scarlett/personal) · [Commercial tier](publications/scarlett/commercial) · [Enterprise tier](publications/scarlett/enterprise) · [Specialist modules](publications/scarlett/modules)
 
 The artwork catalogue supplies high-resolution files and smaller previews, with separate compositions for LinkedIn personal profiles and organization Pages. [Artwork downloads](https://kirtusj.github.io/scarlett/design-system/identity/) · [Repository artwork catalogue](branding/library/README.md)
+
+## Publication and artwork catalogues
+
+- [Colour publications](publications/colour/README.md) · [Colour artwork](branding/library/colour/README.md)
+- [Bas-relief publications](publications/bas-relief/README.md) · [Bas-relief artwork](branding/library/bas-relief/README.md)
+
+## Licensing, terms and correspondence
+
+[Repository licence](LICENSE.md) · [Terms and conditions](legal/TERMS.md) · [Privacy and contact](legal/PRIVACY.md)
