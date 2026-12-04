@@ -19,9 +19,6 @@
     <loc>https://kirtusj.github.io/scarlett/design-system/modules/</loc>
   </url>
   <url>
-    <loc>https://kirtusj.github.io/scarlett/publications/</loc>
-  </url>
-  <url>
     <loc>https://kirtusj.github.io/scarlett/publications/acr/</loc>
   </url>
   <url>
@@ -135,9 +132,34 @@
   <url>
     <loc>https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/</loc>
   </url>
-  <url><loc>https://kirtusj.github.io/scarlett/scarlett/products/</loc></url>
-  <url><loc>https://kirtusj.github.io/scarlett/scarlett/pricing/</loc></url>
-  <url><loc>https://kirtusj.github.io/scarlett/scarlett/publications/</loc></url>
-  <url><loc>https://kirtusj.github.io/scarlett/scarlett/publishing/submit/</loc></url>
-  <url><loc>https://kirtusj.github.io/scarlett/scarlett/pricing/quote/</loc></url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/scarlett/products/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/scarlett/pricing/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/scarlett/publications/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/scarlett/publishing/submit/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/scarlett/pricing/quote/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/p/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/p/533089/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/p/610347/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/p/691069/</loc>
+  </url>
+  <url>
+    <loc>https://kirtusj.github.io/scarlett/p/815729/</loc>
+  </url>
 </urlset>
