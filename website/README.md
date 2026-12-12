@@ -6,7 +6,7 @@ The [AI practice guide](https://kirtusj.github.io/scarlett/scarlett/technology/#
 
 The [product catalogue](https://kirtusj.github.io/scarlett/scarlett/products/) describes modules and tiers. [Pricing](https://kirtusj.github.io/scarlett/scarlett/pricing/) publishes source access, licence terms and quotation enquiries. The home page features the fictional [Relay Newswire incident](https://kirtusj.github.io/acr-protocol/relay/).
 
-The [publications directory](https://kirtusj.github.io/scarlett/scarlett/publications/) lists research works. [Publishing](https://kirtusj.github.io/scarlett/scarlett/publishing/) covers editorial services. Manuscript and quotation forms prepare messages in the visitor’s browser for sending through their own mail account.
+The [publications directory](https://kirtusj.github.io/scarlett/scarlett/publications/) lists research works. The [simulation index](publications/simulations/) links to both films, full frames and thumbnails at every published resolution. [Publishing](https://kirtusj.github.io/scarlett/scarlett/publishing/) covers editorial services. Manuscript and quotation forms prepare messages in the visitor’s browser for sending through their own mail account.
 
 ## Source and publication
 

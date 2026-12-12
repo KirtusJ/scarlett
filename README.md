@@ -6,7 +6,7 @@ Scarlett is a research, development and publishing organization. It pursues its 
 
 AI contributes at several stages. A researcher might use a model to explore competing explanations, a developer to design a test, or an editor to trace a passage to its source. When a publication relies on that work, the reader should be able to identify the contribution and examine the evidence behind the conclusion. [How Scarlett works with AI](https://kirtusj.github.io/scarlett/scarlett/technology/#artificial-intelligence)
 
-[Scarlett website](https://kirtusj.github.io/scarlett/scarlett/) · [Research publications](https://kirtusj.github.io/scarlett/scarlett/publications/) · [Publishing and manuscript enquiries](https://kirtusj.github.io/scarlett/scarlett/publishing/) · [Technical documentation](https://kirtusj.github.io/scarlett/publications/documents/) · [Static website source](website/)
+[Scarlett website](https://kirtusj.github.io/scarlett/scarlett/) · [Research publications](https://kirtusj.github.io/scarlett/scarlett/publications/) · [Simulation films and thumbnails](website/publications/simulations/) · [Publishing and manuscript enquiries](https://kirtusj.github.io/scarlett/scarlett/publishing/) · [Technical documentation](https://kirtusj.github.io/scarlett/publications/documents/) · [Static website source](website/)
 
 The [product catalogue](https://kirtusj.github.io/scarlett/scarlett/products/) covers Core, specialist modules and the three tiers. [Pricing and source access](https://kirtusj.github.io/scarlett/scarlett/pricing/) includes the [Personal source for individual noncommercial use](distributions/personal/) and the contact for Commercial and Enterprise quotations.
 
